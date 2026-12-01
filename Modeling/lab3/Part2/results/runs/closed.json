@@ -1,0 +1,1796 @@
+{
+  "runs": [
+    {
+      "id": "c_m01",
+      "group": "closed",
+      "M": 1,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m01_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "241cf478e3b3e58ff054a6946c85604a858fcccddfa7252289a651dee5b29eb6"
+    },
+    {
+      "id": "c_m01",
+      "group": "closed",
+      "M": 1,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m01_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "f1b9f7da1539f2287f0aaf773324b6b63c114b94fd7f86438574e9734c4fa106"
+    },
+    {
+      "id": "c_m01",
+      "group": "closed",
+      "M": 1,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m01_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "8fa054073eafbfe6ab55c91992fc8f70597c9dca21397b5fcaf4b724f4319dec"
+    },
+    {
+      "id": "c_m01",
+      "group": "closed",
+      "M": 1,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m01_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "5b30e1aec2fa3d3e906399bf3df53537a312fcac372086804643cc34593387b7"
+    },
+    {
+      "id": "c_m02",
+      "group": "closed",
+      "M": 2,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m02_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "549453fc530cc1ab3c82276fe8ccc643066361544209d80dfcc7da0aa963241f"
+    },
+    {
+      "id": "c_m02",
+      "group": "closed",
+      "M": 2,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m02_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "e431dd25a72a27cae52602ca2736e1125f5176b787131581b01a35ccf7ad9748"
+    },
+    {
+      "id": "c_m02",
+      "group": "closed",
+      "M": 2,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m02_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "27ab29ad5ae86ad1d17e74bae12c32033c3977d1f5a63910ec600a64f4c8ced1"
+    },
+    {
+      "id": "c_m02",
+      "group": "closed",
+      "M": 2,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m02_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "52b47fcda67208f183449451a949db3bcdb89d4810e47a105703a85e2c477c4e"
+    },
+    {
+      "id": "c_m03",
+      "group": "closed",
+      "M": 3,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m03_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "187c2726fd6bf35f4790d5d777ee2e41d02d60ca31bc38bd1596a2e3e4ec7f88"
+    },
+    {
+      "id": "c_m03",
+      "group": "closed",
+      "M": 3,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m03_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "b14e5b64610425e030bd1b4ca2d93359fedb8ad3ff7bd9c978de69a1f7f91ece"
+    },
+    {
+      "id": "c_m03",
+      "group": "closed",
+      "M": 3,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m03_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "4d120e5d463b61486f3c4a06f3c651745868d0981774a5ec238898831d3b6014"
+    },
+    {
+      "id": "c_m03",
+      "group": "closed",
+      "M": 3,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m03_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "288a0e296bd86315d3d2baffd43daa0e2a4839f0541a9593c491834ddcd8e93c"
+    },
+    {
+      "id": "c_m04",
+      "group": "closed",
+      "M": 4,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m04_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "32f9219055193463512776abe34f36c6a32c439e08db5450306a43bfdcede69e"
+    },
+    {
+      "id": "c_m04",
+      "group": "closed",
+      "M": 4,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m04_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "234199f81b1b5431b713e7557bddd35965b9f97cd504c1bcd4d13bd6af1149a6"
+    },
+    {
+      "id": "c_m04",
+      "group": "closed",
+      "M": 4,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m04_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "bb52dabca5993e163f9d33873c004cf968aec780cd860c81d9a883637fbaab4a"
+    },
+    {
+      "id": "c_m04",
+      "group": "closed",
+      "M": 4,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m04_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "4aaad85a3b2b89612b81a087da7c518e7fe04fc60b8933eaa5b1924ec23cded7"
+    },
+    {
+      "id": "c_m05",
+      "group": "closed",
+      "M": 5,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m05_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "d8a0e17c16d70f65e930896a9a419fc139513d184f9b52ea2c54c51dd4c4bc96"
+    },
+    {
+      "id": "c_m05",
+      "group": "closed",
+      "M": 5,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m05_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "eaaeddfe13cfe1d3c51f4330793e78e6de7179134595bf2d998a4c65660b7cf3"
+    },
+    {
+      "id": "c_m05",
+      "group": "closed",
+      "M": 5,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m05_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "2c614a3eb2ae5686c35a27ad2468d8f3ac65d784adf3ca8fe85c6907909a7974"
+    },
+    {
+      "id": "c_m05",
+      "group": "closed",
+      "M": 5,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m05_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "7d25d7c33cac462dd15ff4176c56cb26dcdcb6465551a657816a7046ea4481f9"
+    },
+    {
+      "id": "c_m06",
+      "group": "closed",
+      "M": 6,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m06_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "65fa763562ca391728188c9bd40058a61676a3cd49cfa461a8405239747053ea"
+    },
+    {
+      "id": "c_m06",
+      "group": "closed",
+      "M": 6,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m06_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "00773d6f0ce8fc31305c267aafc5277f5ad9cbb2de68e5fa5805c6073b06a64d"
+    },
+    {
+      "id": "c_m06",
+      "group": "closed",
+      "M": 6,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m06_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "c7e874b56b0ad3f016f5c7b42f4b5005b583c20470c4ad9c6cde2ff7d119b150"
+    },
+    {
+      "id": "c_m06",
+      "group": "closed",
+      "M": 6,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m06_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "e61e47c6601b230d7d7566e180d44d28620c2d1733c184422a0b76a5fc282a29"
+    },
+    {
+      "id": "c_m07",
+      "group": "closed",
+      "M": 7,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m07_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "6719324281a5a026bf28cd86dba86ffe413bbbad6029b546fff02bec8dcc4480"
+    },
+    {
+      "id": "c_m07",
+      "group": "closed",
+      "M": 7,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m07_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "4a9baa3bca57b3f4f58533174b482b50ef440dead2943569f4f2e105354ed542"
+    },
+    {
+      "id": "c_m07",
+      "group": "closed",
+      "M": 7,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m07_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "bc6491355f4796d89e54bc06d87c90fa41ba5c8e604b9509b2d0d9f80bb8d270"
+    },
+    {
+      "id": "c_m07",
+      "group": "closed",
+      "M": 7,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m07_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "2b07957d3f1e141cfe8b34a36edd26a6ff69ae9ed1ac377c7480b4f3068d7a20"
+    },
+    {
+      "id": "c_m08",
+      "group": "closed",
+      "M": 8,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m08_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "565e2fc50b70c673c76e4baa4c5a4f4806ecbc9f3220e6fedc7674989d2a8a47"
+    },
+    {
+      "id": "c_m08",
+      "group": "closed",
+      "M": 8,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m08_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "3c83bedfe4e5687084907283073a7665ba9403f40eb1ac7b132d65d036119348"
+    },
+    {
+      "id": "c_m08",
+      "group": "closed",
+      "M": 8,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m08_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "8578a7737abf7d68e5ab87d091d79226aaa9518ee73632d28dd2e0d3a8df486c"
+    },
+    {
+      "id": "c_m08",
+      "group": "closed",
+      "M": 8,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m08_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "71ce642aec53561ab1c0bf89f6dbe6c2f5767670cbd9cd7c73d0b4140ad6410f"
+    },
+    {
+      "id": "c_m09",
+      "group": "closed",
+      "M": 9,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m09_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "d49307b7007cdb85e565a2c267634f4e99c00d9202e1e516a4a341049ed171de"
+    },
+    {
+      "id": "c_m09",
+      "group": "closed",
+      "M": 9,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m09_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "897a3618d4d5644cb277f29c72e4b0e3022983492d4b2173249f77b844aa1c2f"
+    },
+    {
+      "id": "c_m09",
+      "group": "closed",
+      "M": 9,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m09_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "f74c0801ce4659562fec11c1d2cbb239705fdfa3a2db19f9ad8fe3039c9f440d"
+    },
+    {
+      "id": "c_m09",
+      "group": "closed",
+      "M": 9,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m09_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "31d5d9995fc2a81bc13775cbd2a32e8fb0e45185bdd0a0b69d305b0c7c19895b"
+    },
+    {
+      "id": "c_m10",
+      "group": "closed",
+      "M": 10,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m10_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "5c50dd5e0c69f58d1b106e3897e0a7adafdcdb452bb832b7907d4c7401389f93"
+    },
+    {
+      "id": "c_m10",
+      "group": "closed",
+      "M": 10,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m10_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "9acaca4a34df996a3ceb8fadb06c4d8612c489bc44e7f8e85bf1feb0e8d8b689"
+    },
+    {
+      "id": "c_m10",
+      "group": "closed",
+      "M": 10,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m10_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "8ed130bf46a79493a0ce661945b06c70602441129fa87628c5013d5cb712dbd6"
+    },
+    {
+      "id": "c_m10",
+      "group": "closed",
+      "M": 10,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m10_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "64d1c04d0c64cef44f99d22af1f8fd4a4061d26c8309e9689ebba18c8d3ce1a8"
+    },
+    {
+      "id": "c_m11",
+      "group": "closed",
+      "M": 11,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m11_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "a2270ecb68f257db8c2cd4e6efea0c494c109b752ec5064ca19a1b9422e428b1"
+    },
+    {
+      "id": "c_m11",
+      "group": "closed",
+      "M": 11,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m11_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "3a03a559f50c385cece0a1493f534a1512c1f97581eb8aca05a7a865783eaee3"
+    },
+    {
+      "id": "c_m11",
+      "group": "closed",
+      "M": 11,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m11_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "b15899160c382e36adcc6d0c48af103e63a8d093b26869f28bb00535aba9f979"
+    },
+    {
+      "id": "c_m11",
+      "group": "closed",
+      "M": 11,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m11_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "d9975d1b410c3ffb86919a8676e3d58ac7f81ec4fee4cb52b8658525f83f79b0"
+    },
+    {
+      "id": "c_m12",
+      "group": "closed",
+      "M": 12,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m12_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "4413cff0826d09538f900eaf84f6d5acad7b742512a5fb247c7fc82f34edbdda"
+    },
+    {
+      "id": "c_m12",
+      "group": "closed",
+      "M": 12,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m12_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "86f280060a37357f18e2c48aa110e260c010f54d815e8f56017a57d1b09fd417"
+    },
+    {
+      "id": "c_m12",
+      "group": "closed",
+      "M": 12,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m12_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "b15545278a5f1fef77fd76ef193e98f044e45ebcb368ff265c265ea18e82c84d"
+    },
+    {
+      "id": "c_m12",
+      "group": "closed",
+      "M": 12,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m12_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "c927e3a678a621f58237b2e9083975ff4a3f80fedcc86dab79145d80e68fffee"
+    },
+    {
+      "id": "c_m13",
+      "group": "closed",
+      "M": 13,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m13_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "68f9e3f9f443ee4d063d30cf7df9a1b9dbec1dd012ab58ce1824f482c5732e1d"
+    },
+    {
+      "id": "c_m13",
+      "group": "closed",
+      "M": 13,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m13_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "3fa7fd2d24e2bdd0b1f675ec4ecdc5b9034968e93d74c324bd00ede61f00c91b"
+    },
+    {
+      "id": "c_m13",
+      "group": "closed",
+      "M": 13,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m13_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "a5c236369deba283e8fb657013145aa6ef4811c1803341d0834799b06b09894b"
+    },
+    {
+      "id": "c_m13",
+      "group": "closed",
+      "M": 13,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m13_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "c69acdd8ad396f05babda3131318a63e82eeaa7efbac630634fa3bb780425054"
+    },
+    {
+      "id": "c_m14",
+      "group": "closed",
+      "M": 14,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m14_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "a52f3758c36c77d12a9a1018d4d7a77df3da76cfa2f9bf0b76014620d580dbc6"
+    },
+    {
+      "id": "c_m14",
+      "group": "closed",
+      "M": 14,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m14_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "6aa81431e5faa475f17c1837b85373bb0d53018255cec4a944bc2f9c3168b03d"
+    },
+    {
+      "id": "c_m14",
+      "group": "closed",
+      "M": 14,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m14_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "6f3a35994ac0576051b4bb237d0819a0b38cff4916bb8855696ff181b66aa5b5"
+    },
+    {
+      "id": "c_m14",
+      "group": "closed",
+      "M": 14,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m14_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "ce90d0f6a80299694d9d198cf39221f1fafbfc050cffddb897119e188221f3c3"
+    },
+    {
+      "id": "c_m15",
+      "group": "closed",
+      "M": 15,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m15_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "aced7f23a10009f171c6dd81a1444c39568b0a07d22da28c288f30001ba18281"
+    },
+    {
+      "id": "c_m15",
+      "group": "closed",
+      "M": 15,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m15_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "8b666961b18c1b93b44a4ced92de4314a8c3fc3fb76f81281ee2a7cfdb4b9251"
+    },
+    {
+      "id": "c_m15",
+      "group": "closed",
+      "M": 15,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m15_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "431f01b87944b2a782eb817f6284cda132052b5c3795a50c4dace7ed34fdf67f"
+    },
+    {
+      "id": "c_m15",
+      "group": "closed",
+      "M": 15,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m15_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "642ffe34bf37062731e59eed232e7224c7fae61277e3f33466c0f851ee4c703e"
+    },
+    {
+      "id": "c_m16",
+      "group": "closed",
+      "M": 16,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m16_r01",
+      "rep": 1,
+      "seeds": [
+        10103,
+        22114,
+        34125,
+        46136,
+        58147,
+        70158,
+        82169
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "f4f11dbdfa33a4d508bfe91b3fd1d6385d39cde38f4b62a235e8cf8431650cef"
+    },
+    {
+      "id": "c_m16",
+      "group": "closed",
+      "M": 16,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m16_r02",
+      "rep": 2,
+      "seeds": [
+        29110,
+        41121,
+        53132,
+        65143,
+        77154,
+        89165,
+        101176
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "2fe88801668313dad1c7d54ad30810c4a226bcba476355f911c3c65505bea13c"
+    },
+    {
+      "id": "c_m16",
+      "group": "closed",
+      "M": 16,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m16_r03",
+      "rep": 3,
+      "seeds": [
+        48117,
+        60128,
+        72139,
+        84150,
+        96161,
+        108172,
+        120183
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "850d94ecc52fea4aaebfe109e11027534ab51d38d514aa47b0fb545ba2217c03"
+    },
+    {
+      "id": "c_m16",
+      "group": "closed",
+      "M": 16,
+      "rate": 0.0,
+      "service": 1,
+      "arrival": 1,
+      "K1": 1,
+      "b1": 10,
+      "warm": 160000,
+      "duration": 2400000,
+      "bin": 15,
+      "run": "c_m16_r04",
+      "rep": 4,
+      "seeds": [
+        67124,
+        79135,
+        91146,
+        103157,
+        115168,
+        127179,
+        139190
+      ],
+      "sizes": [
+        1
+      ],
+      "model_sha256": "063849dec7dd3c1ee548a3ca73706e24f18ce79771224127d77c5cd7e705d7d0"
+    }
+  ]
+}

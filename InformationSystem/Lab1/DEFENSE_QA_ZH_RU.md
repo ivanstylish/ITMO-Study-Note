@@ -68,7 +68,7 @@ Hibernate дополнительно предоставляет Session, Session
 
 **中文**
 
-Jakarta Persistence，即 JPA，是对象持久化标准，不是具体 ORM 实现。它定义实体映射、生命周期、持久化上下文和查询 API，由 EclipseLink、Hibernate 等 provider 实现，并通过 JDBC 连接数据库。
+Jakarta Persistence，即 JPA，是对象持久化标准。它定义实体映射、生命周期、持久化上下文和查询 API，由 EclipseLink、Hibernate 等 provider 实现，并通过 JDBC 连接数据库。
 
 实体使用 @Entity、@Id 等注解，通过 @Table、@Column 和关联注解描述映射。EntityManagerFactory 创建 EntityManager，后者管理持久化上下文中的实体。主要操作有 persist、find、merge、remove、flush、refresh；查询可用 JPQL、Criteria API 或原生 SQL。
 
@@ -76,7 +76,7 @@ Jakarta Persistence，即 JPA，是对象持久化标准，不是具体 ORM 实�
 
 **Русский**
 
-Jakarta Persistence, или JPA, — стандарт персистентности объектов, а не конкретная ORM-библиотека. Он определяет отображение, жизненный цикл, контекст персистентности и API запросов. Провайдеры, например EclipseLink и Hibernate, реализуют стандарт и взаимодействуют с БД через JDBC.
+Jakarta Persistence, или JPA, — стандарт персистентности объектов. Он определяет отображение, жизненный цикл, контекст персистентности и API запросов. Провайдеры, например EclipseLink и Hibernate, реализуют стандарт и взаимодействуют с БД через JDBC.
 
 Сущность обозначается @Entity и имеет @Id. Отображение задают @Table, @Column и аннотации связей. EntityManagerFactory создаёт EntityManager, управляющий сущностями в контексте персистентности. Основные операции: persist, find, merge, remove, flush и refresh. Доступны JPQL, Criteria API и native SQL.
 

@@ -3,5 +3,6 @@
     "java.configuration.updateBuildConfiguration": "interactive",
     "C_Cpp.errorSquiggles": "disabled",
     "svg.preview.background": "editor",
-    "markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true
+    "markdown-preview-enhanced.automaticallyShowPreviewOfMarkdownBeingEdited": true,
+    "cmake.sourceDirectory": "D:/Study-Note/OperatingSystem/Lab/lab3-vtpc-lru"
 }

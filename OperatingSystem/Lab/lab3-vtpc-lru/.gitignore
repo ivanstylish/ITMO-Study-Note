@@ -1,0 +1,9 @@
+# CMake
+build/
+build-asan/
+
+# Clangd
+.cache/
+
+# Python
+__pycache__/

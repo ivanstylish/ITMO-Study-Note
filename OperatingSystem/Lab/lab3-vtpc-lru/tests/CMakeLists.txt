@@ -1,0 +1,11 @@
+add_executable(vtpc_checks vtpc_checks.c)
+target_link_libraries(vtpc_checks PRIVATE vtpc)
+target_compile_features(vtpc_checks PRIVATE c_std_11)
+
+add_test(NAME vtpc_api_and_libc COMMAND vtpc_checks api)
+add_test(NAME vtpc_lru_three_blocks COMMAND vtpc_checks lru)
+set_tests_properties(vtpc_lru_three_blocks PROPERTIES ENVIRONMENT "VTPC_CACHE_BLOCKS=3")
+add_test(NAME vtpc_dirty_retry_one_block COMMAND vtpc_checks retry)
+set_tests_properties(vtpc_dirty_retry_one_block PROPERTIES ENVIRONMENT "VTPC_CACHE_BLOCKS=1")
+add_test(NAME vtpc_direct_io COMMAND vtpc_checks direct)
+set_tests_properties(vtpc_direct_io PROPERTIES ENVIRONMENT "VTPC_CACHE_BLOCKS=1")

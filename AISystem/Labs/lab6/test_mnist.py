@@ -12,6 +12,18 @@ from mnist_lab.training import train_epoch, evaluate
 
 
 class Checks(unittest.TestCase):
+    def assert_gradient(self, name, analytic, numeric):
+        threshold = 1e-7
+        scale = np.linalg.norm(analytic) + np.linalg.norm(numeric)
+        relative = np.linalg.norm(analytic - numeric) / max(scale, np.finfo(np.float64).eps)
+        try:
+            np.testing.assert_allclose(analytic, numeric, atol=1e-8)
+            self.assertLessEqual(relative, threshold)
+        except AssertionError:
+            print(f'GRADIENT {name} relative={relative:.6e} threshold={threshold:.0e} FAIL')
+            raise
+        print(f'GRADIENT {name} relative={relative:.6e} threshold={threshold:.0e} PASS')
+
     def test_linear_gradient(self):
         rng = np.random.default_rng(2)
         layer = Linear(3, 2, rng)
@@ -19,7 +31,7 @@ class Checks(unittest.TestCase):
         x, dy = rng.normal(size=(4, 3)), rng.normal(size=(4, 2))
         layer.forward(x)
         dx = layer.backward(dy)
-        for values, analytic in ((x, dx), (layer.W, layer.dW), (layer.b, layer.db)):
+        for name, values, analytic in (('dX', x, dx), ('dW', layer.W, layer.dW), ('db', layer.b, layer.db)):
             numeric = np.zeros_like(values)
             for index in np.ndindex(values.shape):
                 old = values[index]
@@ -29,7 +41,7 @@ class Checks(unittest.TestCase):
                 minus = (layer.forward(x) * dy).sum()
                 values[index] = old
                 numeric[index] = (plus - minus) / 2e-5
-            np.testing.assert_allclose(analytic, numeric, atol=1e-8)
+            self.assert_gradient('Linear.' + name, analytic, numeric)
 
     def test_network_gradient(self):
         model = Network([3, 4, 10])
@@ -40,7 +52,7 @@ class Checks(unittest.TestCase):
         targets, criterion = one_hot(np.array([2, 5])), SoftmaxWithLoss()
         criterion.forward(model.forward(x), targets)
         model.backward(criterion.backward())
-        for parameter, gradient in model.parameters():
+        for name, (parameter, gradient) in zip(('W1', 'b1', 'W2', 'b2'), model.parameters(), strict=True):
             numeric = np.zeros_like(parameter)
             for index in np.ndindex(parameter.shape):
                 old = parameter[index]
@@ -50,7 +62,7 @@ class Checks(unittest.TestCase):
                 minus = criterion.forward(model.forward(x), targets)
                 parameter[index] = old
                 numeric[index] = (plus - minus) / 2e-5
-            np.testing.assert_allclose(gradient, numeric, atol=1e-8)
+            self.assert_gradient('Network.' + name, gradient, numeric)
 
     def test_stable_loss(self):
         loss = SoftmaxWithLoss()
@@ -120,6 +132,12 @@ class Checks(unittest.TestCase):
             self.assertAlmostEqual(float((a*yy).sum()/a.sum()), 13.5, delta=0.6)
             Image.new('L', (80, 80), 'white').save(path)
             with self.assertRaises(ValueError): preprocess_image(path)
+            sparse = Image.new('L', (700, 700), 'white')
+            sparse.putpixel((20, 20), 0)
+            sparse.putpixel((650, 650), 0)
+            sparse.save(path)
+            with self.assertRaisesRegex(ValueError, 'No digit remains after resizing'):
+                preprocess_image(path)
 
     def test_training_learns(self):
         rng = np.random.default_rng(5)

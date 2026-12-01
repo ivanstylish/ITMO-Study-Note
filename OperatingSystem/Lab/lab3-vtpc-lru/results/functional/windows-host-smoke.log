@@ -1,0 +1,32 @@
+Windows host smoke test with a temporary POSIX adaptation.
+Alignment, the hard-link alias and RLIMIT_FSIZE were simulated. Linux Direct I/O, Linux permissions and kernel persistence were not tested.
+The program sources and assertions were compiled with Clang. Graph hashes were compared with a byte-for-byte Python reference for the original data and for the value updates.
+
+clang version 21.1.8
+Permissions assertion skipped under root.
+PASS api
+1,2,3,1,4: block 2 evicted; hits=1 misses=4 evictions=1 hit_rate=20%
+PASS lru
+PASS retry
+PASS direct
+
+Iteration 1/1 (read): traversing host-sequential-libc.bin ... OK (5459 nodes processed)
+Iteration 1/1 (read): traversing host-sequential-direct.bin ... OK (5459 nodes processed)
+Iteration 1/1 (read): traversing host-sequential-vtpc.bin ... OK (5459 nodes processed)
+VTPC_STATS 5448 32 0 0
+PASS graph sequential writing=False vertices=5459 sha256=4196ae2cd68ac89a9a459793455e9cd06e6894f7d10ce2a8a24d7fc4f581fc40
+Iteration 1/1 (write): traversing host-sequential-libc.bin ... OK (5459 nodes processed)
+Iteration 1/1 (write): traversing host-sequential-direct.bin ... OK (5459 nodes processed)
+Iteration 1/1 (write): traversing host-sequential-vtpc.bin ... OK (5459 nodes processed)
+VTPC_STATS 16355 64 0 32
+PASS graph sequential writing=True vertices=5459 sha256=4967cf1719b700a11f8a93893a5bed023e6a58615cc4209015587289f8071946
+Iteration 1/1 (read): traversing host-chain-libc.bin ... OK (5459 nodes processed)
+Iteration 1/1 (read): traversing host-chain-direct.bin ... OK (5459 nodes processed)
+Iteration 1/1 (read): traversing host-chain-vtpc.bin ... OK (5459 nodes processed)
+VTPC_STATS 21803 96 0 32
+PASS graph chain writing=False vertices=5459 sha256=c826c7c42f129b1b1d6e26274f0c274125fbca7a676f3f50fdeac062c95b19e2
+Iteration 1/1 (write): traversing host-chain-libc.bin ... OK (5459 nodes processed)
+Iteration 1/1 (write): traversing host-chain-direct.bin ... OK (5459 nodes processed)
+Iteration 1/1 (write): traversing host-chain-vtpc.bin ... OK (5459 nodes processed)
+VTPC_STATS 32710 128 0 64
+PASS graph chain writing=True vertices=5459 sha256=0ab9fa5b3a793de5c6946facf4c6dc6216797e822598ba124c29d5641517af3f

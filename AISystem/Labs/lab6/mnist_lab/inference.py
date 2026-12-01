@@ -27,16 +27,24 @@ def preprocess_image(path):
     canvas = Image.new('L', (28, 28))
     canvas.paste(crop, ((28-crop.width)//2, (28-crop.height)//2))
     pixels = np.asarray(canvas, dtype=np.float32)
+    mass = pixels.sum()
+    if mass == 0:
+        raise ValueError('No digit remains after resizing: use a wider stroke.')
     yy, xx = np.indices(pixels.shape)
-    dx = round(13.5 - float((pixels * xx).sum() / pixels.sum()))
-    dy = round(13.5 - float((pixels * yy).sum() / pixels.sum()))
+    dx = round(13.5 - float((pixels * xx).sum() / mass))
+    dy = round(13.5 - float((pixels * yy).sum() / mass))
     centered = Image.new('L', (28, 28))
     centered.paste(canvas, (dx, dy))  # Paste clips rather than wrapping pixels.
     return np.asarray(centered, dtype=np.float32) / 255
 
 
 def predict_image(model, path):
-    pixels = preprocess_image(path)
+    return predict_pixels(model, preprocess_image(path))
+
+
+def predict_pixels(model, pixels):
+    if pixels.shape != (28, 28):
+        raise ValueError('Expected a 28 × 28 preprocessed image.')
     logits = model.forward(pixels[None])
     probs = np.exp(logits - logits.max())
     probs /= probs.sum()

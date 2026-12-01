@@ -1,0 +1,24 @@
+{
+  "source": "../../lab1/tmp/analysis/variant115/results.json",
+  "sha256": "870c7e154bb57488d39a45a0aef27d79976791e8b0e10129b897e07ee5d666b1",
+  "unit": "s (model scale in Part 1)",
+  "ignored": [],
+  "n": 300,
+  "minimum": 0.05355200418497903,
+  "maximum": 283.16691225129165,
+  "mean": 19.59074924921623,
+  "variance": 1184.8497445872547,
+  "sd": 34.421646453754285,
+  "cv": 1.7570357323179662,
+  "fit": {
+    "kind": "h2",
+    "p": 0.3,
+    "mean1": 50.1613397437071,
+    "mean2": 6.48906760872016
+  },
+  "goodness_of_fit": {
+    "statistic": 0.19,
+    "critical_0_05": 0.11104353500617076,
+    "passes_0_05": false
+  }
+}

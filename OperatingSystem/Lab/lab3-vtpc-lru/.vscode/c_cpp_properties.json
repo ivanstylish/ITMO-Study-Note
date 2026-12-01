@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "Linux (WSL)",
+      "compilerPath": "/usr/bin/gcc",
+      "includePath": [
+        "${workspaceFolder}/lib",
+        "${workspaceFolder}/test/lib"
+      ],
+      "defines": [
+        "_FILE_OFFSET_BITS=64"
+      ],
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++23",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}

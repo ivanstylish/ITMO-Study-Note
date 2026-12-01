@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "VTPC: Debug LRU (WSL)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${env:HOME}/.cache/vtpc-lru/vscode/vtpc_checks",
+      "args": ["lru"],
+      "cwd": "${env:HOME}/.cache/vtpc-lru/vscode",
+      "environment": [
+        {"name": "VTPC_CACHE_BLOCKS", "value": "3"}
+      ],
+      "MIMode": "gdb",
+      "miDebuggerPath": "/usr/bin/gdb",
+      "stopAtEntry": true,
+      "externalConsole": false,
+      "preLaunchTask": "VTPC: Build for WSL debugging"
+    }
+  ]
+}

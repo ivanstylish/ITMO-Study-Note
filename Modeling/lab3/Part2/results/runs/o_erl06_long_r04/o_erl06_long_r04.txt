@@ -1,0 +1,145 @@
+* M3 queueing network | ITMO UIR 3 part 2 | A38/B10
+* Edit the parameters of a saved copy and recreate the simulation.
+Population EQU 0
+ArrivalRate EQU 0.0196334375
+MeanGap EQU 50.933515845098
+ArrivalMode EQU 1
+ServiceMode EQU 2
+MeanOne EQU 10
+MeanTwo EQU 12
+MeanThree EQU 15.5
+MeanFour EQU 25
+WarmTime EQU 2000000
+SampleTime EQU 40000000
+LongProb EQU 0.112701665379258
+LongMean EQU 53.2379000772445
+ShortMean EQU 6.76209992275549
+
+PoolOne STORAGE 1
+PoolTwo STORAGE 1
+PoolThree STORAGE 2
+PoolFour STORAGE 2
+WNetwork TABLE P$TotalW,0,240,71
+TNetwork TABLE P$NetT,240,240,70
+WOne TABLE P$NodeW,0,240,71
+TOne TABLE P$NodeT,240,240,70
+WTwo TABLE P$NodeW,0,12,71
+TTwo TABLE P$NodeT,12,12,70
+WThree TABLE P$NodeW,0,5,71
+TThree TABLE P$NodeT,5,5,70
+WFour TABLE P$NodeW,0,10,71
+TFour TABLE P$NodeT,10,10,70
+STwo TABLE P$SvcTwo,12,12,70
+INITIAL X$JobsIn,0
+INITIAL X$JobsOut,0
+
+PROCEDURE GetGap() BEGIN
+    IF (ArrivalMode = 2) THEN RETURN MeanGap;
+    RETURN Exponential(6,0,MeanGap);
+END;
+PROCEDURE GetTwo() BEGIN
+    IF (ServiceMode = 2) THEN RETURN Exponential(3,0,6) + Exponential(7,0,6);
+    IF (ServiceMode = 3) THEN BEGIN
+        IF (Uniform(7,0,1) < LongProb) THEN RETURN Exponential(3,0,LongMean);
+        RETURN Exponential(3,0,ShortMean);
+    END;
+    RETURN Exponential(3,0,MeanTwo);
+END;
+
+* This generator is the only entry from outside the network.
+NewJobs   GENERATE (GetGap())
+          SAVEVALUE JobsIn+,1
+Cycle     QUEUE Whole
+          ASSIGN CycleAt,AC1
+          ASSIGN TotalW,0
+
+* Each node has a common FCFS line and a pool of identical servers.
+NodeOne   ASSIGN NodeAt,AC1
+          QUEUE LineOne
+          ENTER PoolOne
+          DEPART LineOne
+          ASSIGN NodeW,(AC1-P$NodeAt)
+          ASSIGN TotalW+,P$NodeW
+          ADVANCE (Exponential(2,0,MeanOne))
+DoneOne   LEAVE PoolOne
+          TEST GE P$NodeAt,WarmTime,Route
+          ASSIGN NodeT,(AC1-P$NodeAt)
+          TABULATE WOne
+          TABULATE TOne
+
+* One draw gives p10=.2, p12=.5, p13=.1, p14=.2.
+Route     ASSIGN Draw,(Uniform(1,0,1))
+          TEST L P$Draw,0.2,TryTwo
+ToZero    TRANSFER ,CycleEnd
+TryTwo    TEST L P$Draw,0.7,TryThree
+ToTwo     TRANSFER ,NodeTwo
+TryThree  TEST L P$Draw,0.8,NodeFour
+ToThree   TRANSFER ,NodeThree
+
+NodeTwo   ASSIGN NodeAt,AC1
+          QUEUE LineTwo
+          ENTER PoolTwo
+          DEPART LineTwo
+          ASSIGN NodeW,(AC1-P$NodeAt)
+          ASSIGN TotalW+,P$NodeW
+          ASSIGN SvcTwo,(GetTwo())
+          ADVANCE P$SvcTwo
+DoneTwo   LEAVE PoolTwo
+          TEST GE P$NodeAt,WarmTime,NodeOne
+          ASSIGN NodeT,(AC1-P$NodeAt)
+          TABULATE WTwo
+          TABULATE TTwo
+          TABULATE STwo
+          TRANSFER ,NodeOne
+
+NodeThree ASSIGN NodeAt,AC1
+          QUEUE LineThree
+          ENTER PoolThree
+          DEPART LineThree
+          ASSIGN NodeW,(AC1-P$NodeAt)
+          ASSIGN TotalW+,P$NodeW
+          ADVANCE (Exponential(4,0,MeanThree))
+DoneThree LEAVE PoolThree
+          TEST GE P$NodeAt,WarmTime,NodeOne
+          ASSIGN NodeT,(AC1-P$NodeAt)
+          TABULATE WThree
+          TABULATE TThree
+          TRANSFER ,NodeOne
+
+NodeFour  ASSIGN NodeAt,AC1
+          QUEUE LineFour
+          ENTER PoolFour
+          DEPART LineFour
+          ASSIGN NodeW,(AC1-P$NodeAt)
+          ASSIGN TotalW+,P$NodeW
+          ADVANCE (Exponential(5,0,MeanFour))
+DoneFour  LEAVE PoolFour
+          TEST GE P$NodeAt,WarmTime,NodeOne
+          ASSIGN NodeT,(AC1-P$NodeAt)
+          TABULATE WFour
+          TABULATE TFour
+          TRANSFER ,NodeOne
+
+CycleEnd  DEPART Whole
+          SAVEVALUE JobsOut+,1
+          TEST GE P$CycleAt,WarmTime,CycleNext
+          ASSIGN NetT,(AC1-P$CycleAt)
+          TABULATE WNetwork
+          TABULATE TNetwork
+CycleNext TERMINATE 0
+
+* Timers have higher priority than jobs at the measurement boundaries.
+WarmTimer GENERATE WarmTime,,,1,127
+          SAVEVALUE WarmIn,X$JobsIn
+          SAVEVALUE WarmOut,X$JobsOut
+          SAVEVALUE InitN,Q$Whole
+          TERMINATE 1
+EndTimer  GENERATE (WarmTime+SampleTime),,,1,127
+          SAVEVALUE FinalN,Q$Whole
+          TERMINATE 1
+
+* Run START 1,NP, then RESET, then START 1.
+RMULT 67124,79135,91146,103157,115168,127179,139190
+START 1,NP
+RESET
+START 1

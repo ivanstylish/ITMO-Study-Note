@@ -1,0 +1,37 @@
+{
+  "datasets": {
+    "uir1": {
+      "source": "../../lab1/tmp/analysis/variant115/results.json",
+      "kind": "uir1",
+      "unit": "s (model scale in Part 1)",
+      "fit": {"kind": "h2", "p": 0.3, "mean1": 50.1613397437071, "mean2": 6.48906760872016}
+    },
+    "preview": {
+      "source": "../текстовый-файл.txt",
+      "kind": "text",
+      "unit": "model time unit; measured seconds unspecified",
+      "ignored_footer": "✕Merlin",
+      "fit": {"kind": "h2_balanced"}
+    }
+  },
+  "structure": {"servers": 3, "buffer": 3},
+  "transition_loads": [0.1, 0.3, 0.5, 0.7, 0.9],
+  "transition_sizes": [10, 50, 100, 200, 300, 500, 1000, 3000, 10000, 30000, 100000],
+  "comparison_loads": [0.5, 0.75, 0.95, 0.99],
+  "buffer_loads": [0.5, 0.9],
+  "buffer_sizes": [1, 2, 5, 10, 20, 50, 100],
+  "buffer_checks": {"50": [15, 16], "90": [81, 82]},
+  "comparison_size": 100000,
+  "reference_size": 100000,
+  "seed_base": [12347, 23497, 34589, 45697, 56779, 67891, 78901],
+  "seed_stride": 20011,
+  "stability": {
+    "replications": 8,
+    "relative_change": 0.05,
+    "relative_ci": 0.1,
+    "absolute_time_fraction_of_a": 0.01,
+    "absolute_loss": 0.002,
+    "absolute_utilization": 0.01,
+    "consecutive_sizes": 3
+  }
+}

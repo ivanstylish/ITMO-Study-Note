@@ -1,0 +1,14 @@
+test_linear_gradient (test_mnist.Checks.test_linear_gradient) ... ok
+test_network_gradient (test_mnist.Checks.test_network_gradient) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.294s
+
+OK
+GRADIENT Linear.dX relative=5.037230e-12 threshold=1e-07 PASS
+GRADIENT Linear.dW relative=8.092463e-12 threshold=1e-07 PASS
+GRADIENT Linear.db relative=2.156701e-11 threshold=1e-07 PASS
+GRADIENT Network.W1 relative=4.326720e-11 threshold=1e-07 PASS
+GRADIENT Network.b1 relative=3.343998e-11 threshold=1e-07 PASS
+GRADIENT Network.W2 relative=5.449049e-11 threshold=1e-07 PASS
+GRADIENT Network.b2 relative=2.847674e-11 threshold=1e-07 PASS

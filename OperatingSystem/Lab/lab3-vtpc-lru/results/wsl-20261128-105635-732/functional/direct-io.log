@@ -1,0 +1,2 @@
+PASS direct
+O_DIRECT; reads=2; writes=2; aligned=4096; final EOF=8198

@@ -12,7 +12,7 @@ NumPy 手写网络、反向传播、Adam 和 IDX 加载器。所有计算代码�
 & 'D:\Study-Note\AISystem\Labs\lab6\run.ps1' -Mode Predict -Image 'D:\图片\我的数字.png'
 ```
 
-Notebook 模式打开 JupyterLab，双击 `defense.ipynb`，选择 Python 3 内核，逐格运行。启动器使用本实验 `.venv` 的 Jupyter；第一格会打印实际解释器路径。不要选择其他实验或系统 Python 的内核。
+Notebook 模式打开 JupyterLab，双击 `defense.ipynb`，选择本实验 `.venv` 的 Python 内核。完成导入和模型加载后，修改 `IMAGE_PATH` 并执行第 3–5 节的单元格即可换图。
 
 如 PowerShell 阻止执行脚本，可用：
 
@@ -71,8 +71,8 @@ PyCharm：打开 lab6，解释器选择本目录 `.venv\Scripts\python.exe`。�
 
 实际指标在 `output/summary.json`，每轮记录在 `history_A.csv` 等文件，最佳权重为 `output/best_model.npz`。四组使用相同 seed=42、54,000/6,000 划分、batch=128、Adam lr=0.001。每组最佳 epoch 由 val accuracy 决定，同分比较 val loss；最终只评价所选模型的官方测试集。
 
-用 Paint 准备 2–3 张单个数字的图片，放在 `drawings`，命名如 `2.png`、`7.png`、`9.png`。白底黑笔、适中粗细，避免文字、多位数字、边框。执行 Drawings 后再执行 Report。报告在不足两张本人手绘图或前三张均识别错误时使用 `_проект` 后缀。控制问题只在独立 MD 中。
+本人手绘自测记录在 `output/drawings.json`。答辩时直接用 Notebook 指定老师画的图片路径。Report 模式使用现有实验结果和梯度检查日志，从备份保留封面及代码附录。控制问题见独立 MD。
 
 本实验不实现选做 CNN。一个 seed 的架构比较不代表统计显著性；高 MNIST 测试准确率不能保证任意外部图片正确。
 
-本次真实训练：最佳 D，val 98.0833%，test **98.24%**（176/10000 个错误），训练与全量评估合计约 173 秒。十项检查通过，干净内核执行笔记本通过，本机 JupyterLab 页面已验证 HTTP 200。本人手绘 2、6、7 已实测，结果为 2→2、6→5、7→7，正确 2/3，满足实践要求。正式报告为 Лабораторная_работа_6.docx，已补入三张原图、处理图、概率和误判分析。旧 _проект 文件仅供历史参考。
+本次训练最佳模型为 D，val 98.0833%，test **98.24%**（误判 176/10000）。本人 Paint 自测为 2→2、6→5、7→7。正式答辩结果待现场记录。报告及验证结果见 [修订与验证](修订与验证.md)。

@@ -1,0 +1,328 @@
+GPSS World Simulation Report - tr_b_p_90_r01.136.1
+
+
+
+
+
+                   Sunday, November 29, 2026 10:51:19  
+
+
+
+           START TIME           END TIME  BLOCKS  FACILITIES  STORAGES
+
+                0.000             77.325    41        3          1
+
+
+
+
+
+              NAME                       VALUE  
+
+          ARRIVALS                    10017.000
+
+          ARRIVE                          1.000
+
+          BUFFERCAP                       3.000
+
+          CHECKROOM                       9.000
+
+          CHOSEN                      10028.000
+
+          COMPLETED                   10018.000
+
+          DESKONE                     10029.000
+
+          DESKTHREE                   10031.000
+
+          DESKTWO                     10030.000
+
+          DONE                           39.000
+
+          DRAW                        UNSPECIFIED
+
+          DROP                           41.000
+
+          FINISHED                       32.000
+
+          FLOWMODE                        3.000
+
+          FREEONE                     UNSPECIFIED
+
+          FREETHREE                   UNSPECIFIED
+
+          FREETWO                     UNSPECIFIED
+
+          GETGAP                      10000.000
+
+          GETSERVICE                  10001.000
+
+          JOINLINE                       12.000
+
+          LIMITROOM                      11.000
+
+          LOSSES                      10019.000
+
+          MEANGAP                        10.884
+
+          MEANSVC                        29.386
+
+          PICKSERVER                  10002.000
+
+          RECORDDONE                     38.000
+
+          REJECTED                       40.000
+
+          RUNCODE                  201884672.000
+
+          SERVERS                         3.000
+
+          SLOTS                       10021.000
+
+          STAYHIST                    10023.000
+
+          SVCHIST                     10024.000
+
+          SVCMEANONE                    130.371
+
+          SVCMEANTWO                     16.559
+
+          SVCMODE                         1.000
+
+          SVCPROB                         0.113
+
+          SVCVALUE                    10025.000
+
+          TRACECURSOR                 10016.000
+
+          TRACEDATA                   10015.000
+
+          TRACELENGTH                     1.000
+
+          TRACESCALE                      0.556
+
+          TRYTWO                         24.000
+
+          USESERVER                      17.000
+
+          USETHREE                       29.000
+
+          WAITHIST                    10022.000
+
+          WAITING                     10026.000
+
+          WAITVALUE                   10027.000
+
+          WONE                        UNSPECIFIED
+
+          WTHREE                      UNSPECIFIED
+
+          WTWO                        UNSPECIFIED
+
+          ZEROWAIT                    10020.000
+
+
+
+
+
+ LABEL              LOC  BLOCK TYPE     ENTRY COUNT CURRENT COUNT RETRY
+
+ARRIVE              1    GENERATE            13             0       0
+
+                    2    SAVEVALUE           13             0       0
+
+                    3    MARK                13             0       0
+
+                    4    ASSIGN              13             0       0
+
+                    5    TEST                13             0       0
+
+                    6    TEST                11             0       0
+
+                    7    ENTER                7             0       0
+
+                    8    TRANSFER             7             0       0
+
+CHECKROOM           9    TEST                 6             0       0
+
+                   10    TRANSFER             0             0       0
+
+LIMITROOM          11    TEST                 6             0       0
+
+JOINLINE           12    QUEUE                6             0       0
+
+                   13    PRIORITY             6             0       0
+
+                   14    ENTER                6             0       0
+
+                   15    DEPART               6             0       0
+
+                   16    PRIORITY             6             0       0
+
+USESERVER          17    ASSIGN              13             0       0
+
+                   18    ASSIGN              13             0       0
+
+                   19    TEST                13             0       0
+
+                   20    SEIZE                4             0       0
+
+                   21    ADVANCE              4             1       0
+
+                   22    RELEASE              3             0       0
+
+                   23    TRANSFER             3             0       0
+
+TRYTWO             24    TEST                 9             0       0
+
+                   25    SEIZE                3             0       0
+
+                   26    ADVANCE              3             1       0
+
+                   27    RELEASE              2             0       0
+
+                   28    TRANSFER             2             0       0
+
+USETHREE           29    SEIZE                6             0       0
+
+                   30    ADVANCE              6             1       0
+
+                   31    RELEASE              5             0       0
+
+FINISHED           32    LEAVE               10             0       0
+
+                   33    TABULATE            10             0       0
+
+                   34    TABULATE            10             0       0
+
+                   35    TABULATE            10             0       0
+
+                   36    TEST                10             0       0
+
+                   37    SAVEVALUE            6             0       0
+
+RECORDDONE         38    SAVEVALUE           10             0       0
+
+DONE               39    TERMINATE           10             0       0
+
+REJECTED           40    SAVEVALUE            0             0       0
+
+DROP               41    TERMINATE            0             0       0
+
+
+
+
+
+FACILITY         ENTRIES  UTIL.   AVE. TIME AVAIL. OWNER PEND INTER RETRY DELAY
+
+ DESKONE              4    0.932      18.024  1       12    0    0     0      0
+
+ DESKTWO              3    0.646      16.639  1        5    0    0     0      0
+
+ DESKTHREE            6    0.645       8.310  1       13    0    0     0      0
+
+
+
+
+
+QUEUE              MAX CONT. ENTRY ENTRY(0) AVE.CONT. AVE.TIME   AVE.(-0) RETRY
+
+ WAITING             2    0      6      0     0.431      5.561      5.561   0
+
+
+
+
+
+STORAGE            CAP. REM. MIN. MAX.  ENTRIES AVL.  AVE.C. UTIL. RETRY DELAY
+
+ SLOTS               3    0   0     3       13   1    2.223  0.741    0    0
+
+
+
+
+
+TABLE              MEAN    STD.DEV.       RANGE           RETRY FREQUENCY CUM.%
+
+ WAITHIST          1.757    3.337                           0
+
+                                       _  -        0.000             6    60.00
+
+                                   0.000  -        5.877             2    80.00
+
+                                   5.877  -       11.754             2   100.00
+
+ STAYHIST         14.092   11.140                           0
+
+                                       _  -        5.877             3    30.00
+
+                                   5.877  -       11.754             2    50.00
+
+                                  11.754  -       17.632             2    70.00
+
+                                  17.632  -       23.509             1    80.00
+
+                                  23.509  -       29.386             0    80.00
+
+                                  29.386  -       35.263             2   100.00
+
+ SVCHIST          12.335   11.695                           0
+
+                                       _  -        5.877             4    40.00
+
+                                   5.877  -       11.754             2    60.00
+
+                                  11.754  -       17.632             1    70.00
+
+                                  17.632  -       23.509             1    80.00
+
+                                  23.509  -       29.386             1    90.00
+
+                                  29.386  -       35.263             1   100.00
+
+
+
+
+
+SAVEVALUE               RETRY       VALUE
+
+ ARRIVALS                 0         13.000                            
+
+ COMPLETED                0         10.000                            
+
+ LOSSES                   0              0                            
+
+ ZEROWAIT                 0          6.000                            
+
+
+
+
+
+FEC XN   PRI         BDT      ASSEM  CURRENT  NEXT  PARAMETER    VALUE
+
+    14    0          86.397     14      0      1
+
+    12    0          93.873     12     21     22
+
+                                                    SVCVALUE     19.413
+
+                                                    CHOSEN        1.000
+
+                                                    WAITVALUE    11.604
+
+     5    0         102.110      5     26     27
+
+                                                    SVCVALUE     70.443
+
+                                                    CHOSEN        2.000
+
+                                                    WAITVALUE     0.000
+
+    13    0         109.834     13     30     31
+
+                                                    SVCVALUE     32.509
+
+                                                    CHOSEN        3.000
+
+                                                    WAITVALUE     4.191
+
+
+

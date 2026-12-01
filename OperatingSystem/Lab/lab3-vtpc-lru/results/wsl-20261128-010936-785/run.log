@@ -1,0 +1,102 @@
+CMake unavailable. Building the same sources with gcc and g++.
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/lib/cmp_file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/exception.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/file.hpp:10,
+                 from test/lib/file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/file.hpp:10,
+                 from test/lib/log_file.hpp:8,
+                 from test/lib/log_file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_basic.cpp:6:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_random.cpp:12:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_seq.cpp:8:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/tests/vtpc_checks api
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/tests/vtpc_checks lru
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/tests/vtpc_checks retry
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/tests/vtpc_checks direct
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/test/test_basic
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/test/test_seq
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/test/test_random
+strace -y -qq -e trace=openat,pread64,pwrite64,ftruncate,fsync -o /home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/evidence/functional/direct-io.strace /home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build/tests/vtpc_checks direct
+Checks recorded in /home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/evidence/functional
+seq-large-read / warm: 5 matched runs per mode
+seq-large-read / cold-advised: 5 matched runs per mode
+rand-large-read / warm: 5 matched runs per mode
+rand-large-read / cold-advised: 5 matched runs per mode
+rand-small-repeat / warm: 5 matched runs per mode
+rand-small-repeat / cold-advised: 5 matched runs per mode
+seq-large-write / warm: 5 matched runs per mode
+seq-large-write / cold-advised: 5 matched runs per mode
+rand-small-write / warm: 5 matched runs per mode
+rand-small-write / cold-advised: 5 matched runs per mode
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/lib/cmp_file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/exception.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/file.hpp:10,
+                 from test/lib/file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/file.hpp:10,
+                 from test/lib/log_file.hpp:8,
+                 from test/lib/log_file.cpp:1:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_basic.cpp:6:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_random.cpp:12:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+In file included from test/lib/cmp_file.hpp:8,
+                 from test/test_seq.cpp:8:
+test/lib/exception.hpp:31:53: warning: ‘clang::lifetimebound’ scoped attribute directive ignored [-Wattributes]
+   31 | static auto operator<<(E&& e [[clang::lifetimebound]], const T& t) -> E&& {
+      |                                                     ^
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/tests/vtpc_checks api
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/tests/vtpc_checks lru
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/tests/vtpc_checks retry
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/tests/vtpc_checks direct
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/test/test_basic
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/test/test_seq
+/home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/build-asan/test/test_random
+Direct I/O trace skipped: disabled for this run
+Checks recorded in /home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2/evidence/asan
+
+Evidence: /mnt/d/Study-Note/OperatingSystem/Lab/lab3-vtpc-lru/results/wsl-20261128-010936-785
+WSL workspace: /home/ivanstylish/vtpc-lru-20261128-010936-785.SeqBH2

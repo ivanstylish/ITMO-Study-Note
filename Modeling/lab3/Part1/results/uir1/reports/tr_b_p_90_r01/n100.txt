@@ -1,0 +1,420 @@
+GPSS World Simulation Report - tr_b_p_90_r01.136.3
+
+
+
+
+
+                   Sunday, November 29, 2026 10:51:20  
+
+
+
+           START TIME           END TIME  BLOCKS  FACILITIES  STORAGES
+
+                0.000           1167.738    41        3          1
+
+
+
+
+
+              NAME                       VALUE  
+
+          ARRIVALS                    10017.000
+
+          ARRIVE                          1.000
+
+          BUFFERCAP                       3.000
+
+          CHECKROOM                       9.000
+
+          CHOSEN                      10028.000
+
+          COMPLETED                   10018.000
+
+          DESKONE                     10029.000
+
+          DESKTHREE                   10031.000
+
+          DESKTWO                     10030.000
+
+          DONE                           39.000
+
+          DRAW                        UNSPECIFIED
+
+          DROP                           41.000
+
+          FINISHED                       32.000
+
+          FLOWMODE                        3.000
+
+          FREEONE                     UNSPECIFIED
+
+          FREETHREE                   UNSPECIFIED
+
+          FREETWO                     UNSPECIFIED
+
+          GETGAP                      10000.000
+
+          GETSERVICE                  10001.000
+
+          JOINLINE                       12.000
+
+          LIMITROOM                      11.000
+
+          LOSSES                      10019.000
+
+          MEANGAP                        10.884
+
+          MEANSVC                        29.386
+
+          PICKSERVER                  10002.000
+
+          RECORDDONE                     38.000
+
+          REJECTED                       40.000
+
+          RUNCODE                  201884672.000
+
+          SERVERS                         3.000
+
+          SLOTS                       10021.000
+
+          STAYHIST                    10023.000
+
+          SVCHIST                     10024.000
+
+          SVCMEANONE                    130.371
+
+          SVCMEANTWO                     16.559
+
+          SVCMODE                         1.000
+
+          SVCPROB                         0.113
+
+          SVCVALUE                    10025.000
+
+          TRACECURSOR                 10016.000
+
+          TRACEDATA                   10015.000
+
+          TRACELENGTH                     1.000
+
+          TRACESCALE                      0.556
+
+          TRYTWO                         24.000
+
+          USESERVER                      17.000
+
+          USETHREE                       29.000
+
+          WAITHIST                    10022.000
+
+          WAITING                     10026.000
+
+          WAITVALUE                   10027.000
+
+          WONE                        UNSPECIFIED
+
+          WTHREE                      UNSPECIFIED
+
+          WTWO                        UNSPECIFIED
+
+          ZEROWAIT                    10020.000
+
+
+
+
+
+ LABEL              LOC  BLOCK TYPE     ENTRY COUNT CURRENT COUNT RETRY
+
+ARRIVE              1    GENERATE           102             0       0
+
+                    2    SAVEVALUE          102             0       0
+
+                    3    MARK               102             0       0
+
+                    4    ASSIGN             102             0       0
+
+                    5    TEST               102             0       0
+
+                    6    TEST                71             0       0
+
+                    7    ENTER               52             0       0
+
+                    8    TRANSFER            52             0       0
+
+CHECKROOM           9    TEST                50             0       0
+
+                   10    TRANSFER             0             0       0
+
+LIMITROOM          11    TEST                50             0       0
+
+JOINLINE           12    QUEUE               42             0       0
+
+                   13    PRIORITY            42             0       0
+
+                   14    ENTER               42             0       0
+
+                   15    DEPART              42             0       0
+
+                   16    PRIORITY            42             0       0
+
+USESERVER          17    ASSIGN              94             0       0
+
+                   18    ASSIGN              94             0       0
+
+                   19    TEST                94             0       0
+
+                   20    SEIZE               35             0       0
+
+                   21    ADVANCE             35             0       0
+
+                   22    RELEASE             35             0       0
+
+                   23    TRANSFER            35             0       0
+
+TRYTWO             24    TEST                59             0       0
+
+                   25    SEIZE               32             0       0
+
+                   26    ADVANCE             32             1       0
+
+                   27    RELEASE             31             0       0
+
+                   28    TRANSFER            31             0       0
+
+USETHREE           29    SEIZE               27             0       0
+
+                   30    ADVANCE             27             1       0
+
+                   31    RELEASE             26             0       0
+
+FINISHED           32    LEAVE               92             0       0
+
+                   33    TABULATE            92             0       0
+
+                   34    TABULATE            92             0       0
+
+                   35    TABULATE            92             0       0
+
+                   36    TEST                92             0       0
+
+                   37    SAVEVALUE           51             0       0
+
+RECORDDONE         38    SAVEVALUE           92             0       0
+
+DONE               39    TERMINATE           92             0       0
+
+REJECTED           40    SAVEVALUE            8             0       0
+
+DROP               41    TERMINATE            8             0       0
+
+
+
+
+
+FACILITY         ENTRIES  UTIL.   AVE. TIME AVAIL. OWNER PEND INTER RETRY DELAY
+
+ DESKONE             35    0.807      26.909  1        0    0    0     0      0
+
+ DESKTWO             32    0.764      27.863  1      102    0    0     0      0
+
+ DESKTHREE           27    0.738      31.902  1       97    0    0     0      0
+
+
+
+
+
+QUEUE              MAX CONT. ENTRY ENTRY(0) AVE.CONT. AVE.TIME   AVE.(-0) RETRY
+
+ WAITING             3    0     42      0     0.708     19.689     19.689   0
+
+
+
+
+
+STORAGE            CAP. REM. MIN. MAX.  ENTRIES AVL.  AVE.C. UTIL. RETRY DELAY
+
+ SLOTS               3    1   0     3       94   1    2.308  0.769    0    0
+
+
+
+
+
+TABLE              MEAN    STD.DEV.       RANGE           RETRY FREQUENCY CUM.%
+
+ WAITHIST          8.798   13.914                           0
+
+                                       _  -        0.000            51    55.43
+
+                                   0.000  -        5.877            10    66.30
+
+                                   5.877  -       11.754             7    73.91
+
+                                  11.754  -       17.632             3    77.17
+
+                                  17.632  -       23.509             3    80.43
+
+                                  23.509  -       29.386             4    84.78
+
+                                  29.386  -       35.263             5    90.22
+
+                                  35.263  -       41.141             6    96.74
+
+                                  41.141  -       47.018             3   100.00
+
+ STAYHIST         37.638   35.266                           0
+
+                                       _  -        5.877            15    16.30
+
+                                   5.877  -       11.754             8    25.00
+
+                                  11.754  -       17.632             8    33.70
+
+                                  17.632  -       23.509             9    43.48
+
+                                  23.509  -       29.386             5    48.91
+
+                                  29.386  -       35.263             9    58.70
+
+                                  35.263  -       41.141             8    67.39
+
+                                  41.141  -       47.018             6    73.91
+
+                                  47.018  -       52.895             3    77.17
+
+                                  52.895  -       58.772             3    80.43
+
+                                  58.772  -       64.649             3    83.70
+
+                                  64.649  -       70.527             1    84.78
+
+                                  70.527  -       76.404             2    86.96
+
+                                  76.404  -       82.281             2    89.13
+
+                                  82.281  -       88.158             1    90.22
+
+                                  88.158  -       94.036             2    92.39
+
+                                  94.036  -       99.913             1    93.48
+
+                                  99.913  -      105.790             0    93.48
+
+                                 105.790  -      111.667             1    94.57
+
+                                 111.667  -      117.544             0    94.57
+
+                                 117.544  -      123.422             0    94.57
+
+                                 123.422  -      129.299             1    95.65
+
+                                 129.299  -      135.176             1    96.74
+
+                                 135.176  -      141.053             1    97.83
+
+                                 141.053  -      146.931             1    98.91
+
+                                 146.931  -      152.808             0    98.91
+
+                                 152.808  -      158.685             0    98.91
+
+                                 158.685  -      164.562             1   100.00
+
+ SVCHIST          28.840   31.220                           0
+
+                                       _  -        5.877            19    20.65
+
+                                   5.877  -       11.754            13    34.78
+
+                                  11.754  -       17.632            11    46.74
+
+                                  17.632  -       23.509             8    55.43
+
+                                  23.509  -       29.386             7    63.04
+
+                                  29.386  -       35.263            12    76.09
+
+                                  35.263  -       41.141             6    82.61
+
+                                  41.141  -       47.018             1    83.70
+
+                                  47.018  -       52.895             2    85.87
+
+                                  52.895  -       58.772             1    86.96
+
+                                  58.772  -       64.649             2    89.13
+
+                                  64.649  -       70.527             2    91.30
+
+                                  70.527  -       76.404             1    92.39
+
+                                  76.404  -       82.281             1    93.48
+
+                                  82.281  -       88.158             0    93.48
+
+                                  88.158  -       94.036             0    93.48
+
+                                  94.036  -       99.913             1    94.57
+
+                                  99.913  -      105.790             1    95.65
+
+                                 105.790  -      111.667             0    95.65
+
+                                 111.667  -      117.544             1    96.74
+
+                                 117.544  -      123.422             1    97.83
+
+                                 123.422  -      129.299             0    97.83
+
+                                 129.299  -      135.176             0    97.83
+
+                                 135.176  -      141.053             1    98.91
+
+                                 141.053  -      146.931             0    98.91
+
+                                 146.931  -      152.808             0    98.91
+
+                                 152.808  -      158.685             0    98.91
+
+                                 158.685  -      164.562             1   100.00
+
+
+
+
+
+SAVEVALUE               RETRY       VALUE
+
+ ARRIVALS                 0        102.000                            
+
+ COMPLETED                0         92.000                            
+
+ LOSSES                   0          8.000                            
+
+ ZEROWAIT                 0         51.000                            
+
+
+
+
+
+FEC XN   PRI         BDT      ASSEM  CURRENT  NEXT  PARAMETER    VALUE
+
+   103    0        1172.423    103      0      1
+
+   102    0        1173.650    102     26     27
+
+                                                    SVCVALUE      7.376
+
+                                                    CHOSEN        2.000
+
+                                                    WAITVALUE    17.500
+
+    97    0        1180.280     97     30     31
+
+                                                    SVCVALUE     52.589
+
+                                                    CHOSEN        3.000
+
+                                                    WAITVALUE     0.000
+
+
+

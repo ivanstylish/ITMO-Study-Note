@@ -1,0 +1,3 @@
+add_executable(graph_traverse graph_traverse.c)
+add_executable(graph_traverse_vtpc graph_traverse_vtpc.c)
+target_link_libraries(graph_traverse_vtpc PRIVATE vtpc)

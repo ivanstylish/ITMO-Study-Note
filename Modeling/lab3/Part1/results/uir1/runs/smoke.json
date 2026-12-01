@@ -1,0 +1,99 @@
+{
+  "dataset": "uir1",
+  "source_sha256": "870c7e154bb57488d39a45a0aef27d79976791e8b0e10129b897e07ee5d666b1",
+  "stability": {
+    "replications": 8,
+    "relative_change": 0.05,
+    "relative_ci": 0.1,
+    "absolute_time_fraction_of_a": 0.01,
+    "absolute_loss": 0.002,
+    "absolute_utilization": 0.01,
+    "consecutive_sizes": 3
+  },
+  "runs": [
+    {
+      "group": "smoke",
+      "id": "smoke_loss",
+      "K": 1,
+      "E": 0,
+      "flow": "D",
+      "a": 1,
+      "service": "fixed",
+      "b": 2.4,
+      "nu_b": 0,
+      "rho": 2.4,
+      "sizes": [
+        4
+      ],
+      "reps": 1,
+      "run": "smoke_loss_r01",
+      "seeds": [
+        12347,
+        23497,
+        34589,
+        45697,
+        56779,
+        67891,
+        78901
+      ],
+      "code": 152246623,
+      "model_sha256": "6b43ad36c97edd65eb4e019ea384be4186766a3db71c47723f2fa3c7e4b4dd75"
+    },
+    {
+      "group": "smoke",
+      "id": "smoke_trace",
+      "K": 3,
+      "E": 3,
+      "flow": "T",
+      "a": 19.59074924921623,
+      "service": "exp",
+      "b": 29.386123873824346,
+      "nu_b": 1,
+      "rho": 0.5,
+      "sizes": [
+        10
+      ],
+      "reps": 1,
+      "run": "smoke_trace_r01",
+      "seeds": [
+        12347,
+        23497,
+        34589,
+        45697,
+        56779,
+        67891,
+        78901
+      ],
+      "code": 241258101,
+      "model_sha256": "6290a907ad1c56e95f22937a7411f4d25729027a33a59d67c800b3852de23798"
+    },
+    {
+      "group": "smoke",
+      "id": "smoke_fit",
+      "K": 3,
+      "E": 3,
+      "flow": "A",
+      "a": 19.59074924921623,
+      "service": "exp",
+      "b": 29.386123873824346,
+      "nu_b": 1,
+      "rho": 0.5,
+      "sizes": [
+        10
+      ],
+      "reps": 1,
+      "run": "smoke_fit_r01",
+      "seeds": [
+        12347,
+        23497,
+        34589,
+        45697,
+        56779,
+        67891,
+        78901
+      ],
+      "code": 139291498,
+      "model_sha256": "86452b4aac59f721c77c4dbfb2cd60598b2f2ec4df86e27d4bacf9cfe735efd6"
+    }
+  ]
+}

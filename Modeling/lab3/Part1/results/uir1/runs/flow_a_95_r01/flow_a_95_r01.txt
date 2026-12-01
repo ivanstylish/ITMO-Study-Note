@@ -1,0 +1,111 @@
+RunCode EQU 34585087
+* UIR3 Part 1. GPSS World model. Use default # multiplication.
+* The preparation script inserts parameters and (for T) original-order data.
+Servers EQU 3
+BufferCap EQU 3
+MeanGap EQU 19.590749249216
+MeanSvc EQU 55.833635360266
+FlowMode EQU 2
+SvcMode EQU 1
+TraceLength EQU 1
+TraceScale EQU 1
+SvcProb EQU 0.11270166537926
+SvcMeanOne EQU 247.70545835493
+SvcMeanTwo EQU 31.462718446401
+TraceData MATRIX ,1,1
+TraceCursor MATRIX ,1,1
+INITIAL MX$TraceData(1,1),1
+INITIAL X$Arrivals,0
+INITIAL X$Completed,0
+INITIAL X$Losses,0
+INITIAL X$ZeroWait,0
+
+Slots    STORAGE 3
+WaitHist TABLE P$WaitValue,0,11.166727072053,61
+StayHist TABLE M1,11.166727072053,11.166727072053,60
+SvcHist  TABLE P$SvcValue,11.166727072053,11.166727072053,60
+
+PROCEDURE GetGap() BEGIN
+    IF (FlowMode = 1) THEN BEGIN
+        TraceCursor[1,1] = (TraceCursor[1,1] @ TraceLength) + 1;
+        RETURN TraceData[TraceCursor[1,1],1] # TraceScale;
+    END;
+    IF (FlowMode = 2) THEN BEGIN
+        IF (Uniform(2,0,1) < 0.3) THEN RETURN Exponential(1,0,50.161339743707);
+        RETURN Exponential(1,0,6.4890676087202);
+    END;
+    IF (FlowMode = 4) THEN RETURN MeanGap;
+    RETURN Exponential(1,0,MeanGap);
+END;
+
+PROCEDURE GetService() BEGIN
+    IF (SvcMode = 2) THEN RETURN Exponential(3,0,MeanSvc/2) + Exponential(4,0,MeanSvc/2);
+    IF (SvcMode = 3) THEN BEGIN
+        IF (Uniform(5,0,1) < SvcProb) THEN RETURN Exponential(3,0,SvcMeanOne);
+        RETURN Exponential(4,0,SvcMeanTwo);
+    END;
+    IF (SvcMode = 4) THEN RETURN MeanSvc;
+    RETURN Exponential(3,0,MeanSvc);
+END;
+
+PROCEDURE PickServer(FreeOne,FreeTwo,FreeThree) BEGIN
+    TEMPORARY WOne,WTwo,WThree,Draw;
+    WOne = 7 # FreeOne;
+    WTwo = 2 # FreeTwo;
+    WThree = FreeThree;
+    IF (Servers < 3) THEN WThree = 0;
+    IF (Servers < 2) THEN WTwo = 0;
+    Draw = Uniform(6,0,(WOne+WTwo+WThree));
+    IF (Draw < WOne) THEN RETURN 1;
+    IF (Draw < WOne+WTwo) THEN RETURN 2;
+    IF (WThree > 0) THEN RETURN 3;
+    IF (WTwo > 0) THEN RETURN 2;
+    RETURN 1;
+END;
+
+Arrive   GENERATE (GetGap())
+         SAVEVALUE Arrivals+,1
+         MARK
+* Draw service before admission so buffer sweeps share the same arrival/service path.
+         ASSIGN SvcValue,(GetService())
+         TEST E Q$Waiting,0,CheckRoom
+         TEST L S$Slots,Servers,CheckRoom
+         ENTER Slots
+         TRANSFER ,UseServer
+CheckRoom TEST E BufferCap,-1,LimitRoom
+         TRANSFER ,JoinLine
+LimitRoom TEST L Q$Waiting,BufferCap,Rejected
+JoinLine QUEUE Waiting
+* A promoted waiter leaves Queue before same-time arrivals are evaluated.
+         PRIORITY 1
+         ENTER Slots
+         DEPART Waiting
+         PRIORITY 0
+UseServer ASSIGN WaitValue,M1
+         ASSIGN Chosen,(PickServer(1-F$DeskOne,1-F$DeskTwo,1-F$DeskThree))
+         TEST E P$Chosen,1,TryTwo
+         SEIZE DeskOne
+         ADVANCE P$SvcValue
+         RELEASE DeskOne
+         TRANSFER ,Finished
+TryTwo   TEST E P$Chosen,2,UseThree
+         SEIZE DeskTwo
+         ADVANCE P$SvcValue
+         RELEASE DeskTwo
+         TRANSFER ,Finished
+UseThree SEIZE DeskThree
+         ADVANCE P$SvcValue
+         RELEASE DeskThree
+Finished LEAVE Slots
+         TABULATE WaitHist
+         TABULATE StayHist
+         TABULATE SvcHist
+         TEST E P$WaitValue,0,RecordDone
+         SAVEVALUE ZeroWait+,1
+RecordDone SAVEVALUE Completed+,1
+Done     TERMINATE 1
+Rejected SAVEVALUE Losses+,1
+Drop     TERMINATE 1
+
+RMULT 12347,23497,34589,45697,56779,67891,78901
+START 100000
