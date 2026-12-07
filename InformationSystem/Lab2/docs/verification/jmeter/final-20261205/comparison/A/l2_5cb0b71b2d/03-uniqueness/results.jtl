@@ -1,0 +1,61 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796496734781,25,Fetch anonymous CSRF,200,,08 Same city name via create 1-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,25,0,17
+1796496734781,25,Fetch anonymous CSRF,200,,08 Same city name via create 1-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,25,0,17
+1796496734831,79,Sign in,200,,08 Same city name via create 1-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,79,0,0
+1796496734831,79,Sign in,200,,08 Same city name via create 1-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,79,0,0
+1796496734911,5,Fetch session CSRF,200,,08 Same city name via create 1-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,4,0,0
+1796496734911,5,Fetch session CSRF,200,,08 Same city name via create 1-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,4,0,0
+1796496734917,10,08.uniqueCreate,200,,08 Same city name via create 1-2,text,true,,675,476,2,2,http://127.0.0.1:18092/api/cities,9,0,0
+1796496734917,10,08.uniqueCreate,200,,08 Same city name via create 1-1,text,true,,675,476,2,2,http://127.0.0.1:18092/api/cities,9,0,0
+1796496734932,3,Fetch anonymous CSRF,200,,09 Create versus import 2-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796496734933,2,Fetch anonymous CSRF,200,,09 Create versus import 2-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,0
+1796496734936,65,Sign in,200,,09 Create versus import 2-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496734936,65,Sign in,200,,09 Create versus import 2-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496735002,2,Fetch session CSRF,200,,09 Create versus import 2-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496735002,2,Fetch session CSRF,200,,09 Create versus import 2-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496735592,7,09.create,200,,09 Create versus import 2-1,text,true,,674,475,2,2,http://127.0.0.1:18092/api/cities,7,0,0
+1796496735592,42,09.import,409,,09 Create versus import 2-2,text,true,,445,865,1,1,http://127.0.0.1:18092/api/imports,42,0,0
+1796496735642,3,Fetch anonymous CSRF,200,,10 Concurrent imports of the same city name 3-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496735641,6,Fetch anonymous CSRF,200,,10 Concurrent imports of the same city name 3-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,6,0,1
+1796496735646,69,Sign in,200,,10 Concurrent imports of the same city name 3-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,69,0,0
+1796496735648,68,Sign in,200,,10 Concurrent imports of the same city name 3-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,68,0,0
+1796496735716,3,Fetch session CSRF,200,,10 Concurrent imports of the same city name 3-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496735717,2,Fetch session CSRF,200,,10 Concurrent imports of the same city name 3-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796496735733,34,10.uniqueImport,201,,10 Concurrent imports of the same city name 3-2,text,true,,370,887,2,2,http://127.0.0.1:18092/api/imports,33,0,0
+1796496735733,34,10.uniqueImport,409,,10 Concurrent imports of the same city name 3-1,text,true,,445,866,2,2,http://127.0.0.1:18092/api/imports,32,0,0
+1796496735771,4,Fetch anonymous CSRF,200,,13 Concurrent creation of the same coordinate pair 4-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796496735772,3,Fetch anonymous CSRF,200,,13 Concurrent creation of the same coordinate pair 4-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496735775,65,Sign in,200,,13 Concurrent creation of the same coordinate pair 4-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496735775,65,Sign in,200,,13 Concurrent creation of the same coordinate pair 4-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496735841,3,Fetch session CSRF,200,,13 Concurrent creation of the same coordinate pair 4-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496735841,3,Fetch session CSRF,200,,13 Concurrent creation of the same coordinate pair 4-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496735845,9,13.coordinateSame,200,,13 Concurrent creation of the same coordinate pair 4-1,text,true,,396,381,2,2,http://127.0.0.1:18092/api/coordinates,9,0,0
+1796496735845,14,13.coordinateSame,409,,13 Concurrent creation of the same coordinate pair 4-2,text,true,,417,381,1,1,http://127.0.0.1:18092/api/coordinates,14,0,0
+1796496735863,3,Fetch anonymous CSRF,200,,14 Concurrent creation of distinct coordinate pairs 5-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796496735863,3,Fetch anonymous CSRF,200,,14 Concurrent creation of distinct coordinate pairs 5-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496735866,65,Sign in,200,,14 Concurrent creation of distinct coordinate pairs 5-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496735867,65,Sign in,200,,14 Concurrent creation of distinct coordinate pairs 5-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796496735932,2,Fetch session CSRF,200,,14 Concurrent creation of distinct coordinate pairs 5-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496735932,2,Fetch session CSRF,200,,14 Concurrent creation of distinct coordinate pairs 5-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796496735947,8,14.coordinateDistinct,200,,14 Concurrent creation of distinct coordinate pairs 5-2,text,true,,396,381,2,2,http://127.0.0.1:18092/api/coordinates,7,0,0
+1796496735947,9,14.coordinateDistinct,200,,14 Concurrent creation of distinct coordinate pairs 5-1,text,true,,396,381,2,2,http://127.0.0.1:18092/api/coordinates,8,0,0
+1796496735959,2,Fetch anonymous CSRF,200,,15 Edit a coordinate to an existing pair 6-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,2,0,1
+1796496735961,57,Sign in,200,,15 Edit a coordinate to an existing pair 6-1,text,true,,429,437,1,1,http://127.0.0.1:18092/login,57,0,0
+1796496736018,2,Fetch session CSRF,200,,15 Edit a coordinate to an existing pair 6-1,text,true,,524,182,1,1,http://127.0.0.1:18092/api/session,2,0,0
+1796496736021,6,15.coordinateEdit,409,,15 Edit a coordinate to an existing pair 6-1,text,true,,417,398,1,1,http://127.0.0.1:18092/api/coordinates/5,6,0,0
+1796496736032,7,Fetch anonymous CSRF,200,,16 Coordinate creation versus nested import 7-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,6,0,1
+1796496736033,6,Fetch anonymous CSRF,200,,16 Coordinate creation versus nested import 7-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,6,0,1
+1796496736039,66,Sign in,200,,16 Coordinate creation versus nested import 7-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,66,0,0
+1796496736105,2,Fetch session CSRF,200,,16 Coordinate creation versus nested import 7-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496736039,69,Sign in,200,,16 Coordinate creation versus nested import 7-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,69,0,0
+1796496736109,3,Fetch session CSRF,200,,16 Coordinate creation versus nested import 7-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496736119,6,16.coordinateCreate,200,,16 Coordinate creation versus nested import 7-1,text,true,,396,381,2,2,http://127.0.0.1:18092/api/coordinates,6,0,0
+1796496736119,12,16.coordinateImport,409,,16 Coordinate creation versus nested import 7-2,text,true,,433,883,1,1,http://127.0.0.1:18092/api/imports,11,0,0
+1796496736135,3,Fetch anonymous CSRF,200,,17 Two imports of the same coordinate pair 8-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496736135,3,Fetch anonymous CSRF,200,,17 Two imports of the same coordinate pair 8-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496736138,70,Sign in,200,,17 Two imports of the same coordinate pair 8-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,70,0,0
+1796496736138,72,Sign in,200,,17 Two imports of the same coordinate pair 8-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,72,0,0
+1796496736209,3,Fetch session CSRF,200,,17 Two imports of the same coordinate pair 8-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496736210,2,Fetch session CSRF,200,,17 Two imports of the same coordinate pair 8-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496736221,18,17.coordinateImport,201,,17 Two imports of the same coordinate pair 8-1,text,true,,370,874,2,2,http://127.0.0.1:18092/api/imports,17,0,0
+1796496736221,24,17.coordinateImport,201,,17 Two imports of the same coordinate pair 8-2,text,true,,370,889,1,1,http://127.0.0.1:18092/api/imports,23,0,0

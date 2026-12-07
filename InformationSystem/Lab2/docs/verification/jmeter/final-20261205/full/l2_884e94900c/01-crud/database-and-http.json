@@ -1,0 +1,76 @@
+{
+  "plan": "01-crud",
+  "run": "l2_884e94900c01",
+  "samples": 32,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "01.create": [
+      "200",
+      "200"
+    ],
+    "02.edit": [
+      "200",
+      "200"
+    ],
+    "03.delete": [
+      "200",
+      "200"
+    ],
+    "04.import": [
+      "201",
+      "201"
+    ]
+  },
+  "city_counts": {
+    "l2_884e94900c01-create-2": 1,
+    "l2_884e94900c01-create-1": 1,
+    "l2_884e94900c01-edited-2": 1,
+    "l2_884e94900c01-edited-1": 1,
+    "l2_884e94900c01-import-2": 1,
+    "l2_884e94900c01-import-1": 1
+  },
+  "coordinate_counts": {
+    "0:2": 1,
+    "2:2": 1,
+    "1:2": 1
+  },
+  "governors": 2,
+  "history": [
+    "SUCCEEDED:1",
+    "SUCCEEDED:1"
+  ],
+  "errors": [],
+  "http_4xx_5xx": 0,
+  "mean_ms": 24.0,
+  "requests_per_second": 32.0,
+  "database_default_isolation": "read committed"
+}

@@ -1,0 +1,133 @@
+{
+  "plan": "03-uniqueness",
+  "run": "l2_3a019ad0e503",
+  "samples": 60,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "08.uniqueCreate": [
+      "200",
+      "200"
+    ],
+    "09.create": [
+      "200"
+    ],
+    "09.import": [
+      "409"
+    ],
+    "10.uniqueImport": [
+      "201",
+      "409"
+    ],
+    "13.coordinateSame": [
+      "200",
+      "200"
+    ],
+    "14.coordinateDistinct": [
+      "200",
+      "200"
+    ],
+    "15.coordinateEdit": [
+      "409"
+    ],
+    "16.coordinateCreate": [
+      "200"
+    ],
+    "16.coordinateImport": [
+      "409"
+    ],
+    "17.coordinateImport": [
+      "201",
+      "201"
+    ]
+  },
+  "city_counts": {
+    "l2_3a019ad0e503-unique-create": 2,
+    "l2_3a019ad0e503-unique-mixed": 1,
+    "l2_3a019ad0e503-unique-import": 1,
+    "l2_3a019ad0e503-coord-import-1": 1,
+    "l2_3a019ad0e503-coord-import-2": 1
+  },
+  "coordinate_counts": {
+    "0:2": 1,
+    "30:2": 1,
+    "31:2": 1,
+    "3:2": 1,
+    "10:2": 2,
+    "20:2": 1,
+    "20:3": 1,
+    "40:2": 1,
+    "50:2": 2
+  },
+  "governors": 3,
+  "history": [
+    "FAILED:-",
+    "SUCCEEDED:1",
+    "FAILED:-",
+    "FAILED:-",
+    "SUCCEEDED:1",
+    "SUCCEEDED:1"
+  ],
+  "errors": [
+    "08.uniqueCreate: expected ('200 409',), got ['200', '200']",
+    "13.coordinateSame: expected ('200 409',), got ['200', '200']",
+    "17.coordinateImport: expected ('201 409',), got ['201', '201']",
+    "city unique-create: expected 1, got 2",
+    "nested coordinate winner: expected 1, got 2",
+    "coordinate 10:2: expected 1, got 2",
+    "coordinate 50:2: expected 1, got 2"
+  ],
+  "http_4xx_5xx": 4,
+  "mean_ms": 22.37,
+  "requests_per_second": 42.28,
+  "database_default_isolation": "read committed"
+}

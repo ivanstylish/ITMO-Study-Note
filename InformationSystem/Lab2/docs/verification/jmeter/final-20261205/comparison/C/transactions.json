@@ -1,0 +1,29 @@
+{
+  "group": "C",
+  "schema": "lab2_compare_a527edad_c",
+  "exit_codes": {
+    "02-conflicts": 0,
+    "03-uniqueness": 1
+  },
+  "transactions": [
+    {
+      "isolation": "serializable",
+      "completion": "commit",
+      "count": 51
+    },
+    {
+      "isolation": "serializable",
+      "completion": "rollback",
+      "count": 33
+    }
+  ],
+  "sqlstate_40001": 24,
+  "run_folders": [
+    "l2_0dfe2b92e0",
+    "l2_78cb6ddf78",
+    "l2_b2300a0a1f",
+    "l2_cc6724fd6e",
+    "l2_ce59ed0133",
+    "l2_ea546fb3ce"
+  ]
+}

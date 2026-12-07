@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Same coord",
+    "coordinates": {"x": "7420", "y": 2},
+    "area": 10,
+    "population": "80",
+    "capital": false,
+    "standardOfLiving": "LOW",
+    "governor": {"name": "Тестовый губернатор", "age": 45, "height": 170}
+  },
+  {
+    "name": "Same coord",
+    "coordinates": {"x": "7420", "y": 2},
+    "area": 10,
+    "population": "80",
+    "capital": false,
+    "standardOfLiving": "LOW"
+  }
+]

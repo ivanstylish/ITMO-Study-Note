@@ -1,0 +1,41 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796497292578,25,Fetch anonymous CSRF,200,,18 Successful imports from two users 1-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,24,0,14
+1796497292578,25,Fetch anonymous CSRF,200,,18 Successful imports from two users 1-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,24,0,14
+1796497292630,68,Sign in,200,,18 Successful imports from two users 1-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,68,0,0
+1796497292699,1,Fetch session CSRF,200,,18 Successful imports from two users 1-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796497292630,72,Sign in,200,,18 Successful imports from two users 1-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,72,0,0
+1796497292703,2,Fetch session CSRF,200,,18 Successful imports from two users 1-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497293205,26,18.validImport,201,,18 Successful imports from two users 1-2,text,true,,371,873,2,2,http://127.0.0.1:18092/api/imports,25,0,0
+1796497293204,34,18.validImport,201,,18 Successful imports from two users 1-1,text,true,,371,876,1,1,http://127.0.0.1:18092/api/imports,34,0,0
+1796497293244,3,Fetch anonymous CSRF,200,,11 Roll back invalid field 2-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796497293248,66,Sign in,200,,11 Roll back invalid field 2-1,text,true,,429,437,1,1,http://127.0.0.1:18092/login,66,0,0
+1796497293315,1,Fetch session CSRF,200,,11 Roll back invalid field 2-1,text,true,,524,182,1,1,http://127.0.0.1:18092/api/session,1,0,0
+1796497293317,13,11.rollback,400,,11 Roll back invalid field 2-1,text,true,,402,1117,1,1,http://127.0.0.1:18092/api/imports,11,0,0
+1796497293335,2,Fetch anonymous CSRF,200,,19 Roll back invalid nested object 3-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,2,0,0
+1796497293338,72,Sign in,200,,19 Roll back invalid nested object 3-1,text,true,,429,437,1,1,http://127.0.0.1:18092/login,72,0,0
+1796497293411,1,Fetch session CSRF,200,,19 Roll back invalid nested object 3-1,text,true,,524,182,1,1,http://127.0.0.1:18092/api/session,1,0,0
+1796497293413,12,19.rollback,400,,19 Roll back invalid nested object 3-1,text,true,,411,1138,1,1,http://127.0.0.1:18092/api/imports,10,0,0
+1796497293431,5,Fetch anonymous CSRF,200,,20 Roll back repeated city name 4-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,5,0,1
+1796497293437,69,Sign in,200,,20 Roll back repeated city name 4-1,text,true,,429,437,1,1,http://127.0.0.1:18092/login,69,0,0
+1796497293507,2,Fetch session CSRF,200,,20 Roll back repeated city name 4-1,text,true,,524,182,1,1,http://127.0.0.1:18092/api/session,2,0,0
+1796497293510,19,20.rollback,409,,20 Roll back repeated city name 4-1,text,true,,427,1106,1,1,http://127.0.0.1:18092/api/imports,18,0,0
+1796497293533,2,Fetch anonymous CSRF,200,,21 Roll back repeated coordinate pair 5-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,2,0,1
+1796497293536,65,Sign in,200,,21 Roll back repeated coordinate pair 5-1,text,true,,429,437,1,1,http://127.0.0.1:18092/login,65,0,0
+1796497293602,1,Fetch session CSRF,200,,21 Roll back repeated coordinate pair 5-1,text,true,,524,182,1,1,http://127.0.0.1:18092/api/session,1,0,0
+1796497293604,18,21.rollback,409,,21 Roll back repeated coordinate pair 5-1,text,true,,433,1107,1,1,http://127.0.0.1:18092/api/imports,18,0,0
+1796497293628,2,Fetch anonymous CSRF,200,,12a Users only see their imports 6-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,1
+1796497293628,2,Fetch anonymous CSRF,200,,12a Users only see their imports 6-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,1
+1796497293631,65,Sign in,200,,12a Users only see their imports 6-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796497293631,65,Sign in,200,,12a Users only see their imports 6-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,65,0,0
+1796497293697,1,Fetch session CSRF,200,,12a Users only see their imports 6-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796497293697,2,Fetch session CSRF,200,,12a Users only see their imports 6-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497293699,4,12.userHistory,200,,12a Users only see their imports 6-1,text,true,,1017,201,2,2,http://127.0.0.1:18092/api/imports?size=100&desc=true,4,0,0
+1796497293700,3,12.userHistory,200,,12a Users only see their imports 6-2,text,true,,512,201,2,2,http://127.0.0.1:18092/api/imports?size=100&desc=true,3,0,0
+1796497293851,3,Fetch anonymous CSRF,200,,12b Admins see both users 7-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796497293851,3,Fetch anonymous CSRF,200,,12b Admins see both users 7-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796497293855,81,Sign in,200,,12b Admins see both users 7-1,text,true,,429,438,2,2,http://127.0.0.1:18092/login,81,0,0
+1796497293855,84,Sign in,200,,12b Admins see both users 7-2,text,true,,429,438,2,2,http://127.0.0.1:18092/login,84,0,0
+1796497293937,2,Fetch session CSRF,200,,12b Admins see both users 7-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497293939,2,Fetch session CSRF,200,,12b Admins see both users 7-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497293939,7,12.adminHistory,200,,12b Admins see both users 7-1,text,true,,5663,201,2,2,http://127.0.0.1:18092/api/imports?size=100&desc=true,7,0,0
+1796497293942,7,12.adminHistory,200,,12b Admins see both users 7-2,text,true,,5663,201,2,2,http://127.0.0.1:18092/api/imports?size=100&desc=true,7,0,0

@@ -1,0 +1,43 @@
+[
+  {
+    "name": "SaintP",
+    "coordinates": {
+      "x": "574202",
+      "y": 48.375
+    },
+    "area": 146.25,
+    "population": "285400",
+    "establishmentDate": "1784-06-12T00:00:00",
+    "capital": true,
+    "metersAboveSeaLevel": "28",
+    "climate": "MEDITERRANIAN",
+    "government": "ETHNOCRACY",
+    "standardOfLiving": "ULTRA_HIGH",
+    "governor": {
+      "name": "Elena",
+      "age": 46,
+      "height": 169,
+      "birthday": "1980-02-14T12:00:00+03:00"
+    }
+  },
+  {
+    "name": "Shanghai",
+    "coordinates": {
+      "x": "574205",
+      "y": 74.625
+    },
+    "area": 58.75,
+    "population": "42300",
+    "establishmentDate": "1926-09-18T00:00:00",
+    "capital": false,
+    "metersAboveSeaLevel": "645",
+    "climate": "MONSOON",
+    "government": "DESPOTISM",
+    "standardOfLiving": "VERY_HIGH",
+    "governor": {
+      "name": "Weijun Zhang",
+      "age": 51,
+      "height": 182
+    }
+  }
+]

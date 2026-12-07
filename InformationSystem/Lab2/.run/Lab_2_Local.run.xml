@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+    <configuration default="false" name="Lab 2 - Local" type="Application" factoryName="Application">
+        <option name="MAIN_CLASS_NAME" value="edu.lab.city.CityApplication" />
+        <module name="city-lab2.main" />
+        <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+        <method v="2">
+            <option name="Make" enabled="true" />
+        </method>
+    </configuration>
+</component>

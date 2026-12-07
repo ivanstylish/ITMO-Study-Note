@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Chongqing",
+    "coordinates": {
+      "x": "574203",
+      "y": 58.675
+    },
+    "area": 32.75,
+    "population": "27980",
+    "capital": false,
+    "standardOfLiving": "LOW"
+  },
+  {
+    "name": "Shenzhen",
+    "coordinates": {
+      "x": "574203",
+      "y": -22.5
+    },
+    "area": 14.25,
+    "population": "8400",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  },
+  {
+    "name": "Hainan",
+    "coordinates": {
+      "x": "574204",
+      "y": 58.675
+    },
+    "area": 63.125,
+    "population": "61050",
+    "capital": false,
+    "standardOfLiving": "ULTRA_HIGH"
+  }
+]

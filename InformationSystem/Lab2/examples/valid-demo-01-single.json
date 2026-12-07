@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Moscow",
+    "coordinates": {
+      "x": "574201",
+      "y": 63.125
+    },
+    "area": 21.5,
+    "population": "18400",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

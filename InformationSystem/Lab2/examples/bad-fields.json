@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Rollback Field First", "coordinates": {"x": 6001, "y": 4},
+    "area": 10, "population": 80, "capital": false, "standardOfLiving": "LOW",
+    "governor": {"name": "Rollback Governor", "age": 50, "height": 172}
+  },
+  {
+    "name": "Rollback Field Second", "coordinates": {"x": 6002, "y": 5},
+    "area": 0, "population": 80, "capital": false, "standardOfLiving": "LOW"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "createSyncMs": 1671,
+  "updateSyncMs": 1880,
+  "deleteSyncMs": 2080,
+  "importSyncMs": 1666,
+  "fileLanguageAndRollback": true,
+  "sessionSortAndPagination": true,
+  "uncaughtBrowserErrors": []
+}

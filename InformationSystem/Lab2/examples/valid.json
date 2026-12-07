@@ -1,0 +1,23 @@
+[
+  {
+    "name": "LA",
+    "coordinates": {"x": "10", "y": 43.5},
+    "area": 25.5,
+    "population": "9007199254740993",
+    "establishmentDate": "1980-05-06T00:00:00",
+    "capital": false,
+    "metersAboveSeaLevel": "75",
+    "climate": "MONSOON",
+    "government": "ETHNOCRACY",
+    "standardOfLiving": "LOW",
+    "governor": {"name": "Morra", "age": 45, "height": 170, "birthday": "1981-03-05T00:00:00+03:00"}
+  },
+  {
+    "name": "Hangzhou",
+    "coordinates": {"x": "-7", "y": 1},
+    "area": 5,
+    "population": "1200",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "run": "l2_6f10a2c383",
+  "isolation": "read committed",
+  "samples": 100,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "01.create": [
+      "200",
+      "200"
+    ],
+    "02.edit": [
+      "200",
+      "200"
+    ],
+    "03.delete": [
+      "200",
+      "200"
+    ],
+    "04.import": [
+      "201",
+      "201"
+    ],
+    "05.sameUpdate": [
+      "200",
+      "409"
+    ],
+    "06.sameDelete": [
+      "200",
+      "409"
+    ],
+    "07.delete": [
+      "200"
+    ],
+    "07.update": [
+      "409"
+    ],
+    "08.uniqueCreate": [
+      "200",
+      "200"
+    ],
+    "09.import": [
+      "201"
+    ],
+    "09.create": [
+      "200"
+    ],
+    "10.uniqueImport": [
+      "201",
+      "409"
+    ],
+    "11.rollback": [
+      "400"
+    ],
+    "12.userHistory": [
+      "200",
+      "200"
+    ],
+    "12.adminHistory": [
+      "200",
+      "200"
+    ]
+  },
+  "city_counts": {
+    "l2_6f10a2c383-create-2": 1,
+    "l2_6f10a2c383-create-1": 1,
+    "l2_6f10a2c383-edited-2": 1,
+    "l2_6f10a2c383-edited-1": 1,
+    "l2_6f10a2c383-import-2": 1,
+    "l2_6f10a2c383-import-1": 1,
+    "l2_6f10a2c383-winner-1": 1,
+    "l2_6f10a2c383-unique-create": 2,
+    "l2_6f10a2c383-unique-mixed": 2,
+    "l2_6f10a2c383-unique-import": 1
+  },
+  "nested": {
+    "coordinates": 4,
+    "governors": 4
+  },
+  "history": [
+    "SUCCEEDED:1",
+    "SUCCEEDED:1",
+    "SUCCEEDED:1",
+    "SUCCEEDED:1",
+    "FAILED:-",
+    "FAILED:-"
+  ],
+  "errors": [
+    "08.uniqueCreate: expected ['200', '409'], got ['200', '200']",
+    "09.create/import: ['200'], ['201']",
+    "Database unique-create: expected exactly one city",
+    "Database unique-mixed: expected exactly one city"
+  ]
+}

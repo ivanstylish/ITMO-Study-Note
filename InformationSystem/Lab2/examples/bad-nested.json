@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Invalid Nested City", "coordinates": {"x": 6003, "y": -531},
+    "area": 10, "population": 80, "capital": false, "standardOfLiving": "LOW",
+    "governor": {"name": "Invalid Governor", "age": 0, "height": 165}
+  }
+]

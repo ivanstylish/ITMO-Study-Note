@@ -1,118 +1,64 @@
-# Lab4：从 RGB 重建光谱
+# 实验四 · 从场景 RGB 重建光谱
 
-仅实现任务 A/B/C。GUI 沿用 lab3 的左侧参数分组、右侧结果标签页，报告沿用 lab3 的俄文 LaTeX 结构。
+程序将 Lab3 线性 CIE RGB 1931 场景转换为 41 波段光源光谱和球体反射系数，使用 Lab3 的几何模型生成三路对照。俄语 Word 报告见 [Отчёт_ЛР4.docx](Отчёт_ЛР4.docx)。
 
-## 启动
+## 运行
 
-项目位置：`D:\Study-Note\ComputerGraphicsAlgo\Lab4`。本机已准备 `.venv`，双击 `run_lab4.cmd`。命令行也可以执行：
+Windows 可以双击 [start_lab4.cmd](start_lab4.cmd)，启动器优先使用 Lab4 的 `.venv`。保留同级的 `Lab3` 目录及其源代码、CSV 和已保存场景。命令行在 `Lab4` 目录运行：
 
 ```powershell
-.\.venv\Scripts\python.exe -m lab4_spectrum
-.\.venv\Scripts\python.exe -m lab4_spectrum --no-gui
-.\.venv\Scripts\python.exe test_lab4.py
+python -m pip install -r requirements.txt
+python -m spectral_lab4
+python -m spectral_lab4 --no-gui
+python test_spectral_lab4.py
+python test_spectral_lab4.py --gui
 ```
 
-换电脑时新建 Python 3.12+ 环境，再执行 `python -m pip install -r requirements.txt`。Tkinter 由 Windows 官方 Python 安装器提供。本机环境复用了现有 lab3 已安装的依赖，没有下载额外依赖。
+本机可以把上述 `python` 替换为 `.\.venv\Scripts\python.exe`。GUI 使用 Tkinter，命令行无需打开窗口。可用 `--no-gui --case color_green --output ./my_results` 重算单个场景。
 
+PyCharm 可以选择 **Lab4** 运行配置，也可以直接运行 `spectral_lab4/__main__.py`。直接运行时使用 Lab4 的 `.venv/Scripts/python.exe`。两种启动方式都会从同级目录定位 Lab3，无需把 Lab3 加为项目源根。
 
-## Lab4 相比 Lab3 新在哪里
+Lab3 项目源根仅用于 PyCharm 的静态解析和跳转。本机 Lab4 虚拟环境已在 `Lib/site-packages/lab4_lab3.pth` 添加相对路径 `../../../../Lab3`。将 PyCharm 项目解释器设为此虚拟环境后，IDE 可以通过解释器获取这条路径。重建虚拟环境后，可按需恢复这个本地配置。
 
-| 内容 | Lab3 | Lab4 |
-|---|---|---|
-| 输入和目标 | 已知光谱场景，对比先光谱后RGB与直接RGB | 从 CIE RGB 反求光谱，再计算 image_A |
-| 算法新增 | 光谱→XYZ→CIE RGB、RGB场景计算 | XYZ三基谱，解 C a=M RGB，保持目标颜色 |
-| 必须新增的结果 | image_1 / image_2 及白光和彩光实验 | 原谱/重建谱表格和曲线、A/1/2对比及误差 |
-| 继续保留 | 相机、屏幕、球体、光源轴、三点亮度、极值 | 复用并校验，不另造几何模型 |
-| 当前实际项目的差别 | 已保存白光图的球是绿色，采用双接收余弦、分段sRGB编码 | 任务指定白球，按教材单接收余弦、讲义γ=2.2 |
+## 数据关联
 
-`comparison.png` 是同几何、白材质、教材照明和曝光的三路径比较。下排分别给绝对 CIE RGB 误差、光度亮度差和辐亮度差，所以不会因三张 PNG 看起来一致而遗漏谱差异。
+| Lab4 场景 | Lab3 归档 | 球体 |
+| --- | --- | --- |
+| `white_white` 白光白球 | [白光归档](../Lab3/lab3_color_sphere/results/white/results.json) | 按任务设定理想白色漫反射体 |
+| `color_white` 彩光白球 | [彩光归档](../Lab3/lab3_color_sphere/results/colored/results.json) | 同一理想白色漫反射体 |
+| `color_green` 彩光绿球 | [彩光归档](../Lab3/lab3_color_sphere/results/colored/results.json) | 原归档绿色反射谱 |
 
-`lab3_comparison.png` 对照真正的 lab3 原图。它不是单纯的重建误差，材质、接收余弦和显示编码都不同，元数据记录原图 SHA-256，原始文件未被覆盖。
+两份 Lab3 归档的球体均为绿色。前两组只替换材料光谱，再调用 Lab3 原算法补算 `image_1`、`image_2`。第三组使用原归档光谱场景。三组共享归档的相机、球体几何、屏幕、两灯位置、轴向、强度、600×600 分辨率和 `reference_diagram` 照明模型（图示约定含两次接收余弦）。所有新结果存放在 Lab4。
 
-如果在 GUI 修改了光源 RGB，`image_2` 使用当前输入直接计算，`image_1` 仍代表真实原光谱。此时 `input_matches_original=false`，GUI、图注和 JSON 都提示原谱对照的输入颜色已经不同，不虚构一个未知的“真实原谱”。光谱表列出所有光源。
+Lab3 截图中的 2000×2000 mm 屏幕、观察者 Z = −2500 mm、+Z 观察方向以及负 Z 光源，与 Lab3 GUI 的 `SphereApp.below()` 相符。默认对照来自两份归档的 `parameters`，对应 1200×1200 mm 屏幕、观察者 Z = 2500 mm 和 −Z 观察方向。
 
-## 为什么代码里出现 sRGB，计算不是 CIE RGB 吗
+- `load_case` 读取归档的 `parameters`。光源形状和绿色反射系数来自归档输入，可与 Lab3 的 `data/light_spectra.csv`、`data/reflectance.csv` 核对。
+- Lab3 的 `color_conversion.scene_rgb` 将单位积分的光源谱转换为 CIE RGB，并给出 `Kd_RGB = RGB(D65 · Kd) / RGB(D65)`。计算保留有符号的线性 RGB；I₀ 保持独立。PNG 和 sRGB 只用于显示。
+- `spectral_lab4/reconstruction.py` 使用 Lab3 的 CIE 1931 表、RGB/XYZ 矩阵和梯形积分权重。求解在波长域拟合目标 XYZ 和二阶差分平滑项，光源加一行拟合已知的单位积分，反射谱用 D65 加权并约束在 [0,1]。白球的基准 Kd=1 表示照射谱的形状保持不变，D65 用于测色。白球重建也经过反演。
+- `spectral_lab4/experiment.py` 调用 Lab3 的 `calculate`、`geometry_factors` 和三点坐标。按相同几何逐波段生成 `image_A`，一次应用 I₀。GUI 编辑颜色时，`image_2` 和 `image_A` 使用当前 RGB，`image_1` 保留参考光谱。修改几何、投影和光照参数会共同应用于三条路径。RGB 回算最大残差或光源积分相对误差超过 `1e-4` 时，程序在渲染前显示对象和残差。
 
-**计算仍是 CIE RGB 1931。** 该坐标用于 RGB→XYZ→光谱重建以及绝对浮点结果。sRGB 的原色与 CIE RGB 不同，是屏幕和普通图像文件的显示空间。
+## 参数编辑和复现实验
 
-程序最后才执行 `绝对CIE RGB → XYZ → 线性sRGB → 共同曝光 → 色域裁剪 → γ=2.2 → 0～255`。`XYZ_TO_LINEAR_SRGB` 和 `cie_rgb_to_linear_srgb` 只属于这个显示阶段，不参与重建、光谱积分或绝对亮度。删除它会把 CIE RGB 坐标直接当作屏幕 RGB 解释，造成颜色错误。gamma=2.2 是课程显示近似，不冒充标准 sRGB 的精确分段编码。
+左侧的 **Параметры сцены** 可滚动，右侧提供六个结果页。屏幕宽高、整数分辨率、球心、半径、观察者与投影、光源位置与方向、I₀，以及光源和反射 CIE RGB 都可编辑。选中左侧光源表的某一行可编辑该灯。校验沿用 Lab3 的学校范围、非零方向、球体完整可见和平方像素检查。编辑 Wres 或 Hres 时，另一轴若存在合法的匹配整数分辨率就更新，并在状态栏显示联动值。无法匹配时，计算会报出参数问题。
 
-## 任务原图如何落实到代码
+**Загрузить данные ЛР3** 恢复选定的标准预设并计算。**Сбросить параметры** 回到最近加载的参数。可以从 Lab3 的 `results.json` 或本程序保存的 JSON 加载场景。Lab4 JSON 的 `parameters` 保存原始谱和物理场景，`rgb_targets` 保存当前颜色，便于区分独立光谱参考和自定义目标。改参后需要点击 **Восстановить и рассчитать**，成功后才能保存对应结果。
 
-原图 c 是波长或颜色向量，光谱时为 41 维，CIE RGB 时为 3 维。`light_geometry` 共用于实际渲染和 `geometry_check.csv`，依次计算 I=I₀ max(cosθ,0)、E=I max(cosσ,0)/r²、E/π。`scene_geometry.png` 和 GUI 的“Геометрия задания”根据本次输入画出相机、屏幕、球体、光源及轴、P1、外法线与入射射线，并给每盏灯的距离、角度和数值。
+## 输出
 
-任务图自身把接收 cosσ 同时写入 E 和 f，还把入射向量的符号与外法线混用。报告保留两张完整任务原图并说明矛盾，主模型仍采用教材印刷47页 L=kd E/π 和表面指向光源的接收方向，不增加切换模式。教材印刷66页图4.6作为三基谱/同色异谱的原始图示纳入报告。
+默认在 [reconstruction_results](reconstruction_results) 下为三组场景各生成一个目录。
 
-## 实验边界
+- `spectrum_L1.csv`、`spectrum_L2.csv`、`spectrum_Kd.csv` 包含全部 41 个波长、原始值、重建值和绝对误差。对应图见 `spectra.png`。光源比较为 W/(sr·nm)，反射系数无量纲。
+- `spectral_metrics.csv` 给出输入与回算 CIE RGB、谱误差、轴向光谱积分及功率误差。I=Σw·Iλ 的单位是 W/sr。在 Lab3 的朗伯半空间发射模型下，角度积分给出 P=πI，单位 W。绝对谱参与计算和积分，求解之后没有再作归一化。
+- `image_1.png`、`image_2.png`、`image_A.png` 和 `comparison.png` 共用同一线性 sRGB 曝光，再裁剪色域并按 sRGB 编码。`*_maxY.png` 按各图的最大绝对 Y 取显示倍率，对应学校的最大亮度归一化要求。
+- `*_gray.png` 和 `*_maxY_gray.png` 复用 Lab3 的显示灰度转换，对应同一批彩色结果。
+- `points.csv` 比较相同 P1～P3 位置的绝对亮度（cd/m²），并给出光谱路径的辐亮度（W/(m²·sr)）。`extrema.csv` 包含可见像素和整球 181×360 采样网格的极值。统计排除背景，包含未受光照的球面。
+- `image_metrics.csv` 比较三个方法对的绝对 CIE RGB、绝对亮度及共同曝光的 8 位图差异。`results.json` 记录场景来源、参数、转换矩阵、积分权重和全部统计。
 
-- 输入是绝对 **CIE RGB 1931**，不是 PNG 的 sRGB 0～255。光源 RGB 为单位积分光谱的颜色，I₀ 单独表示可见波段总强度 W/sr。
-- 光源按讲义三基谱法恢复。取 F₁=x̄、F₂=ȳ、F₃=z̄，建立 Cᵢₖ=∑wⱼc̄ᵢ(λⱼ)Fₖ(λⱼ)，解 C a=M RGB，再计算 S=F a。恢复函数只接收 RGB，不读取原 D65。若选定基谱给出负光谱则报错，不裁剪、不换算法。
-- 讲义只约束 XYZ/RGB，不约束能量积分。**重建谱不再归一化**。输入 I₀ 是原场景的积分强度，在重建计算中作为原有幅值尺度，实际重建积分强度为 I₀×∑wS，已记录在 results.json。
-- lab4 要求白色漫反射球，因此固定 `kd(λ)=1`，RGB 反射系数 `(1,1,1)`。未添加彩色材质、彩光模式、额外反射模型、JSON 编辑器。
-- **lab3 白光结果实际使用绿色球。** `results/image_1.png`、`image_2.png` 是将 lab3 的光谱与 RGB 两条计算序列按相同白球、教材照明模型、统一显示方式重算的受控基准。`lab4_spectrum/assets/lab3_*` 保存真正的原 lab3 图片和参数，另作直接对照，不把重算图冒充原图。
-- 按教材公式 (3.4.5.1) 计算 L=kd·E/π，接收余弦只出现一次。旧版余弦平方模式已删除。
-- 380～780 nm，步长 10 nm，41 通道，梯形积分。毫米输入在平方反比公式中转换为米。绝对光谱和 RGB 始终用浮点数，只有显示输出归一到 0～255。
-- 三图共享最大通道归一化，按讲义 5 使用 γ=2.2 的显示近似。背景用独立 mask 排除统计。整球极值是 181×360 网格的离散估计，不声称是连续极值。
+## 演示
 
-## 教材与实现对应
+1. 选择 **Белый свет и белая сфера**，在左侧展示 Lab3 数据来源、观察参数和光源表。
+2. 在 **Спектры источников** 切换 L1/L2，展示回算 RGB 及强度、功率积分。在 **Спектр отражения** 查看 Kd；在 **Погрешности и таблицы** 滚动到 780 nm。
+3. 在 **Цветные изображения** 和 **Тона серого** 分别切换共同曝光与最大 Y 映射。在 **Абсолютная яркость** 对照三点和极值。
+4. 选择 **Цветной свет и цветная сфера**，比较绿球的反射谱及三种渲染结果。修改灯的 I₀，点击 **Восстановить и рассчитать**，再保存 JSON 或结果。
 
-先读取并核对以下本地材料，再实现算法。报告引用了相同的书名、章节、页码和公式。
-
-| 内容 | 教材位置 | 实现 |
-|---|---|---|
-| 三基谱、C a=M RGB、负光谱限制 | `../Lecture/mis_lect04_11.pdf` PDF 第 35～42 页 | `reconstruction.py` |
-| D65 由标准观察者曲线重建、同色异谱 | `../Lecture/3281.pdf` 印刷第 64～66 页，图 4.6 | 选定 XYZ 观察者三基谱 |
-| L=kd·E/π | `3281.pdf` 印刷第 47 页，式 (3.4.5.1) | `core/geometry.py` |
-| CIE RGB→XYZ 数值矩阵 | `3281.pdf` 印刷第 70 页 | `core/color_conversion.py`，逆矩阵由同一矩阵求逆 |
-| XYZ→线性 sRGB 矩阵 | `3281.pdf` 印刷第 77 页 | `core/color_conversion.py` |
-| 线性空间计算，显示 γ=2.2 | `mis_lect05_11.pdf` PDF 第 43～46 页 | `monitor_encode` |
-
-`3281.pdf` 的 PDF 页码比印刷页码大 1。基谱具体选型与梯形积分是依据任务采样网格落实的选择，不声称教材指定了唯一基谱。讲义 4 第 41 页的矩阵图有重复的波长下标，代码按前一页的积分定义形成矩阵。显示采用讲义 5 明示的 γ=2.2，不使用教材第 77 页排版有误的分段传递公式。
-
-## 输出和报告
-
-`results` 中包含：
-
-- `image_A.png`：恢复光谱后计算的结果。
-- `image_1.png`、`image_2.png`：同一白球的 lab3 光谱与 RGB 路径。
-- `spectra_comparison.csv` 和 `.png`：41 波长原始和恢复谱、差值，以及材料曲线。
-- `three_points.csv`：三点坐标、绝对辐亮度、光度亮度、XYZ/RGB。
-- `results.json`：场景、当前与原始RGB、基准适用性、物理/显示误差、极值、单位和原图来源校验。
-- `comparison.png`、`lab3_comparison.png`：受控三路径/绝对误差，以及真实原 Lab3 对照。
-- `scene_geometry.png`、`geometry_check.csv`：任务图对应的实际场景与逐光源几何核对。
-- `points_comparison.csv`：三点 A/1/2 的光度亮度，以及 A/1 的辐亮度。直接 RGB 不能唯一确定辐亮度，不虚报该列。
-- `absolute_data.npz`：float64 `spectral_A[H,W,41]`、绝对 XYZ/RGB、mask、辐亮度、光度亮度、恢复谱和输入 RGB。
-
-`overleaf/main.tex` 是手写维护的主报告。`lab4_overleaf.zip` 可上传 Overleaf，选择 **XeLaTeX** 编译。姓名、组号、教师沿用 lab3。更改场景后应同步更新报告的静态表格、图片和数字。
-
-原始要求写 Word 或 PowerPoint，本次按用户要求交付 LaTeX。当前机器未找到 LaTeX 编译器，未声称 PDF 编译通过。
-
-## 验证与实测
-
-`test_lab4.py` 包含 8 项检查，覆盖 RGB 保持、线性缩放、已知三基谱组合、非法输入、能量积分不强制为 1、单余弦独立解析点、辐射量与光度量、文件重读，以及真实 Tk 事件循环中的计算、标签页、光源增删和导出。测试场景 200×200，交付结果单独运行 600×600。
-
-默认光谱 RMSE 约 0.0014188447 /nm，RGB 最大重建误差约 1.11e-16，重建谱积分约 0.62955566。三张默认受控 PNG 像素一致，但辐亮度不同。这是同色异谱，不表示恢复了真实 D65。新增回归检查覆盖修改 RGB 后的正确直接 RGB 基准、显示与物理数组隔离、任务图中的轴向/背向/距离平方关系。
-
-## 代码来源
-
-代码按职责放入 `lab4_spectrum` 包，没有新增管理类或继承层：
-
-```text
-lab4_spectrum/
-  __main__.py               GUI / 命令行入口，默认输出定位到项目 results
-  reconstruction.py         RGB → 光谱重建
-  experiment.py             场景与实验计算、对照
-  output.py                 图表、摘要与文件导出
-  gui.py                    App 界面类
-  visualization.py          三路误差图、实际场景几何与原 Lab3 对照
-  assets/                   任务原图、教材图及实际 Lab3 参考数据
-  core/                     相机、几何、渲染、颜色转换及 CSV 数据
-    data/
-test_lab4.py                 数值、导出和真实 GUI 测试
-results/                    实验数据
-overleaf/                   LaTeX 报告
-```
-
-`lab4_spectrum/core` 复用 lab3 的相机、求交和校验，照明、光谱尺度及颜色转换已按教材修正。旧版求解器、双余弦模式、彩色材质预设、JSON/光谱编辑加载器和重复导出代码已删除。只保留这一个包版本，入口统一为 `python -m lab4_spectrum`，没有恢复旧的根目录单文件实现。lab1～lab3 未修改，运行不依赖原 lab3 源码目录。
-
-CIE XYZ 表由 lab3 从教师 XLS 抽样得到，D65 表来自 [CIE 数据](https://cie.co.at/datatable/cie-standard-illuminant-d65)，DOI `10.25039/CIE.DS.hjfjmt59`，继承 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。保留来源并按相同许可共享数据。
+`overleaf/` 和旧版答辩笔记保留原实验内容。新版以本 README、俄语 Word 报告和本次程序导出的结果为准。

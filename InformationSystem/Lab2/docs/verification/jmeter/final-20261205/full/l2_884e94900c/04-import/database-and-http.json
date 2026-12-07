@@ -1,0 +1,89 @@
+{
+  "plan": "04-import",
+  "run": "l2_884e94900c04",
+  "samples": 40,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "18.validImport": [
+      "201",
+      "201"
+    ],
+    "11.rollback": [
+      "400"
+    ],
+    "19.rollback": [
+      "400"
+    ],
+    "20.rollback": [
+      "409"
+    ],
+    "21.rollback": [
+      "409"
+    ],
+    "12.userHistory": [
+      "200",
+      "200"
+    ],
+    "12.adminHistory": [
+      "200",
+      "200"
+    ]
+  },
+  "city_counts": {
+    "l2_884e94900c04-valid-2": 1,
+    "l2_884e94900c04-valid-1": 1
+  },
+  "coordinate_counts": {
+    "2:2": 1,
+    "1:2": 1
+  },
+  "governors": 2,
+  "history": [
+    "SUCCEEDED:1",
+    "SUCCEEDED:1",
+    "FAILED:-",
+    "FAILED:-",
+    "FAILED:-",
+    "FAILED:-"
+  ],
+  "errors": [],
+  "http_4xx_5xx": 4,
+  "mean_ms": 23.43,
+  "requests_per_second": 29.18,
+  "database_default_isolation": "read committed"
+}

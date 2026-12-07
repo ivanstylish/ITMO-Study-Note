@@ -1,0 +1,33 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796496616001,23,Fetch anonymous CSRF,200,,01 Create separate cities 1-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,23,0,16
+1796496616001,23,Fetch anonymous CSRF,200,,01 Create separate cities 1-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,23,0,16
+1796496616055,80,Sign in,200,,01 Create separate cities 1-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,80,0,0
+1796496616055,80,Sign in,200,,01 Create separate cities 1-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,80,0,0
+1796496616136,3,Fetch session CSRF,200,,01 Create separate cities 1-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496616136,4,Fetch session CSRF,200,,01 Create separate cities 1-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496616141,12,01.create,200,,01 Create separate cities 1-2,text,true,,669,471,2,2,http://127.0.0.1:18092/api/cities,12,0,0
+1796496616141,17,01.create,200,,01 Create separate cities 1-1,text,true,,669,471,1,1,http://127.0.0.1:18092/api/cities,17,0,0
+1796496616164,4,Fetch anonymous CSRF,200,,02 Edit separate cities 2-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,0
+1796496616165,3,Fetch anonymous CSRF,200,,02 Edit separate cities 2-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796496616169,77,Sign in,200,,02 Edit separate cities 2-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,77,0,0
+1796496616169,78,Sign in,200,,02 Edit separate cities 2-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,78,0,0
+1796496616247,3,Fetch session CSRF,200,,02 Edit separate cities 2-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496616248,3,Fetch session CSRF,200,,02 Edit separate cities 2-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496616856,18,02.edit,200,,02 Edit separate cities 2-1,text,true,,669,486,2,2,http://127.0.0.1:18092/api/cities/1,18,0,0
+1796496616856,25,02.edit,200,,02 Edit separate cities 2-2,text,true,,669,486,1,1,http://127.0.0.1:18092/api/cities/2,25,0,0
+1796496616886,5,Fetch anonymous CSRF,200,,03 Delete separate cities 3-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,5,0,1
+1796496616887,4,Fetch anonymous CSRF,200,,03 Delete separate cities 3-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796496616892,76,Sign in,200,,03 Delete separate cities 3-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,76,0,0
+1796496616892,76,Sign in,200,,03 Delete separate cities 3-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,76,0,0
+1796496616968,4,Fetch session CSRF,200,,03 Delete separate cities 3-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496616968,4,Fetch session CSRF,200,,03 Delete separate cities 3-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496616986,17,03.delete,200,,03 Delete separate cities 3-2,,true,,291,391,2,2,http://127.0.0.1:18092/api/cities/4?version=1,17,0,0
+1796496616986,22,03.delete,200,,03 Delete separate cities 3-1,,true,,291,391,1,1,http://127.0.0.1:18092/api/cities/3?version=1,22,0,0
+1796496617013,4,Fetch anonymous CSRF,200,,04 Import separate batches 4-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796496617016,3,Fetch anonymous CSRF,200,,04 Import separate batches 4-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796496617018,73,Sign in,200,,04 Import separate batches 4-1,text,true,,429,437,2,2,http://127.0.0.1:18092/login,73,0,0
+1796496617019,75,Sign in,200,,04 Import separate batches 4-2,text,true,,429,437,2,2,http://127.0.0.1:18092/login,75,0,0
+1796496617092,3,Fetch session CSRF,200,,04 Import separate batches 4-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796496617094,3,Fetch session CSRF,200,,04 Import separate batches 4-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796496617110,90,04.import,201,,04 Import separate batches 4-2,text,true,,370,867,2,2,http://127.0.0.1:18092/api/imports,89,0,0
+1796496617110,98,04.import,201,,04 Import separate batches 4-1,text,true,,370,858,1,1,http://127.0.0.1:18092/api/imports,97,0,0

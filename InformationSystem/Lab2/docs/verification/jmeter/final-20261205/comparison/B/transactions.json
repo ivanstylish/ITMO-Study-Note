@@ -1,0 +1,29 @@
+{
+  "group": "B",
+  "schema": "lab2_compare_a527edad_b",
+  "exit_codes": {
+    "02-conflicts": 0,
+    "03-uniqueness": 0
+  },
+  "transactions": [
+    {
+      "isolation": "read committed",
+      "completion": "commit",
+      "count": 54
+    },
+    {
+      "isolation": "read committed",
+      "completion": "rollback",
+      "count": 30
+    }
+  ],
+  "sqlstate_40001": 0,
+  "run_folders": [
+    "l2_019c97bfdd",
+    "l2_09bbeeda65",
+    "l2_59ac385976",
+    "l2_5e4e0750b7",
+    "l2_9333cee1be",
+    "l2_bb2d312679"
+  ]
+}

@@ -1,0 +1,101 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796152572414,26,Fetch anonymous CSRF,200,,01 Create separate cities 1-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,25,0,17
+1796152572414,26,Fetch anonymous CSRF,200,,01 Create separate cities 1-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,25,0,17
+1796152572470,74,Sign in,200,,01 Create separate cities 1-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,74,0,0
+1796152572470,74,Sign in,200,,01 Create separate cities 1-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,74,0,0
+1796152572545,3,Fetch session CSRF,200,,01 Create separate cities 1-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152572545,3,Fetch session CSRF,200,,01 Create separate cities 1-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152572549,9,01.create,200,,01 Create separate cities 1-1,text,true,,659,470,2,2,http://127.0.0.1:18092/api/cities,9,0,0
+1796152572549,13,01.create,200,,01 Create separate cities 1-2,text,true,,659,470,1,1,http://127.0.0.1:18092/api/cities,12,0,0
+1796152572565,3,Fetch anonymous CSRF,200,,02 Edit separate cities 2-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152572565,3,Fetch anonymous CSRF,200,,02 Edit separate cities 2-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152572569,77,Sign in,200,,02 Edit separate cities 2-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,77,0,0
+1796152572569,77,Sign in,200,,02 Edit separate cities 2-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,77,0,0
+1796152572647,2,Fetch session CSRF,200,,02 Edit separate cities 2-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152572647,2,Fetch session CSRF,200,,02 Edit separate cities 2-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573064,9,02.edit,200,,02 Edit separate cities 2-2,text,true,,659,486,2,2,http://127.0.0.1:18092/api/cities/19,9,0,0
+1796152573064,13,02.edit,200,,02 Edit separate cities 2-1,text,true,,659,486,1,1,http://127.0.0.1:18092/api/cities/18,13,0,0
+1796152573081,3,Fetch anonymous CSRF,200,,03 Delete separate cities 3-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573081,3,Fetch anonymous CSRF,200,,03 Delete separate cities 3-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573085,68,Sign in,200,,03 Delete separate cities 3-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,68,0,0
+1796152573085,68,Sign in,200,,03 Delete separate cities 3-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,68,0,0
+1796152573153,3,Fetch session CSRF,200,,03 Delete separate cities 3-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152573154,2,Fetch session CSRF,200,,03 Delete separate cities 3-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573168,7,03.delete,200,,03 Delete separate cities 3-1,,true,,291,392,2,2,http://127.0.0.1:18092/api/cities/21?version=1,7,0,0
+1796152573168,9,03.delete,200,,03 Delete separate cities 3-2,,true,,291,392,1,1,http://127.0.0.1:18092/api/cities/20?version=1,9,0,0
+1796152573180,4,Fetch anonymous CSRF,200,,04 Import separate batches 4-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796152573180,4,Fetch anonymous CSRF,200,,04 Import separate batches 4-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796152573184,65,Sign in,200,,04 Import separate batches 4-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573184,65,Sign in,200,,04 Import separate batches 4-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573249,3,Fetch session CSRF,200,,04 Import separate batches 4-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152573249,3,Fetch session CSRF,200,,04 Import separate batches 4-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152573264,21,04.import,201,,04 Import separate batches 4-1,text,true,,370,866,2,2,http://127.0.0.1:18092/api/imports,20,0,0
+1796152573264,27,04.import,201,,04 Import separate batches 4-2,text,true,,370,881,1,1,http://127.0.0.1:18092/api/imports,26,0,0
+1796152573294,3,Fetch anonymous CSRF,200,,05 Admins update the same city 5-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573294,3,Fetch anonymous CSRF,200,,05 Admins update the same city 5-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573298,65,Sign in,200,,05 Admins update the same city 5-2,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573298,65,Sign in,200,,05 Admins update the same city 5-1,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573363,2,Fetch session CSRF,200,,05 Admins update the same city 5-2,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573364,1,Fetch session CSRF,200,,05 Admins update the same city 5-1,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796152573366,10,05.sameUpdate,200,,05 Admins update the same city 5-2,text,true,,659,486,2,2,http://127.0.0.1:18092/api/cities/22,10,0,0
+1796152573366,12,05.sameUpdate,409,,05 Admins update the same city 5-1,text,true,,437,486,1,1,http://127.0.0.1:18092/api/cities/22,12,0,0
+1796152573381,3,Fetch anonymous CSRF,200,,06 Admins delete the same city 6-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573381,3,Fetch anonymous CSRF,200,,06 Admins delete the same city 6-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573384,65,Sign in,200,,06 Admins delete the same city 6-2,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573384,65,Sign in,200,,06 Admins delete the same city 6-1,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573450,2,Fetch session CSRF,200,,06 Admins delete the same city 6-1,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573450,2,Fetch session CSRF,200,,06 Admins delete the same city 6-2,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573452,6,06.sameDelete,200,,06 Admins delete the same city 6-1,,true,,291,392,2,2,http://127.0.0.1:18092/api/cities/23?version=1,6,0,0
+1796152573452,8,06.sameDelete,404,,06 Admins delete the same city 6-2,text,true,,375,392,1,1,http://127.0.0.1:18092/api/cities/23?version=1,8,0,0
+1796152573462,3,Fetch anonymous CSRF,200,,07 Update versus delete 7-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573462,3,Fetch anonymous CSRF,200,,07 Update versus delete 7-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573466,65,Sign in,200,,07 Update versus delete 7-1,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573466,65,Sign in,200,,07 Update versus delete 7-2,text,true,,429,436,2,2,http://127.0.0.1:18092/login,65,0,0
+1796152573531,2,Fetch session CSRF,200,,07 Update versus delete 7-1,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573531,2,Fetch session CSRF,200,,07 Update versus delete 7-2,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573544,7,07.delete,200,,07 Update versus delete 7-2,,true,,291,392,2,2,http://127.0.0.1:18092/api/cities/24?version=1,7,0,0
+1796152573544,9,07.update,404,,07 Update versus delete 7-1,text,true,,375,491,1,1,http://127.0.0.1:18092/api/cities/24,9,0,0
+1796152573556,3,Fetch anonymous CSRF,200,,08 Same city name via create 8-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573556,3,Fetch anonymous CSRF,200,,08 Same city name via create 8-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573559,77,Sign in,200,,08 Same city name via create 8-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,76,0,0
+1796152573559,77,Sign in,200,,08 Same city name via create 8-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,76,0,0
+1796152573636,2,Fetch session CSRF,200,,08 Same city name via create 8-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573636,2,Fetch session CSRF,200,,08 Same city name via create 8-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573639,9,08.uniqueCreate,200,,08 Same city name via create 8-2,text,true,,664,475,2,2,http://127.0.0.1:18092/api/cities,8,0,0
+1796152573639,10,08.uniqueCreate,409,,08 Same city name via create 8-1,text,true,,429,475,1,1,http://127.0.0.1:18092/api/cities,10,0,0
+1796152573652,3,Fetch anonymous CSRF,200,,09 Create versus import 9-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573652,3,Fetch anonymous CSRF,200,,09 Create versus import 9-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573655,75,Sign in,200,,09 Create versus import 9-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,75,0,0
+1796152573655,75,Sign in,200,,09 Create versus import 9-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,75,0,0
+1796152573730,3,Fetch session CSRF,200,,09 Create versus import 9-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152573730,3,Fetch session CSRF,200,,09 Create versus import 9-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152573744,7,09.create,200,,09 Create versus import 9-1,text,true,,663,474,2,2,http://127.0.0.1:18092/api/cities,7,0,0
+1796152573744,15,09.import,409,,09 Create versus import 9-2,text,true,,445,867,1,1,http://127.0.0.1:18092/api/imports,14,0,0
+1796152573762,3,Fetch anonymous CSRF,200,,10 Same city name via import 10-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573762,3,Fetch anonymous CSRF,200,,10 Same city name via import 10-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796152573765,73,Sign in,200,,10 Same city name via import 10-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,73,0,0
+1796152573765,73,Sign in,200,,10 Same city name via import 10-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,73,0,0
+1796152573839,2,Fetch session CSRF,200,,10 Same city name via import 10-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573839,2,Fetch session CSRF,200,,10 Same city name via import 10-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152573841,19,10.uniqueImport,201,,10 Same city name via import 10-2,text,true,,371,861,2,2,http://127.0.0.1:18092/api/imports,18,0,0
+1796152573841,24,10.uniqueImport,409,,10 Same city name via import 10-1,text,true,,445,864,1,1,http://127.0.0.1:18092/api/imports,23,0,0
+1796152573867,4,Fetch anonymous CSRF,200,,11 Roll back invalid batch 11-1,text,true,,550,127,1,1,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796152573871,67,Sign in,200,,11 Roll back invalid batch 11-1,text,true,,429,435,1,1,http://127.0.0.1:18092/login,67,0,0
+1796152573938,3,Fetch session CSRF,200,,11 Roll back invalid batch 11-1,text,true,,508,182,1,1,http://127.0.0.1:18092/api/session,2,0,0
+1796152573941,20,11.rollback,400,,11 Roll back invalid batch 11-1,text,true,,402,1102,1,1,http://127.0.0.1:18092/api/imports,18,0,0
+1796152573965,3,Fetch anonymous CSRF,200,,12a Users only see their imports 12-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573965,3,Fetch anonymous CSRF,200,,12a Users only see their imports 12-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,1
+1796152573969,67,Sign in,200,,12a Users only see their imports 12-2,text,true,,429,435,2,2,http://127.0.0.1:18092/login,67,0,0
+1796152573969,67,Sign in,200,,12a Users only see their imports 12-1,text,true,,429,435,2,2,http://127.0.0.1:18092/login,67,0,0
+1796152574036,3,Fetch session CSRF,200,,12a Users only see their imports 12-2,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152574036,3,Fetch session CSRF,200,,12a Users only see their imports 12-1,text,true,,508,182,2,2,http://127.0.0.1:18092/api/session,3,0,0
+1796152574040,5,12.userHistory,200,,12a Users only see their imports 12-2,text,true,,757,191,2,2,http://127.0.0.1:18092/api/imports?size=100,5,0,0
+1796152574040,5,12.userHistory,200,,12a Users only see their imports 12-1,text,true,,757,191,2,2,http://127.0.0.1:18092/api/imports?size=100,4,0,0
+1796152574264,4,Fetch anonymous CSRF,200,,12b Admins see both users 13-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796152574264,4,Fetch anonymous CSRF,200,,12b Admins see both users 13-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,4,0,1
+1796152574269,68,Sign in,200,,12b Admins see both users 13-1,text,true,,429,436,2,2,http://127.0.0.1:18092/login,68,0,0
+1796152574269,69,Sign in,200,,12b Admins see both users 13-2,text,true,,429,436,2,2,http://127.0.0.1:18092/login,69,0,0
+1796152574339,1,Fetch session CSRF,200,,12b Admins see both users 13-2,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796152574338,2,Fetch session CSRF,200,,12b Admins see both users 13-1,text,true,,509,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796152574341,5,12.adminHistory,200,,12b Admins see both users 13-2,text,true,,1866,191,2,2,http://127.0.0.1:18092/api/imports?size=100,5,0,0
+1796152574341,5,12.adminHistory,200,,12b Admins see both users 13-1,text,true,,1866,191,2,2,http://127.0.0.1:18092/api/imports?size=100,5,0,0

@@ -1,0 +1,124 @@
+{
+  "plan": "03-uniqueness",
+  "run": "l2_019c97bfdd03",
+  "samples": 60,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "08.uniqueCreate": [
+      "200",
+      "409"
+    ],
+    "09.create": [
+      "200"
+    ],
+    "09.import": [
+      "409"
+    ],
+    "10.uniqueImport": [
+      "201",
+      "409"
+    ],
+    "13.coordinateSame": [
+      "409",
+      "200"
+    ],
+    "14.coordinateDistinct": [
+      "200",
+      "200"
+    ],
+    "15.coordinateEdit": [
+      "409"
+    ],
+    "16.coordinateCreate": [
+      "200"
+    ],
+    "16.coordinateImport": [
+      "409"
+    ],
+    "17.coordinateImport": [
+      "201",
+      "409"
+    ]
+  },
+  "city_counts": {
+    "l2_019c97bfdd03-unique-create": 1,
+    "l2_019c97bfdd03-unique-mixed": 1,
+    "l2_019c97bfdd03-unique-import": 1,
+    "l2_019c97bfdd03-coord-import-1": 1
+  },
+  "coordinate_counts": {
+    "0:2": 1,
+    "30:2": 1,
+    "31:2": 1,
+    "2:2": 1,
+    "10:2": 1,
+    "20:3": 1,
+    "20:2": 1,
+    "40:2": 1,
+    "50:2": 1
+  },
+  "governors": 2,
+  "history": [
+    "FAILED:-",
+    "FAILED:-",
+    "SUCCEEDED:1",
+    "FAILED:-",
+    "FAILED:-",
+    "SUCCEEDED:1"
+  ],
+  "errors": [],
+  "http_4xx_5xx": 7,
+  "mean_ms": 23.12,
+  "requests_per_second": 40.9,
+  "database_default_isolation": "read committed"
+}

@@ -1,0 +1,58 @@
+{
+  "plan": "02-conflicts",
+  "run": "l2_5e4e0750b702",
+  "samples": 24,
+  "response_codes": {
+    "Fetch anonymous CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Sign in": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "Fetch session CSRF": [
+      "200",
+      "200",
+      "200",
+      "200",
+      "200",
+      "200"
+    ],
+    "05.sameUpdate": [
+      "200",
+      "409"
+    ],
+    "06.sameDelete": [
+      "200",
+      "404"
+    ],
+    "07.delete": [
+      "200"
+    ],
+    "07.update": [
+      "404"
+    ]
+  },
+  "city_counts": {
+    "l2_5e4e0750b702-winner-1": 1
+  },
+  "coordinate_counts": {
+    "0:2": 1
+  },
+  "governors": 0,
+  "history": [],
+  "errors": [],
+  "http_4xx_5xx": 3,
+  "mean_ms": 26.38,
+  "requests_per_second": 25.42,
+  "database_default_isolation": "read committed"
+}

@@ -1,0 +1,25 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796497279567,24,Fetch anonymous CSRF,200,,05 Admins update the same city 1-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,24,0,16
+1796497279567,24,Fetch anonymous CSRF,200,,05 Admins update the same city 1-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,24,0,16
+1796497279613,83,Sign in,200,,05 Admins update the same city 1-2,text,true,,429,438,2,2,http://127.0.0.1:18092/login,83,0,0
+1796497279697,2,Fetch session CSRF,200,,05 Admins update the same city 1-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497279613,89,Sign in,200,,05 Admins update the same city 1-1,text,true,,429,438,2,2,http://127.0.0.1:18092/login,89,0,0
+1796497279702,2,Fetch session CSRF,200,,05 Admins update the same city 1-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497279704,7,05.sameUpdate,200,,05 Admins update the same city 1-2,text,true,,671,488,2,2,http://127.0.0.1:18092/api/cities/51,7,0,0
+1796497279704,9,05.sameUpdate,409,,05 Admins update the same city 1-1,text,true,,437,488,1,1,http://127.0.0.1:18092/api/cities/51,9,0,0
+1796497279719,2,Fetch anonymous CSRF,200,,06 Admins delete the same city 2-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,1
+1796497279719,2,Fetch anonymous CSRF,200,,06 Admins delete the same city 2-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,0
+1796497279722,67,Sign in,200,,06 Admins delete the same city 2-1,text,true,,429,438,2,2,http://127.0.0.1:18092/login,67,0,0
+1796497279722,67,Sign in,200,,06 Admins delete the same city 2-2,text,true,,429,438,2,2,http://127.0.0.1:18092/login,67,0,0
+1796497279790,2,Fetch session CSRF,200,,06 Admins delete the same city 2-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,1,0,0
+1796497279790,2,Fetch session CSRF,200,,06 Admins delete the same city 2-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497279792,4,06.sameDelete,200,,06 Admins delete the same city 2-1,,true,,291,392,2,2,http://127.0.0.1:18092/api/cities/52?version=1,4,0,0
+1796497279792,5,06.sameDelete,404,,06 Admins delete the same city 2-2,text,true,,375,392,2,2,http://127.0.0.1:18092/api/cities/52?version=1,5,0,0
+1796497279802,3,Fetch anonymous CSRF,200,,07 Update versus delete 3-1,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,3,0,0
+1796497279803,2,Fetch anonymous CSRF,200,,07 Update versus delete 3-2,text,true,,550,127,2,2,http://127.0.0.1:18092/auth/csrf,2,0,0
+1796497279805,66,Sign in,200,,07 Update versus delete 3-2,text,true,,429,438,2,2,http://127.0.0.1:18092/login,66,0,0
+1796497279805,67,Sign in,200,,07 Update versus delete 3-1,text,true,,429,438,2,2,http://127.0.0.1:18092/login,67,0,0
+1796497279871,2,Fetch session CSRF,200,,07 Update versus delete 3-2,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497279872,2,Fetch session CSRF,200,,07 Update versus delete 3-1,text,true,,524,182,2,2,http://127.0.0.1:18092/api/session,2,0,0
+1796497280420,6,07.delete,200,,07 Update versus delete 3-2,,true,,291,392,2,2,http://127.0.0.1:18092/api/cities/53?version=1,6,0,0
+1796497280420,7,07.update,404,,07 Update versus delete 3-1,text,true,,375,493,2,2,http://127.0.0.1:18092/api/cities/53,7,0,0

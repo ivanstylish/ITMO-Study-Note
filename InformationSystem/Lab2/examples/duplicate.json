@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Duplicate City", "coordinates": {"x": 6004, "y": 4},
+    "area": 10, "population": 80, "capital": false, "standardOfLiving": "LOW"
+  },
+  {
+    "name": "Duplicate City", "coordinates": {"x": 6005, "y": 5},
+    "area": 20, "population": 90, "capital": false, "standardOfLiving": "LOW"
+  }
+]

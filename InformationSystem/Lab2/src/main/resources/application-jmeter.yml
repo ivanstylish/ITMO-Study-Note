@@ -1,0 +1,13 @@
+server:
+    address: 127.0.0.1
+    port: ${TEST_PORT:18092}
+spring:
+    datasource:
+        url: jdbc:postgresql://127.0.0.1:5432/city_lab2_test
+        username: ${TEST_DB_USER:${DB_USER:${lab2.local.db-user:city_app}}}
+        password: ${TEST_DB_PASSWORD:${DB_PASSWORD:${lab2.local.db-password:}}}
+        hikari:
+            schema: lab1_info
+    flyway:
+        schemas: lab1_info
+        default-schema: lab1_info

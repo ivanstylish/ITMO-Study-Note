@@ -1,0 +1,5 @@
+Gradle, PostgreSQL 17, 2026-12-05
+
+edu.lab.city.PostgresIntegrationTest: 11 tests, 0 failures, 0 errors
+edu.lab.city.JsonImportParserTest: 2 tests, 0 failures, 0 errors
+edu.lab.city.ValidationTest: 2 tests, 0 failures, 0 errors
