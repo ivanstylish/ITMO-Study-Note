@@ -1,84 +1,108 @@
 {
-  "version": "2.0.0",
-  "tasks": [
-    {
-      "label": "VTPC: Build for WSL debugging",
-      "type": "process",
-      "command": "bash",
-      "args": [
-        "tests/run_demo.sh",
-        "--build-only"
-      ],
-      "options": {
-        "cwd": "${workspaceFolder}"
-      },
-      "windows": {
-        "command": "cmd.exe",
-        "args": [
-          "/d",
-          "/c",
-          "echo Open the VTPC folder in WSL before starting this debugger. & exit /b 1"
-        ]
-      },
-      "problemMatcher": [
-        "$gcc"
-      ]
-    },
-    {
-      "label": "VTPC: Build and run LRU demo",
-      "type": "process",
-      "command": "bash",
-      "args": [
-        "tests/run_demo.sh"
-      ],
-      "options": {
-        "cwd": "${workspaceFolder}"
-      },
-      "windows": {
-        "command": "wsl.exe",
-        "args": [
-          "--distribution",
-          "Ubuntu-Recovery",
-          "--cd",
-          "${workspaceFolder}",
-          "--exec",
-          "bash",
-          "tests/run_demo.sh"
-        ]
-      },
-      "group": {
-        "kind": "build",
-        "isDefault": true
-      },
-      "problemMatcher": [
-        "$gcc"
-      ]
-    },
-    {
-      "label": "VTPC: Run all tests and Intro Exp benchmark",
-      "type": "process",
-      "command": "bash",
-      "args": [
-        "run_wsl.sh"
-      ],
-      "options": {
-        "cwd": "${workspaceFolder}"
-      },
-      "windows": {
-        "command": "wsl.exe",
-        "args": [
-          "--distribution",
-          "Ubuntu-Recovery",
-          "--cd",
-          "${workspaceFolder}",
-          "--exec",
-          "bash",
-          "run_wsl.sh"
-        ]
-      },
-      "problemMatcher": [
-        "$gcc"
-      ]
-    }
-  ]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "VTPC: Build for WSL debugging",
+            "type": "process",
+            "command": "bash",
+            "args": [
+                "tests/run_demo.sh",
+                "--build-only"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "windows": {
+                "command": "cmd.exe",
+                "args": [
+                    "/d",
+                    "/c",
+                    "echo Open the VTPC folder in WSL before starting this debugger. & exit /b 1"
+                ]
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "VTPC: Build and run LRU demo",
+            "type": "process",
+            "command": "bash",
+            "args": [
+                "tests/run_demo.sh"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "--distribution",
+                    "Ubuntu-Recovery",
+                    "--cd",
+                    "${workspaceFolder}",
+                    "--exec",
+                    "bash",
+                    "tests/run_demo.sh"
+                ]
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "VTPC: Run all tests and Intro Exp benchmark",
+            "type": "process",
+            "command": "bash",
+            "args": [
+                "run_wsl.sh"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "windows": {
+                "command": "wsl.exe",
+                "args": [
+                    "--distribution",
+                    "Ubuntu-Recovery",
+                    "--cd",
+                    "${workspaceFolder}",
+                    "--exec",
+                    "bash",
+                    "run_wsl.sh"
+                ]
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: clang.exe 生成活动文件",
+            "command": "C:\\Program Files\\LLVM\\bin\\clang.exe",
+            "args": [
+                "-fcolor-diagnostics",
+                "-fansi-escape-codes",
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "调试器生成的任务。"
+        }
+    ]
 }

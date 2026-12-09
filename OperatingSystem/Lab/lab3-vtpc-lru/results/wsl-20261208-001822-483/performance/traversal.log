@@ -1,0 +1,440 @@
+seq-large-read warm run=1 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=1 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=1 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read warm run=2 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=2 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read warm run=2 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=3 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read warm run=3 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=3 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=4 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=4 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=4 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read warm run=5 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read warm run=5 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read warm run=5 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=1 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=1 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=1 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read cold-advised run=2 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=2 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read cold-advised run=2 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=3 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read cold-advised run=3 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=3 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=4 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=4 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=4 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read cold-advised run=5 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-read cold-advised run=5 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 43604 256 192 0
+seq-large-read cold-advised run=5 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=1 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=1 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=1 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read warm run=2 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=2 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read warm run=2 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=3 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read warm run=3 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=3 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=4 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=4 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=4 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read warm run=5 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read warm run=5 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read warm run=5 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=1 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=1 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=1 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read cold-advised run=2 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=2 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read cold-advised run=2 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=3 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read cold-advised run=3 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=3 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=4 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=4 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=4 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read cold-advised run=5 direct
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-large-read cold-advised run=5 vtpc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 15362 28498 28434 0
+rand-large-read cold-advised run=5 libc
+Iteration 1/1 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-small-repeat warm run=1 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=1 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=1 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat warm run=2 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=2 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat warm run=2 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=3 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat warm run=3 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=3 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=4 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=4 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=4 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat warm run=5 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat warm run=5 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat warm run=5 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=1 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=1 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=1 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat cold-advised run=2 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=2 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat cold-advised run=2 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=3 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat cold-advised run=3 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=3 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=4 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=4 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=4 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat cold-advised run=5 direct
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-repeat cold-advised run=5 vtpc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 21792 128 0 0
+rand-small-repeat cold-advised run=5 libc
+Iteration 1/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 2/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 3/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+Iteration 4/4 (read): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+seq-large-write warm run=1 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=1 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=1 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write warm run=2 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=2 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write warm run=2 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=3 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write warm run=3 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=3 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=4 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=4 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=4 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write warm run=5 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write warm run=5 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write warm run=5 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=1 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=1 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=1 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write cold-advised run=2 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=2 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write cold-advised run=2 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=3 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write cold-advised run=3 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=3 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=4 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=4 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=4 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write cold-advised run=5 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+seq-large-write cold-advised run=5 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+VTPC_STATS 87293 256 192 256
+seq-large-write cold-advised run=5 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (43689 nodes processed)
+rand-small-write warm run=1 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=1 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=1 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write warm run=2 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=2 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write warm run=2 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=3 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write warm run=3 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=3 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=4 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=4 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=4 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write warm run=5 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write warm run=5 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write warm run=5 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=1 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=1 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=1 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write cold-advised run=2 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=2 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write cold-advised run=2 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=3 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write cold-advised run=3 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=3 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=4 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=4 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=4 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write cold-advised run=5 direct
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+rand-small-write cold-advised run=5 vtpc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)
+VTPC_STATS 10907 32 0 32
+rand-small-write cold-advised run=5 libc
+Iteration 1/1 (write): traversing /home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/performance/tmpbnetrfvb/input.bin ... OK (5459 nodes processed)

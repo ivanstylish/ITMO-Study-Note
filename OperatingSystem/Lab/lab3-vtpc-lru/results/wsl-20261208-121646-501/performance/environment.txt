@@ -1,0 +1,12 @@
+timestamp_utc=2026-12-08T09:17:12Z
+system=Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35
+filesystem=ext2/ext3
+cpu=13th Gen Intel(R) Core(TM) i7-13700H
+logical_cpus=20
+page_bytes=4096
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+cache_blocks=64
+repetitions=5
+seed=427
+large_size=1M
+small_size=128K

@@ -36,14 +36,25 @@ FROM s407959.app_user;
 
 UPDATE s407959.app_user
 SET is_admin = true
-WHERE username = '你的用户名';
+WHERE username = 'urname';
 ```
 
-3. 转发端口启动：
+3. 转发端口启动+jmeter测试：
 ```
-ssh -p 2222 -N -o ExitOnForwardFailure=yes 
-  -L 127.0.0.1:8080:127.0.0.1:18091 
-  -L 127.0.0.1:8081:127.0.0.1:18091 
-  s407959@helios.cs.ifmo.ru
-```
+ssh -p 2222 -N -o ExitOnForwardFailure=yes -L 127.0.0.1:8080:127.0.0.1:18091 -L 127.0.0.1:8081:127.0.0.1:18091 s407959@helios.cs.ifmo.ru
+
 yDqY-9700
+
+sh run-helios.sh
+
+sh run-jmeter.sh --school-schema s407959 --reuse-school-schema
+
+##隔离级别
+sh run-isolation.sh --school-schema s407959 --reuse-school-schema --group A
+sh run-isolation.sh --school-schema s407959 --reuse-school-schema --group C
+```
+
+4. 查看数据库：
+```
+psql -h pg -p 5432 -U s407959 -d studs -W
+```

@@ -1,0 +1,26 @@
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/glibc-hwcaps/x86-64-v3/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/glibc-hwcaps/x86-64-v2/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/tls/haswell/x86_64/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/tls/haswell/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/tls/x86_64/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/tls/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/haswell/x86_64/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/haswell/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/x86_64/libvtpc.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/libvtpc.so", O_RDONLY|O_CLOEXEC) = 3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/lib/libvtpc.so>
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/build/tests/../lib/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\4\0\0\0 \0\0\0\5\0\0\0GNU\0\2\0\0\300\4\0\0\0\3\0\0\0\0\0\0\0"..., 48, 848) = 48
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\4\0\0\0\24\0\0\0\3\0\0\0GNU\0\22\270}\262\337\201=\371of\326\360-\321\216\245"..., 68, 896) = 68
+pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "vtpc-check-iSKLbT/a", O_WRONLY|O_CREAT|O_TRUNC, 0600) = 3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>
+fsync(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>) = 0
+openat(AT_FDCWD</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional>, "vtpc-check-iSKLbT/a", O_RDWR|O_NONBLOCK|O_DIRECT) = 3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>
+pread64(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>, "\0\1\2\3\4\5\6\7\10\t\n\v\f\r\16\17\20\21\22\23\24\25\26\27\30\31\32\33\34\35\36\37"..., 4096, 0) = 4096
+pwrite64(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>, "\0\1\2\3\4\5\6\7\10\t\n\v\f\r\16\17\20\21\22D\24\25\26\27\30\31\32\33\34\35\36\37"..., 4096, 0) = 4096
+pread64(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>, "\0\1\2\3\4\5\6\7\10\t\n\v\f\r\16\17\20\21\22\23\24\25\26\27\30\31\32\33\34\35\36\37"..., 4096, 4096) = 4096
+pwrite64(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>, "\0\0\0\0\0E\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0"..., 4096, 8192) = 4096
+ftruncate(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>, 8198) = 0
+fsync(3</home/ivanstylish/vtpc-lru-20261208-001822-483.YlaUog/evidence/functional/vtpc-check-iSKLbT/a>) = 0
