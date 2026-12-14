@@ -70,3 +70,19 @@ test('all real courses regenerate without duplication or state loss',()=>{
     for(const entry of c.resources.labs) assert.ok(labs.includes(entry.label),`${c.id}: ${entry.label}`);
   }
 });
+
+test('assessment tiles count listed items only and follow handwritten states',()=>{
+  const c=structuredClone(fixture);
+  c.assessment={date:'2026-12-14',summary:'实验成绩',detail:'期末未录入'};
+  Object.assign(c.resources.labs[0],{status:'failed',score:'10 / 100'});
+  c.resources.labs.push({label:'Git 提交',status:'pending',score:null,note:'待验收'});
+  c.resources.assignments[0].score=0;
+  const out=compose('',c);
+  assert.ok(out.includes('**0**'));
+  assert.match(out,/实验验收 0\/2　✗ ○/);
+  assert.match(out,/\*\*10 \/ 100\*\*/);
+  assert.equal(compose(out,c),out);
+  const updated=compose(out.replace('| Git 提交 | ○ 待通过','| Git 提交 | ✓ 已通过'),c);
+  assert.match(updated,/实验验收 1\/2　✗ ✓/);
+  assert.equal(compose(updated,c),updated);
+});

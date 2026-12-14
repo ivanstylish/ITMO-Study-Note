@@ -23,6 +23,7 @@
 - [词汇表](words.md)
 - [俄语语法](grammar.md)
 - [大三：代际理论阅读材料](3year/teoriya-pokoleniya-ponyatie-i-harakteristika%20(1).pdf)
+- [大三：年度回顾 · Итоги года](3year/itogi-goda%20%D0%91%D0%9E.pdf)
 
 ## 学期作业 <a id="assignments"></a>
 

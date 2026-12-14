@@ -1,4 +1,4 @@
-export const statusLabels = Object.freeze({ passed: '✓ 已通过', pending: '○ 待通过', unmarked: '— 未标记' });
+export const statusLabels = Object.freeze({ passed: '✓ 已通过', pending: '○ 待通过', failed: '✗ 未通过', unmarked: '— 未标记' });
 export const statusKeys = Object.keys(statusLabels);
 export const statusLabel = key => statusLabels[key || 'unmarked'] || statusLabels.unmarked;
 
@@ -19,5 +19,5 @@ export function courseStatusSummary(course) {
 
 export function labStatus(course, entry, manual) {
   const number = entry.label.replace(/[–—]/g, '-').match(/(?:lab(?:work)?|work|УИР|лаб(?:ораторная)?)\s*([0-9]+(?:[.-][0-9]+)?)/i)?.[1];
-  return manual?.resourceStates.get(entry.path) || (!entry.path && number && manual?.statuses.get(number)) || statusLabel(entry.status || course.status);
+  return manual?.resourceStates.get(entry.path) || (!entry.path && manual?.statuses.get(number || entry.label)) || statusLabel(entry.status || course.status);
 }

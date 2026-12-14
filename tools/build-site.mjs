@@ -7,13 +7,15 @@ import { buildBacklinks } from './knowledge-links.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const output = path.join(root, '.build', 'docs');
 const catalog = JSON.parse(await fs.readFile(path.join(root, 'navigation/catalog.json'), 'utf8'));
-const ignored = new Set(['node_modules', '.git', '.idea', '.vs', '.vscode', '.packages', '.python_deps', 'javafx-sdk', 'bin', 'obj', 'target', 'build', 'dist', '__pycache__', 'tmp', '_qa', '.venv', 'venv']);
+const ignored = new Set(['node_modules', 'bower_components', 'preview-browser-profile', '.git', '.idea', '.vs', '.vscode', '.packages', '.python_deps', 'javafx-sdk', 'bin', 'obj', 'target', 'build', 'dist', '__pycache__', 'tmp', '_qa', '.venv', 'venv']);
 const protectedNotes = new Set([
   'helios.md',
+  'OPI/Lab4/readme.md',
   'WebProgramming/Lab4/lab4.md',
   'WebProgramming/Lab4/docker.md',
   'ComputerArchitecture/Lab1/prompt.md',
-  'InformationSystem/Lab1/details.md'
+  'InformationSystem/Lab1/details.md',
+  'InformationSystem/Lab3/detail.md'
 ]);
 const roots = new Set(['navigation', 'academic', 'study', 'knowledge', 'Go', 'Java', 'MathsLanguage', 'Blender']);
 for (const course of catalog.courses) roots.add(course.directory.split('/')[0]);

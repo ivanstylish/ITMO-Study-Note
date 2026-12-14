@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Foxglove Ridge",
+    "coordinates": {
+      "x": "574298713",
+      "y": 35.5625
+    },
+    "area": 45.75,
+    "population": "24400",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

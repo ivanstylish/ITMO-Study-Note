@@ -18,8 +18,8 @@
 
 | 实验 | 状态 | 资料与说明 |
 |---|---|---|
-| [Lab 1：UML 系统建模](Lab/Lab1/readme.md) | — 未标记 | [全部实验文件](Lab/Lab1) · [报告](Lab/Lab1/report_AWGE.docx) |
-| [Lab 2：GoF 与 GRASP 设计模式](Lab/Lab2/readme.md) | — 未标记 | [全部实验文件](Lab/Lab2) · [报告](Lab/Lab2/report_Lab2_GoF_GRASP.docx) |
+| [Lab 1：UML 系统建模](Lab/Lab1/readme.md) | — 未标记 | [全部实验文件](Lab/Lab1) · [报告 Word](Lab/Lab1/report_AWGE.docx) · [报告 PDF](Lab/Lab1/report_AWGE.pdf) |
+| [Lab 2：GoF 与 GRASP 设计模式](Lab/Lab2/readme.md) | — 未标记 | [全部实验文件](Lab/Lab2) · [报告 Word](Lab/Lab2/report_Lab2_GoF_GRASP.docx) · [报告 PDF](Lab/Lab2/report_Lab2_GoF_GRASP.pdf) |
 
 ## 讲座与教材 <a id="theory"></a>
 

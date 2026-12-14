@@ -11,3 +11,14 @@ test('inline template examples remain literal in the reading site', () => {
   assert.match(html, /<code>&#123;&#123; \.\.\. &#125;&#125;<\/code>/);
   assert.ok(!html.includes('{{'));
 });
+
+test('assessment links keep text, status symbols and their section target', () => {
+  const md = new MarkdownIt();
+  md.core.ruler.push('anchor', () => {});
+  safeMarkdown(md, { files: [], pages: [], directories: [] });
+  const html = md.render('[项目阶段 1/3　✓ ✗ ○](#assignments)\n\n✗ 未通过');
+  assert.match(html, /href="#assignments"/);
+  assert.match(html, /class="score-tiles"/);
+  assert.match(html, /class="study-status failed">✗ 未通过/);
+  assert.ok(!md.render('实验验收 1/2　✓ <img>').includes('score-tiles'));
+});

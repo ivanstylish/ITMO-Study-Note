@@ -67,10 +67,12 @@
 .vp-doc tr { background: var(--study-card); }
 .vp-doc tr:nth-child(2n) { background: var(--study-soft); }
 .study-status { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; line-height: 1.65; white-space: nowrap; vertical-align: middle; }
-.study-status.passed { color: #12684f; background: #e5f4ed; }
+.study-status.passed, .score-tiles .passed { color: #12684f; background: #e5f4ed; }
+.study-status.failed, .score-tiles .failed { color: #9c3148; background: #ffe8ec; }
+.dark .study-status.failed, .dark .score-tiles .failed { color: #ffb1bf; background: #4a2530; }
 .study-status.pending { color: #85510d; background: #fff1d7; }
 .study-status.unmarked { color: #596876; background: #edf1f4; }
-.dark .study-status.passed { color: #a0debd; background: #213b2e; }
+.dark .study-status.passed, .dark .score-tiles .passed { color: #a0debd; background: #213b2e; }
 .dark .study-status.pending { color: #edc383; background: #40331f; }
 .dark .study-status.unmarked { color: #c4ced8; background: #303940; }
 .study-hero { margin: 0 0 36px; padding: 34px; border: 1px solid var(--study-border); border-radius: 22px; background: radial-gradient(ellipse at top right, var(--vp-c-brand-soft), transparent 65%), var(--study-card); box-shadow: var(--study-shadow); }
@@ -137,4 +139,57 @@
   .course-card { padding: 20px; }
   .study-backlinks ul { grid-template-columns: 1fr; }
   .markmap-svg { height: 460px; }
+}
+
+/* Personal results stay ordinary Markdown in GitHub and VS Code. */
+.vp-doc p:has(> strong > .study-status) + blockquote {
+  margin: 16px 0 20px;
+  padding: 18px 22px;
+  border: 1px solid var(--study-border);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 4px 14px 14px 4px;
+  background: var(--study-soft);
+  font-variant-numeric: tabular-nums;
+}
+.vp-doc p:has(> strong > .study-status) + blockquote p { margin: 0; font-size: 14px; }
+.vp-doc p:has(> strong > .study-status) + blockquote p:first-child strong {
+  display: inline-block;
+  color: var(--vp-c-text-1);
+  font-size: 19px;
+  letter-spacing: -.025em;
+}
+.vp-doc p:has(> strong > .study-status) + blockquote p:last-child { margin-top: 8px; }
+.vp-doc a:has(.score-tiles) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  min-height: 44px;
+  padding: 5px 0;
+  width: fit-content;
+  font-weight: 600;
+  text-decoration: none;
+}
+.vp-doc a:has(.score-tiles):hover { text-decoration: underline; }
+.vp-doc a:has(.score-tiles):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.score-tiles { display: flex; flex-wrap: wrap; gap: 5px; }
+.score-tiles span {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid currentColor;
+  border-radius: 7px;
+  font-weight: 700;
+}
+.score-tiles .open { background: var(--study-card); color: var(--vp-c-text-2); border-style: dashed; }
+@media (min-width: 641px) { .vp-doc :is(#labs,#assignments) + table { display: table; } }
+.vp-doc :is(#labs,#assignments) + table td:last-child strong {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 640px) {
+  .vp-doc p:has(> strong > .study-status) + blockquote { padding: 14px; }
+  .vp-doc :is(#labs,#assignments) + table :is(th,td) { padding: 8px; overflow-wrap: anywhere; }
+  .vp-doc :is(#labs,#assignments) + table td .study-status { padding: 2px 6px; }
 }

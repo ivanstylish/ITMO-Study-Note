@@ -40,6 +40,8 @@ claude-deepseek-settings.json
 **/application-local.*
 **/standalone.xml
 
+/InformationSystem/Lab3/detail.md
+
 # Local editor and assistant configuration
 /.vscode/
 /.claude/

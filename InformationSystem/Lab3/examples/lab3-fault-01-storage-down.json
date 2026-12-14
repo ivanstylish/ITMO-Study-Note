@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Northwind Harbor",
+    "coordinates": {
+      "x": "574298711",
+      "y": 17.3125
+    },
+    "area": 31.25,
+    "population": "19750",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

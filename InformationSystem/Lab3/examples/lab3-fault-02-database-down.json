@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Briar Lake",
+    "coordinates": {
+      "x": "574298712",
+      "y": 26.4375
+    },
+    "area": 52.5,
+    "population": "31200",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

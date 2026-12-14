@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Maple Harbor",
+    "coordinates": {
+      "x": "574297402",
+      "y": 48.3125
+    },
+    "area": 52.25,
+    "population": "42750",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  },
+  {
+    "name": "Silver Creek",
+    "coordinates": {
+      "x": "574297403",
+      "y": 56.4375
+    },
+    "area": 34.75,
+    "population": "26100",
+    "capital": false,
+    "standardOfLiving": "LOW"
+  }
+]

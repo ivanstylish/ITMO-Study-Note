@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Cedar Bay",
+    "coordinates": {
+      "x": "574297401",
+      "y": 42.1875
+    },
+    "area": 27.5,
+    "population": "18400",
+    "capital": false,
+    "standardOfLiving": "VERY_HIGH"
+  }
+]

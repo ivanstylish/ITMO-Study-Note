@@ -1,3 +1,4 @@
+import { statusLabels } from '../../tools/course-status.mjs';
 import path from 'node:path';
 import { Transformer } from 'markmap-lib/no-plugins';
 
@@ -75,11 +76,17 @@ export function safeMarkdown(md, manifest, { base = '/' } = {}) {
     }
   });
   // Vue expressions in old notes are examples, never executable templates.
+  const labels = new Map(Object.entries(statusLabels).map(([key,label]) => [label,key]));
+  const statusPattern = new RegExp([...labels.keys()].join('|'), 'g');
   const textRenderer = md.renderer.rules.text;
   md.renderer.rules.text = (tokens, index, options, env, self) => {
     const rendered = textRenderer ? textRenderer(tokens, index, options, env, self) : md.utils.escapeHtml(tokens[index].content);
     return rendered.replaceAll('{{', '&#123;&#123;').replaceAll('}}', '&#125;&#125;')
-      .replace(/✓ 已通过|○ 待通过|— 未标记/g, label => `<span class="study-status ${label.startsWith('✓') ? 'passed' : label.startsWith('○') ? 'pending' : 'unmarked'}">${label}</span>`);
+      .replace(statusPattern, label => `<span class="study-status ${labels.get(label)}">${label}</span>`)
+      .replace(/^(实验验收|项目阶段) (\d+\/\d+)　([✓✗○— ]+)$/, (_, title, total, marks) => {
+        const tiles = marks.split(' ').map(mark => `<span class="${mark === '✓' ? 'passed' : mark === '✗' ? 'failed' : 'open'}">${mark}</span>`).join('');
+        return `${title} ${total}<span class="score-tiles">${tiles}</span>`;
+      });
   };
   const inlineCode = md.renderer.rules.code_inline;
   md.renderer.rules.code_inline = (...args) => inlineCode(...args)

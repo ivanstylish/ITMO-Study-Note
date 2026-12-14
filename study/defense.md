@@ -4,6 +4,17 @@
 
 按“任务 → 原理 → 代码 → 结果 → 限制”准备口述。实验状态见[实验索引](../navigation/labs.md)，讲解材料与实现可在下面对照阅读。
 
+## 第五学期答辩速查
+
+| 课程 | 从实验或项目直接进入 |
+|---|---|
+| 信息系统 | [批量导入与并发](../InformationSystem/Lab2/docs/DEFENSE_ZH_RU.md) · [事务与存储](../InformationSystem/Lab3/Lab3_Transaction_Defense_ZH_RU.md) |
+| 知识图谱 | [RDFLib](../KnowledgeGraphs/ontology/ontology/RDFLIB_DEFENSE.md) · [SPARQL](../KnowledgeGraphs/SPARQL_Defense_Expanded_RU_ZH.md) · [Embeddings](../KnowledgeGraphs/Embeddings_答辩_RU_ZH.md) |
+| 操作系统 | [FUSE](../OperatingSystem/Lab/lab2-fuse-musicfs/defense_qa.md) · [VTPC / LRU](../OperatingSystem/Lab/lab3-vtpc-lru/VTPC_LRU_QA_FINAL_ZH_RU.md) |
+| 建模 | [УИР 3 · GPSS 排队系统与网络](../Modeling/lab3/УИР3_答辩_RU_ZH.md) |
+| 人工智能 | [k 近邻](../AISystem/Labs/lab4/实验答辩讲解稿_RU_ZH.md) · [决策树](../AISystem/Labs/lab5/学习准备答辩_RU_ZH.md) · [MNIST](../AISystem/Labs/lab6/Lab6_Defense_RU_ZH.md) |
+| 图形学 | [光谱重建](../ComputerGraphicsAlgo/Lab4/Lab4-答辩学习-中俄.md) · [路径追踪](../ComputerGraphicsAlgo/Lab5/Lab_5/lab5_study_defense_zh.md) |
+
 ## 先找到本次实验
 
 | 课程与实验 | 双语解释 / 核心资料 | 演示时打开 | 必须说清的区别 |

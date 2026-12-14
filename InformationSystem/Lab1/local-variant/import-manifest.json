@@ -216,8 +216,8 @@
     {
       "path": "src/main/java/edu/lab/city/config/SecurityConfig.java",
       "source": "src/main/java/edu/lab/city/config/SecurityConfig.java",
-      "bytes": 2909,
-      "sha256": "de58792f4deb33d82fe5b036d06bc87f32c6b4464e2da344ab5886584d96ca64"
+      "bytes": 3188,
+      "sha256": "5099940ba573fd40d1045dfb7bdd50e59c76a8acde66b46555aefacab3e94338"
     },
     {
       "path": "src/main/java/edu/lab/city/domain/AppUser.java",
@@ -228,8 +228,8 @@
     {
       "path": "src/main/java/edu/lab/city/domain/City.java",
       "source": "src/main/java/edu/lab/city/domain/City.java",
-      "bytes": 6177,
-      "sha256": "4a4773f961c1bad6fce3e2f96287316e6bb61991bcb83d97a7f0daa9c2b2c57b"
+      "bytes": 6537,
+      "sha256": "122a6a8981ce27198f210101f697eea7b9db115dea67d00adb4e860467877586"
     },
     {
       "path": "src/main/java/edu/lab/city/domain/Climate.java",
@@ -282,14 +282,14 @@
     {
       "path": "src/main/java/edu/lab/city/repository/SpecialRepository.java",
       "source": "src/main/java/edu/lab/city/repository/SpecialRepository.java",
-      "bytes": 1892,
-      "sha256": "9a35df528d0ee7d1406c3521b866a0dab033aa0bace74cf06369047720bee84e"
+      "bytes": 2254,
+      "sha256": "3cad9fb1a6f8de210448d0ed21b64dd4863ff96ddcedb8b31869f6d7c3523a4f"
     },
     {
       "path": "src/main/java/edu/lab/city/repository/UserRepository.java",
       "source": "src/main/java/edu/lab/city/repository/UserRepository.java",
-      "bytes": 845,
-      "sha256": "2e3db97d559391f7b5bbe3764ea62f692aa93e1820130402a0b3c6a3d5f88cd4"
+      "bytes": 1090,
+      "sha256": "455f3479e63bd7dedf3cd36c17667b84760905b43a77c61487a55328dd2a024a"
     },
     {
       "path": "src/main/java/edu/lab/city/service/AccountService.java",
@@ -318,8 +318,8 @@
     {
       "path": "src/main/java/edu/lab/city/web/ApiExceptionHandler.java",
       "source": "src/main/java/edu/lab/city/web/ApiExceptionHandler.java",
-      "bytes": 5146,
-      "sha256": "849656c715590376e2f0f8bb01e60fd96c15296979dcc6ab5cfc05f8581c5883"
+      "bytes": 5139,
+      "sha256": "cd4687e0ef25474b7869a5d6c1d9621f228c2c4ee6d4e48d6240468615a60fe3"
     },
     {
       "path": "src/main/java/edu/lab/city/web/AuthController.java",

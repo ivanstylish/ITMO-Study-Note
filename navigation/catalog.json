@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "source": "第1–5学期教务截图（用户提供，2026-10）；仅索引仓库已有课程资料，不保存成绩。",
+  "source": "第 1–5 学期教务截图与课程资料。第 5 学期按个人成绩记录更新，不收录班级名单。",
   "semesters": [
     {
       "number": 1,
@@ -692,6 +692,10 @@
           {
             "label": "大三：代际理论阅读材料",
             "path": "RussianLanguage/3year/teoriya-pokoleniya-ponyatie-i-harakteristika (1).pdf"
+          },
+          {
+            "label": "大三：年度回顾 · Итоги года",
+            "path": "RussianLanguage/3year/itogi-goda БО.pdf"
           }
         ],
         "labs": [],
@@ -2061,7 +2065,7 @@
       "directory": "ComputerGraphicsAlgo",
       "dashboard": "ComputerGraphicsAlgo/readme.md",
       "kind": "专业课程",
-      "note": "已收录 Lab 1–5；各实验按已有任务书、实现、报告和答辩资料列出。",
+      "note": "从光谱重建到反向路径追踪，Lab 1–5 的任务、实现与报告按实验编号排列。",
       "assessments": {
         "5": "考查 · Зачёт"
       },
@@ -2120,12 +2124,38 @@
               {
                 "label": "报告源文件",
                 "path": "ComputerGraphicsAlgo/Lab4/overleaf/README.md"
+              },
+              {
+                "label": "报告 PDF",
+                "path": "ComputerGraphicsAlgo/Lab4/Отчёт_ЛР4.pdf"
+              },
+              {
+                "label": "报告 Word",
+                "path": "ComputerGraphicsAlgo/Lab4/Отчёт_ЛР4.docx"
+              },
+              {
+                "label": "提交包",
+                "path": "ComputerGraphicsAlgo/Lab4/Lab4.zip"
               }
             ]
           },
           {
-            "label": "Lab 5：实验任务书",
-            "path": "ComputerGraphicsAlgo/Lab5"
+            "label": "Lab 5：反向路径追踪",
+            "path": "ComputerGraphicsAlgo/Lab5",
+            "links": [
+              {
+                "label": "实现说明",
+                "path": "ComputerGraphicsAlgo/Lab5/Lab_5/README.md"
+              },
+              {
+                "label": "报告 PDF",
+                "path": "ComputerGraphicsAlgo/Lab5/Lab_5/report/Lab5.pdf"
+              },
+              {
+                "label": "提交包",
+                "path": "ComputerGraphicsAlgo/Lab5/Lab5.zip"
+              }
+            ]
           }
         ],
         "defense": [
@@ -2140,6 +2170,14 @@
           {
             "label": "Lab 3：中俄学习与答辩",
             "path": "ComputerGraphicsAlgo/Lab3/lab3_study_defense_zh_ru.md"
+          },
+          {
+            "label": "Lab 4：光谱重建中俄答辩",
+            "path": "ComputerGraphicsAlgo/Lab4/Lab4-答辩学习-中俄.md"
+          },
+          {
+            "label": "Lab 5：反向路径追踪答辩",
+            "path": "ComputerGraphicsAlgo/Lab5/Lab_5/lab5_study_defense_zh.md"
           }
         ],
         "resources": [
@@ -2226,8 +2264,12 @@
                 "path": "SoftwareSystemArch/Lab/Lab1"
               },
               {
-                "label": "报告",
+                "label": "报告 Word",
                 "path": "SoftwareSystemArch/Lab/Lab1/report_AWGE.docx"
+              },
+              {
+                "label": "报告 PDF",
+                "path": "SoftwareSystemArch/Lab/Lab1/report_AWGE.pdf"
               }
             ]
           },
@@ -2240,8 +2282,12 @@
                 "path": "SoftwareSystemArch/Lab/Lab2"
               },
               {
-                "label": "报告",
+                "label": "报告 Word",
                 "path": "SoftwareSystemArch/Lab/Lab2/report_Lab2_GoF_GRASP.docx"
+              },
+              {
+                "label": "报告 PDF",
+                "path": "SoftwareSystemArch/Lab/Lab2/report_Lab2_GoF_GRASP.pdf"
               }
             ]
           }
@@ -2271,7 +2317,7 @@
       "directory": "KnowledgeGraphs",
       "dashboard": "KnowledgeGraphs/readme.md",
       "kind": "专业课程",
-      "note": "Step 1–3 包含选题、本体建模与数据采集；演示方案、提交文件和答辩资料分别查阅。",
+      "note": "围绕英雄、角色和技能机制构建 LoL 知识图谱。下方保留三次阶段作业，实验按成绩表的六个验收项排列。",
       "assessments": {
         "5": "考查 · Зачёт"
       },
@@ -2281,7 +2327,86 @@
         "discrete"
       ],
       "resources": {
-        "labs": [],
+        "labs": [
+          {
+            "label": "本体建模",
+            "path": "KnowledgeGraphs/ontology/ontology/README.md",
+            "status": "passed",
+            "score": "+",
+            "links": [
+              {
+                "label": "建模教程",
+                "path": "KnowledgeGraphs/ontology/ontology/FULL_VERSION_TUTORIAL.md"
+              },
+              {
+                "label": "输出目录",
+                "path": "KnowledgeGraphs/ontology/ontology/output/README.md"
+              }
+            ]
+          },
+          {
+            "label": "能力问题",
+            "path": "KnowledgeGraphs/CompetencyQ/QUESTIONS_RU.md",
+            "status": "passed",
+            "score": "+",
+            "links": [
+              {
+                "label": "答案与查询",
+                "path": "KnowledgeGraphs/CompetencyQ/ANSWERS_RU.md"
+              },
+              {
+                "label": "中文导读",
+                "path": "KnowledgeGraphs/CompetencyQ/概括回答与理解.md"
+              }
+            ]
+          },
+          {
+            "label": "RDFLib",
+            "path": "KnowledgeGraphs/ontology/ontology/rdflib_demo.py",
+            "status": "passed",
+            "score": "+",
+            "links": [
+              {
+                "label": "构建脚本",
+                "path": "KnowledgeGraphs/ontology/ontology/build_ontology.py"
+              }
+            ]
+          },
+          {
+            "label": "SPARQL",
+            "path": "KnowledgeGraphs/sparql",
+            "status": "passed",
+            "score": "+",
+            "links": [
+              {
+                "label": "运行查询",
+                "path": "KnowledgeGraphs/sparql/run_queries.py"
+              }
+            ]
+          },
+          {
+            "label": "Embeddings",
+            "path": "KnowledgeGraphs/embeddings/README.md",
+            "status": "passed",
+            "score": "+",
+            "links": [
+              {
+                "label": "Notebook",
+                "path": "KnowledgeGraphs/embeddings/notebooks/embeddings_lol.ipynb"
+              },
+              {
+                "label": "报告",
+                "path": "KnowledgeGraphs/embeddings/reports/report.md"
+              }
+            ]
+          },
+          {
+            "label": "Git 提交",
+            "status": "pending",
+            "note": "尚无验收标记。",
+            "score": null
+          }
+        ],
         "resources": [
           {
             "label": "电影知识图谱演示",
@@ -2299,7 +2424,8 @@
         "assignments": [
           {
             "label": "Step 1：选题与演讲提纲",
-            "path": "KnowledgeGraphs/Step-1/des.md"
+            "path": "KnowledgeGraphs/Step-1/des.md",
+            "status": "unmarked"
           },
           {
             "label": "Step 2：本体建模与 Protégé",
@@ -2308,12 +2434,22 @@
               {
                 "label": "本体提交文件",
                 "path": "KnowledgeGraphs/Step-2/LoL_Ontology_Submission"
+              },
+              {
+                "label": "能力问题",
+                "path": "KnowledgeGraphs/Step-2/COMPETENCY_QUESTIONS_RU.md"
+              },
+              {
+                "label": "俄语解答",
+                "path": "KnowledgeGraphs/Step-2/ANSWERS_RU.md"
               }
-            ]
+            ],
+            "status": "unmarked"
           },
           {
             "label": "Step 3：LoL 数据采集",
-            "path": "KnowledgeGraphs/Step-3/readme.md"
+            "path": "KnowledgeGraphs/Step-3/readme.md",
+            "status": "unmarked"
           }
         ],
         "theory": [
@@ -2332,12 +2468,37 @@
           {
             "label": "Step 3：演示讲稿",
             "path": "KnowledgeGraphs/Step-3/presentation.md"
+          },
+          {
+            "label": "RDFLib：教材对照、验收与中俄答辩",
+            "path": "KnowledgeGraphs/ontology/ontology/RDFLIB_DEFENSE.md"
+          },
+          {
+            "label": "SPARQL：中俄答辩",
+            "path": "KnowledgeGraphs/SPARQL_答辩_RU_ZH.md"
+          },
+          {
+            "label": "SPARQL：扩展问答",
+            "path": "KnowledgeGraphs/SPARQL_Defense_Expanded_RU_ZH.md"
+          },
+          {
+            "label": "Embeddings：中俄答辩",
+            "path": "KnowledgeGraphs/Embeddings_答辩_RU_ZH.md"
+          },
+          {
+            "label": "Embeddings：Notebook 讲解",
+            "path": "KnowledgeGraphs/embeddings/Embeddings_Notebook_Presentation_RU_ZH.md"
           }
         ]
       },
-      "status": "unmarked",
+      "status": "pending",
       "semesterStatus": {
-        "5": "unmarked"
+        "5": "pending"
+      },
+      "assessment": {
+        "date": "2026-12-14",
+        "summary": "LoL 知识图谱 · 分项验收",
+        "detail": "成绩表用 + 表示验收通过，未给出数值分数。"
       }
     },
     {
@@ -2350,7 +2511,7 @@
       "directory": "InformationSystem",
       "dashboard": "InformationSystem/readme.md",
       "kind": "专业课程",
-      "note": "实验清单包含 Lab 1–3；课程项目阶段一至三、SQL 实现和期中复习单独归类。",
+      "note": "实验围绕城市登记系统，课程项目按四次验收单列。期中题目与参考答案分开查阅。",
       "assessments": {
         "5": "考试 · Экзамен + 课程项目 · Курсовая работа"
       },
@@ -2371,27 +2532,47 @@
           {
             "label": "Lab 1：项目说明",
             "path": "InformationSystem/Lab1/README.md",
-            "status": "pending",
+            "status": "passed",
             "links": [
               {
                 "label": "全部实验文件",
                 "path": "InformationSystem/Lab1"
+              }
+            ],
+            "score": "14.5 / 16"
+          },
+          {
+            "label": "Lab 2：批量导入与并发",
+            "path": "InformationSystem/Lab2/README.md",
+            "status": "passed",
+            "score": "15 / 16",
+            "links": [
+              {
+                "label": "俄语报告",
+                "path": "InformationSystem/Lab2/docs/REPORT_RU.md"
               },
               {
-                "label": "lab1",
-                "path": "InformationSystem/Lab1/details.md"
+                "label": "JMeter",
+                "path": "InformationSystem/Lab2/jmeter/README.md"
+              },
+              {
+                "label": "验证结果",
+                "path": "InformationSystem/Lab2/docs/verification/jmeter/final-20261205/full/summary.md"
               }
             ]
           },
           {
-            "label": "Lab 2",
+            "label": "Lab 3：事务与存储",
+            "path": "InformationSystem/Lab3",
             "status": "pending",
-            "note": "原课程清单已列出，资料尚未收录。"
-          },
-          {
-            "label": "Lab 3",
-            "status": "pending",
-            "note": "原课程清单已列出，资料尚未收录。"
+            "note": "变体 76，答辩分尚空。",
+            "links": [
+              {
+                "label": "JSON 样例",
+                "path": "InformationSystem/Lab3/examples"
+              }
+            ],
+            "score": null
           }
         ],
         "defense": [
@@ -2402,6 +2583,22 @@
           {
             "label": "课程项目阶段一：中俄学习与答辩",
             "path": "InformationSystem/КурсоваяРабота/阶段一_信息系统速懂与答辩准备.md"
+          },
+          {
+            "label": "Lab 2：中俄答辩",
+            "path": "InformationSystem/Lab2/docs/DEFENSE_ZH_RU.md"
+          },
+          {
+            "label": "Lab 2：现场演示",
+            "path": "InformationSystem/Lab2/Lab2_process.md"
+          },
+          {
+            "label": "Lab 2：俄语问答",
+            "path": "InformationSystem/Lab2/defense.md"
+          },
+          {
+            "label": "Lab 3：事务理论与中俄题库",
+            "path": "InformationSystem/Lab3/Lab3_Transaction_Defense_ZH_RU.md"
           }
         ],
         "resources": [
@@ -2416,30 +2613,41 @@
         ],
         "assignments": [
           {
-            "label": "课程项目：要求与阶段报告",
-            "path": "InformationSystem/КурсоваяРабота/readme.md",
+            "label": "阶段一：项目报告",
+            "path": "InformationSystem/КурсоваяРабота/Этап_1.docx",
+            "status": "passed",
+            "score": "100 / 100"
+          },
+          {
+            "label": "阶段二：ER 模型",
+            "path": "InformationSystem/КурсоваяРабота/Этап_2_v4_8_Флит_Стрит_Мануфактура_краткий_отчёт.docx",
+            "status": "failed",
+            "score": "10 / 100",
             "links": [
-              {
-                "label": "阶段一报告",
-                "path": "InformationSystem/КурсоваяРабота/Этап_1.docx"
-              },
-              {
-                "label": "阶段二 ER 模型报告",
-                "path": "InformationSystem/КурсоваяРабота/Этап_2_v4_8_Флит_Стрит_Мануфактура_краткий_отчёт.docx"
-              },
-              {
-                "label": "阶段三报告",
-                "path": "InformationSystem/КурсоваяРабота/Этап_3_Флит_Стрит_Мануфактура.pdf"
-              },
-              {
-                "label": "SQL 实现",
-                "path": "InformationSystem/КурсоваяРабота/SQL"
-              },
               {
                 "label": "ER 关系说明",
                 "path": "InformationSystem/КурсоваяРабота/Методичка_по_связям_ER_Флит_Стрит.md"
               }
             ]
+          },
+          {
+            "label": "阶段三：项目报告",
+            "path": "InformationSystem/КурсоваяРабота/Этап_3_Флит_Стрит_Мануфактура.pdf",
+            "status": "pending",
+            "links": [
+              {
+                "label": "SQL 实现",
+                "path": "InformationSystem/КурсоваяРабота/SQL"
+              }
+            ],
+            "score": null
+          },
+          {
+            "label": "阶段四：项目要求",
+            "path": "InformationSystem/КурсоваяРабота/readme.md",
+            "status": "pending",
+            "note": "链接为课程项目总要求。",
+            "score": null
           }
         ],
         "exam": [
@@ -2455,9 +2663,14 @@
           }
         ]
       },
-      "status": "unmarked",
+      "status": "pending",
       "semesterStatus": {
-        "5": "unmarked"
+        "5": "pending"
+      },
+      "assessment": {
+        "date": "2026-12-14",
+        "summary": "实验累计 29.5 分",
+        "detail": "Lab 1 和 Lab 2 于 12 月 1 日通过。课程项目各阶段及格线为 60 分，第二阶段为 10 分。"
       }
     },
     {
@@ -2470,7 +2683,7 @@
       "directory": "Modeling",
       "dashboard": "Modeling/readme.md",
       "kind": "专业课程",
-      "note": "УИР 1–2 已有计算与学习笔记，УИР 3 已收录任务书和理论材料；另有 TR1 阶段测试复习。",
+      "note": "УИР 1–3 依次覆盖实验数据处理、马尔可夫模型与 GPSS 仿真。第三次实验分单个排队系统和排队网络两部分。",
       "assessments": {
         "5": "考试 · Экзамен"
       },
@@ -2509,6 +2722,18 @@
             "label": "ЧИСЛЕННОЕ МОДЕЛИРОВАНИЕ",
             "path": "Modeling/Lecture/ЧИСЛЕННОЕ МОДЕЛИРОВАНИЕ.pptx",
             "group": "课程讲义"
+          },
+          {
+            "label": "УИР 1：实验结果处理",
+            "path": "Modeling/lab1/УИР1_Обработка рез-в ИМ.pdf"
+          },
+          {
+            "label": "УИР 2：马尔可夫模型理论",
+            "path": "Modeling/lab2/МП_теория к УИР2.pdf"
+          },
+          {
+            "label": "УИР 3：排队系统双语理论",
+            "path": "Modeling/lab3/Part1/theory_RU_ZH.md"
           }
         ],
         "labs": [
@@ -2519,9 +2744,14 @@
               {
                 "label": "全部实验文件",
                 "path": "Modeling/lab1"
+              },
+              {
+                "label": "报告",
+                "path": "Modeling/lab1/УИР1_вариант_115_Чжун_Цзяцзюнь.docx"
               }
             ],
-            "status": "unmarked"
+            "status": "passed",
+            "score": "4"
           },
           {
             "label": "УИР 2：变体 15 实际计算",
@@ -2530,9 +2760,14 @@
               {
                 "label": "全部实验文件",
                 "path": "Modeling/lab2"
+              },
+              {
+                "label": "报告",
+                "path": "Modeling/lab2/3310_Чжун_Цзяцзюнь_УИР2.docx"
               }
             ],
-            "status": "unmarked"
+            "status": "passed",
+            "score": "5"
           },
           {
             "label": "УИР 3：排队系统与网络",
@@ -2541,8 +2776,26 @@
               {
                 "label": "理论材料",
                 "path": "Modeling/lab3/Теоретический материал к УИР3.pdf"
+              },
+              {
+                "label": "报告",
+                "path": "Modeling/lab3/3310_Чжун_Цзяцзюнь_УИР3.pdf"
+              },
+              {
+                "label": "Part 1 · СМО",
+                "path": "Modeling/lab3/Part1/README.md"
+              },
+              {
+                "label": "Part 2 · СеМО",
+                "path": "Modeling/lab3/Part2/README.md"
+              },
+              {
+                "label": "Word",
+                "path": "Modeling/lab3/3310_Чжун_Цзяцзюнь_УИР3.docx"
               }
-            ]
+            ],
+            "status": "pending",
+            "score": null
           }
         ],
         "defense": [
@@ -2557,6 +2810,14 @@
           {
             "label": "УИР 2：新版答辩准备",
             "path": "Modeling/lab2/defense.md"
+          },
+          {
+            "label": "УИР 3：两部分中俄答辩",
+            "path": "Modeling/lab3/УИР3_答辩_RU_ZH.md"
+          },
+          {
+            "label": "УИР 3：第一部分追问",
+            "path": "Modeling/lab3/Part1/defense_RU_ZH.md"
           }
         ],
         "resources": [
@@ -2569,8 +2830,20 @@
             "path": "Modeling/lab2/Calculation_data/WinMark/README.md"
           },
           {
-            "label": "课程评分安排",
+            "label": "2024 年评分安排（历史参考）",
             "path": "Modeling/Таблица оценивания.pdf"
+          },
+          {
+            "label": "WinMark 图表与 TikZ",
+            "path": "Modeling/lab2/TikZ/README.md"
+          },
+          {
+            "label": "GPSS 开放网络",
+            "path": "Modeling/lab3/Part2/models/open_network.gps"
+          },
+          {
+            "label": "GPSS 闭合网络",
+            "path": "Modeling/lab3/Part2/models/closed_network.gps"
           }
         ],
         "assignments": [],
@@ -2587,9 +2860,14 @@
           }
         ]
       },
-      "status": "unmarked",
+      "status": "failed",
       "semesterStatus": {
-        "5": "unmarked"
+        "5": "failed"
+      },
+      "assessment": {
+        "date": "2026-12-14",
+        "summary": "原始总分 27.9 · БАРС 折算 29.9",
+        "detail": "实验合计 9 分，折算 12 分。T1 为 9.7 分，T2 为 9.2 分。当前公式等级为 2，期末成绩待录入。"
       }
     },
     {
@@ -2602,7 +2880,7 @@
       "directory": "OperatingSystem",
       "dashboard": "OperatingSystem/readme.md",
       "kind": "专业课程",
-      "note": "包含性能测量、FUSE / MusicFS 与 xv6 Intro、Shebang 的完整实验入口；测试记录与课程通过状态分别查看。",
+      "note": "课程表列有四个实验栏。另保留 xv6 Intro 和 Shebang 两份独立记录，不并入课程计分。",
       "assessments": {
         "5": "考试 · Экзамен"
       },
@@ -2632,13 +2910,28 @@
           {
             "label": "FUSE / libfuse 学习笔记",
             "path": "OperatingSystem/Lab/lab2-fuse-musicfs/FUSE_libfuse_学习笔记.md"
+          },
+          {
+            "label": "2026 操作系统实践课",
+            "path": "OperatingSystem/Lab/ОС 2026 Практики.pdf"
+          },
+          {
+            "label": "Lab 3：缓存与淘汰策略",
+            "path": "OperatingSystem/Lab/lab3-vtpc-lru/docs/learning_notes.md"
           }
         ],
         "labs": [
           {
             "label": "Lab 1 intro-ex：原始要求",
             "path": "OperatingSystem/Lab/lab1-intro-ex/course-code/lab/intro-exp/README.md",
-            "status": "unmarked"
+            "status": "passed",
+            "score": "B",
+            "links": [
+              {
+                "label": "实验报告",
+                "path": "OperatingSystem/Lab/lab1-intro-ex/OS report1.pdf"
+              }
+            ]
           },
           {
             "label": "Lab 2：FUSE / MusicFS",
@@ -2648,7 +2941,31 @@
                 "label": "实验报告",
                 "path": "OperatingSystem/Lab/lab2-fuse-musicfs/OS report2.pdf"
               }
+            ],
+            "status": "passed",
+            "score": "B"
+          },
+          {
+            "label": "Lab 3：VTPC / LRU",
+            "path": "OperatingSystem/Lab/lab3-vtpc-lru/README.md",
+            "status": "passed",
+            "score": "C",
+            "links": [
+              {
+                "label": "报告 PDF",
+                "path": "OperatingSystem/Lab/lab3-vtpc-lru/docs/report_OS3.pdf"
+              },
+              {
+                "label": "12 月 9 日性能汇总",
+                "path": "OperatingSystem/Lab/lab3-vtpc-lru/results/wsl-20261209-140747-489/performance/summary.csv"
+              }
             ]
+          },
+          {
+            "label": "Lab 4",
+            "note": "成绩表预留栏，尚无选题记录。",
+            "status": "unmarked",
+            "score": null
           },
           {
             "label": "xv6 Intro",
@@ -2658,7 +2975,8 @@
                 "label": "学习与答辩",
                 "path": "OperatingSystem/Lab/xv6-notes/Intro-学习与答辩.md"
               }
-            ]
+            ],
+            "status": "unmarked"
           },
           {
             "label": "xv6 Shebang",
@@ -2668,7 +2986,8 @@
                 "label": "学习与答辩",
                 "path": "OperatingSystem/Lab/xv6-notes/Shebang-学习与答辩.md"
               }
-            ]
+            ],
+            "status": "unmarked"
           }
         ],
         "defense": [
@@ -2687,6 +3006,18 @@
           {
             "label": "xv6 Shebang：学习与答辩",
             "path": "OperatingSystem/Lab/xv6-notes/Shebang-学习与答辩.md"
+          },
+          {
+            "label": "Lab 2：FUSE 答辩问答",
+            "path": "OperatingSystem/Lab/lab2-fuse-musicfs/defense_qa.md"
+          },
+          {
+            "label": "Lab 3：VTPC / LRU 中俄答辩",
+            "path": "OperatingSystem/Lab/lab3-vtpc-lru/docs/defense_RU_ZH.md"
+          },
+          {
+            "label": "Lab 3：最终测试题库",
+            "path": "OperatingSystem/Lab/lab3-vtpc-lru/VTPC_LRU_QA_FINAL_ZH_RU.md"
           }
         ],
         "resources": [
@@ -2715,9 +3046,14 @@
         "exam": [],
         "answers": []
       },
-      "status": "unmarked",
+      "status": "pending",
       "semesterStatus": {
-        "5": "unmarked"
+        "5": "pending"
+      },
+      "assessment": {
+        "date": "2026-12-14",
+        "summary": "实验综合等级 D−",
+        "detail": "前三次答辩分别为 10 月 28 日、11 月 27 日、12 月 9 日。第四栏尚无记录。"
       }
     },
     {
@@ -2730,7 +3066,7 @@
       "directory": "UIDesign",
       "dashboard": "UIDesign/readme.md",
       "kind": "专业课程",
-      "note": "知识助手方案按作业 1–3 整理项目说明、用户场景、信息架构与中俄演讲稿。",
+      "note": "知识助手项目按需求、用户场景、信息架构与交互原型四个阶段整理。",
       "assessments": {
         "5": "考试 · Экзамен"
       },
@@ -2767,6 +3103,20 @@
           {
             "label": "Homework 3：信息架构",
             "path": "UIDesign/HW/stage3/AI_Knowledge_Agent_Information_Architecture_RU.pdf"
+          },
+          {
+            "label": "Homework 4：Figma 交互原型",
+            "path": "UIDesign/HW/stage4/link_stage4.docx",
+            "links": [
+              {
+                "label": "Figma 源文件",
+                "path": "UIDesign/HW/stage4/AI Knowledge AgentV1.fig"
+              },
+              {
+                "label": "导入与修订说明",
+                "path": "UIDesign/HW/stage4/Knowledge_Agent_Stage4_A_Final/README_先看这里.md"
+              }
+            ]
           }
         ],
         "theory": [],
@@ -2794,7 +3144,7 @@
       "directory": "AISystem",
       "dashboard": "AISystem/readme.md",
       "kind": "专业课程",
-      "note": "已收录 Lab 1–6，包含任务书、实现、报告与答辩。lab2 的旧说明使用任务编号 6；与目录 lab6 的 MNIST 实验分别保留。",
+      "note": "Lab 1–6 按目录编号排列。Lab 2 旧说明中的编号 6 指逻辑回归，目录 Lab 6 是 MNIST 手写数字识别。",
       "assessments": {
         "5": "考试 · Экзамен"
       },
@@ -2867,13 +3217,13 @@
           {
             "label": "Lab 3：模型正则化实验与报告",
             "path": "AISystem/Labs/lab3/README.md",
-            "note": "实现与报告已收录；通过状态未记录。",
             "links": [
               {
                 "label": "全部实验文件",
                 "path": "AISystem/Labs/lab3"
               }
-            ]
+            ],
+            "status": "unmarked"
           },
           {
             "label": "Lab 4：k 近邻方法",
@@ -2886,8 +3236,13 @@
               {
                 "label": "报告",
                 "path": "AISystem/Labs/lab4/Лабораторная_работа_4.docx"
+              },
+              {
+                "label": "Notebook",
+                "path": "AISystem/Labs/lab4/Лабораторная_работа_4.ipynb"
               }
-            ]
+            ],
+            "status": "unmarked"
           },
           {
             "label": "Lab 5：决策树",
@@ -2900,8 +3255,13 @@
               {
                 "label": "报告",
                 "path": "AISystem/Labs/lab5/Лабораторная_работа_5.docx"
+              },
+              {
+                "label": "Notebook",
+                "path": "AISystem/Labs/lab5/Лабораторная_работа_5.ipynb"
               }
-            ]
+            ],
+            "status": "unmarked"
           },
           {
             "label": "Lab 6：MNIST 手写数字识别",
@@ -2914,8 +3274,13 @@
               {
                 "label": "报告",
                 "path": "AISystem/Labs/lab6/Лабораторная_работа_6.docx"
+              },
+              {
+                "label": "答辩 Notebook",
+                "path": "AISystem/Labs/lab6/defense.ipynb"
               }
-            ]
+            ],
+            "status": "unmarked"
           }
         ],
         "defense": [
@@ -2933,7 +3298,7 @@
           },
           {
             "label": "Lab 4：中俄学习与答辩",
-            "path": "AISystem/Labs/lab4/学习准备答辩_RU_ZH.md"
+            "path": "AISystem/Labs/lab4/defense.md"
           },
           {
             "label": "Lab 5：中俄学习与答辩",
@@ -2954,6 +3319,14 @@
           {
             "label": "Lab 3：讲述流程",
             "path": "AISystem/Labs/lab3/答辩讲述流程_RU_ZH.md"
+          },
+          {
+            "label": "Lab 4：实验答辩讲解稿",
+            "path": "AISystem/Labs/lab4/实验答辩讲解稿_RU_ZH.md"
+          },
+          {
+            "label": "Lab 6：手写识别中俄答辩",
+            "path": "AISystem/Labs/lab6/Lab6_Defense_RU_ZH.md"
           }
         ],
         "resources": [
@@ -2972,15 +3345,24 @@
           {
             "label": "模型正则化源码",
             "path": "AISystem/Labs/lab3/regularization.py"
+          },
+          {
+            "label": "实验模块与截止时间",
+            "path": "AISystem/Labs/image.png"
           }
         ],
         "assignments": [],
         "exam": [],
         "answers": []
       },
-      "status": "unmarked",
+      "status": "pending",
       "semesterStatus": {
-        "5": "unmarked"
+        "5": "pending"
+      },
+      "assessment": {
+        "date": "2026-12-14",
+        "summary": "实验 60 / 60 分 · ✓ 已通过",
+        "detail": "当前总分 60。两次阶段测试和考试尚无记录。表中仅有实验总分，单次成绩保留原标记。"
       }
     }
   ],

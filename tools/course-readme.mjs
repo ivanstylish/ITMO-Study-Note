@@ -1,12 +1,12 @@
 import path from 'node:path';
-import { courseStatusSummary, labStatus } from './course-status.mjs';
+import { courseStatusSummary, labStatus, statusLabels } from './course-status.mjs';
 
 export const overviewStart = '<!-- kb:course-overview:start -->';
 export const overviewEnd = '<!-- kb:course-overview:end -->';
 export const resourcesStart = '<!-- kb:course-resources:start -->';
 export const resourcesEnd = '<!-- kb:course-resources:end -->';
 export const courseSections = Object.freeze({ labs: '全部实验', theory: '讲座与教材', assignments: '学期作业', exam: '考试内容', answers: '考试答案与解答', defense: '实验答辩', resources: '补充资料与速查' });
-const states = /✓ 已通过|○ 待通过|— 未标记/;
+const states = new RegExp(Object.values(statusLabels).join('|'));
 const links = source => [...source.matchAll(/\[([^\]\n]*)\]\(((?:[^()\s]|\([^()\s]*\))*)\)/g)];
 export const labKey = text => text.replace(/[–—]/g, '-').match(/(?:lab(?:work)?|work|УИР|лаб(?:ораторная)?(?:\s+работа)?)\s*([0-9]+(?:[.-][0-9]+)?)/i)?.[1];
 function target(file, href) {
@@ -54,7 +54,7 @@ export function manualContent(source,file) {
     const primary=links(line)[0];
     const fileTarget=primary && target(file,primary[2]);
     if(fileTarget?.startsWith(path.posix.dirname(file)+'/')) resourceStates.set(fileTarget,state);
-    if(labs && key && !primary) statuses.set(key,state);
+    if(labs && !primary) statuses.set(key || line.split('|')[1].trim(),state);
   }
   let text=stripBlock(source,overviewStart,overviewEnd);
   text=stripBlock(text,resourcesStart,resourcesEnd);
@@ -68,12 +68,27 @@ export function resourceLink(from,entry,link) {
   return entry.path ? link(from,entry.label,entry.path) : entry.label;
 }
 export function resourceDetails(from,entry,link) {
-  return [...(entry.links||[]).map(e=>resourceLink(from,e,link)),entry.note].filter(Boolean).join(' · ') || '—';
+  return [entry.score != null && `**${entry.score}**`,...(entry.links||[]).map(e=>resourceLink(from,e,link)),entry.note].filter(Boolean).join(' · ') || '—';
+}
+function assessmentPanel(course,manual) {
+  const record=course.assessment;
+  if(!record) return '';
+  const lines=[`**${record.summary}** · ${record.date}`];
+  for(const key of ['labs','assignments']) {
+    const rows=course.resources[key].filter(row=>Object.hasOwn(row,'score'));
+    if(!rows.length) continue;
+    const marks=rows.map(row=>labStatus(course,row,manual).split(' ')[0]);
+    const count=marks.filter(mark=>mark==='✓').length;
+    const title=key==='labs'?'实验验收':'项目阶段';
+    lines.push(`[${title} ${count}/${marks.length}　${marks.join(' ')}](#${key})`);
+  }
+  lines.push(record.detail);
+  return '\n\n> '+lines.join('\n>\n> ');
 }
 export function composeReadme(source,course,categories,link,semesterLinks,related) {
   const from=course.dashboard, manual=manualContent(source,from);
   const original=manual.text.replace(/^#{1,6}\s+[^\n]+(?:\n|$)/,'').trim();
-  const intro=`# ${course.title} · ${course.ru}\n\n${overviewStart}\n\n${link(from,'主页','README.md')} · ${semesterLinks(from,course)} · ${link(from,'课程总览','navigation/courses.md')}\n\n**课程状态：${courseStatusSummary(course)}**\n\n${Object.entries(categories).filter(([k])=>['labs','theory','assignments','exam','answers'].includes(k) || course.resources[k]?.length).map(([k,title])=>`[${title}](#${k})`).join(' · ')}\n\n${course.note}\n\n${overviewEnd}`;
+  const intro=`# ${course.title} · ${course.ru}\n\n${overviewStart}\n\n${link(from,'主页','README.md')} · ${semesterLinks(from,course)} · ${link(from,'课程总览','navigation/courses.md')}\n\n**课程状态：${courseStatusSummary(course)}**${assessmentPanel(course,manual)}\n\n${Object.entries(categories).filter(([k])=>['labs','theory','assignments','exam','answers'].includes(k) || course.resources[k]?.length).map(([k,title])=>`[${title}](#${k})`).join(' · ')}\n\n${course.note}\n\n${overviewEnd}`;
   const empty={labs:'尚未收录实验清单。',theory:'讲座与教材尚未收录。',assignments:'学期作业尚未收录。',exam:'考试范围与题目尚未收录。',answers:'考试答案尚未收录。'};
   const sections=[];
   for(const [key,title] of Object.entries(categories)) {

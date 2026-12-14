@@ -28,7 +28,7 @@
   - [Lecture 1 PDF](../MathematicalStatistics/Lecture/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%201.pdf)
 - [最优化方法](../OptiMethod/readme.md) · ✓ 已通过
   - [Lab 5：答辩](../OptiMethod/lab5/ans.md)
-- [建模](../Modeling/readme.md) · — 未标记
+- [建模](../Modeling/readme.md) · ✗ 未通过
   - [УИР 1：中俄理论与结果](../Modeling/lab1/%E5%AE%9E%E9%AA%8C%E4%B8%80%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_%E4%B8%AD%E4%BF%84%E5%8F%8C%E8%AF%AD_%E5%8F%98%E4%BD%93115.md)
 
 ## 编程与计算机系统
@@ -45,7 +45,7 @@
   - [内容速记](../AADS/content.md)
 - [计算机体系结构](../ComputerArchitecture/readme.md) · ✓ 已通过
   - [考前快速复习](../ComputerArchitecture/quick-review.md)
-- [操作系统](../OperatingSystem/readme.md) · — 未标记
+- [操作系统](../OperatingSystem/readme.md) · ○ 待通过
   - [考前快速复习](../OperatingSystem/quick-review.md)
 
 ## 数据与软件工程
@@ -56,7 +56,7 @@
   - [答辩 1：概念与口头准备](../WebProgramming/Ans/answer1.md)
 - [软件工程基础](../OPI/readme.md) · ✓ 已通过
   - [Lab 2 问答](../OPI/Lab2/ans.md)
-- [信息系统](../InformationSystem/readme.md) · — 未标记
+- [信息系统](../InformationSystem/readme.md) · ○ 待通过
   - [Lab 1：中俄答辩](../InformationSystem/Lab1/DEFENSE_QA_ZH_RU.md)
 - [软件系统架构](../SoftwareSystemArch/readme.md) · — 未标记
   - [Lab 2：GoF / GRASP 学习指南](../SoftwareSystemArch/Lab/Lab2/%E5%AE%9E%E9%AA%8C%E4%BA%8C%E5%AD%A6%E4%B9%A0%E6%8C%87%E5%8D%97_GoF%E4%B8%8EGRASP.md)
@@ -65,11 +65,11 @@
 
 ## 人工智能与可视化
 
-- [人工智能系统](../AISystem/readme.md) · — 未标记
+- [人工智能系统](../AISystem/readme.md) · ○ 待通过
   - [回归公式与答辩速查](../AISystem/cheatsheet.md)
 - [计算机图形学算法](../ComputerGraphicsAlgo/readme.md) · — 未标记
   - [Lab 1：中俄答辩](../ComputerGraphicsAlgo/Lab1/defense_zh_ru.md)
-- [知识图谱](../KnowledgeGraphs/readme.md) · — 未标记
+- [知识图谱](../KnowledgeGraphs/readme.md) · ○ 待通过
   - [Step 2：本体与图谱中俄答辩](../KnowledgeGraphs/Step-2/DEFENSE_GUIDE_ZH_RU.md)
 
 ## 语言与表达

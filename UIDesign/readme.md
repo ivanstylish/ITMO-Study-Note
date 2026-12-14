@@ -8,7 +8,7 @@
 
 [全部实验](#labs) · [讲座与教材](#theory) · [学期作业](#assignments) · [考试内容](#exam) · [考试答案与解答](#answers) · [实验答辩](#defense) · [补充资料与速查](#resources)
 
-知识助手方案按作业 1–3 整理项目说明、用户场景、信息架构与中俄演讲稿。
+知识助手项目按需求、用户场景、信息架构与交互原型四个阶段整理。
 
 <!-- kb:course-overview:end -->
 
@@ -29,6 +29,7 @@
 | [Homework 1：项目说明](HW/stage1/01_PPT%E6%80%BB%E7%BB%93%E4%B8%8E%E9%A1%B9%E7%9B%AE%E8%AF%B4%E6%98%8E.md) | — 未标记 | — |
 | [Homework 2：用户场景](HW/stage2/AI_Knowledge_Agent_User_Scenarios_RU(1).pdf) | — 未标记 | — |
 | [Homework 3：信息架构](HW/stage3/AI_Knowledge_Agent_Information_Architecture_RU.pdf) | — 未标记 | — |
+| [Homework 4：Figma 交互原型](HW/stage4/link_stage4.docx) | — 未标记 | [Figma 源文件](HW/stage4/AI%20Knowledge%20AgentV1.fig) · [导入与修订说明](HW/stage4/Knowledge_Agent_Stage4_A_Final/README_%E5%85%88%E7%9C%8B%E8%BF%99%E9%87%8C.md) |
 
 ## 考试内容 <a id="exam"></a>
 

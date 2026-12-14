@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Willow Point",
+    "coordinates": {
+      "x": "574297404",
+      "y": 62.5625
+    },
+    "area": 114.25,
+    "population": "93200",
+    "establishmentDate": "1894-06-12T00:00:00",
+    "capital": true,
+    "metersAboveSeaLevel": "28",
+    "climate": "MEDITERRANIAN",
+    "government": "ETHNOCRACY",
+    "standardOfLiving": "ULTRA_HIGH",
+    "governor": {
+      "name": "Jordan Hayes",
+      "age": 46,
+      "height": 175,
+      "birthday": "1980-02-14T12:00:00+00:00"
+    }
+  }
+]

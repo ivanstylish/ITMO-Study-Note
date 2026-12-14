@@ -4,7 +4,7 @@
 
 [大一](#year-1) · [大二](#year-2) · [大三](#year-3) · [大四](#year-4)
 
-✓ 已通过 / ○ 待通过 / — 未标记。第 1–4 学期课程与实验已通过；跨学期课程分别记录状态。
+✓ 已通过 / ○ 待通过 / ✗ 未通过 / — 未标记。第 1–4 学期课程与实验已通过；跨学期课程分别记录状态。
 
 <!-- kb:home:start -->
 
@@ -96,12 +96,12 @@
 | [俄语（外语）](RussianLanguage/readme.md) | Русский язык как иностранный | — 未标记 |
 | [计算机图形学算法](ComputerGraphicsAlgo/readme.md) | Алгоритмы компьютерной графики | — 未标记 |
 | [软件系统架构](SoftwareSystemArch/readme.md) | Архитектура программных систем | — 未标记 |
-| [知识图谱](KnowledgeGraphs/readme.md) | Графы знаний | — 未标记 |
-| [信息系统](InformationSystem/readme.md) | Информационные системы | — 未标记 |
-| [建模](Modeling/readme.md) | Моделирование | — 未标记 |
-| [操作系统](OperatingSystem/readme.md) | Операционные системы | — 未标记 |
+| [知识图谱](KnowledgeGraphs/readme.md) | Графы знаний | ○ 待通过 |
+| [信息系统](InformationSystem/readme.md) | Информационные системы | ○ 待通过 |
+| [建模](Modeling/readme.md) | Моделирование | ✗ 未通过 |
+| [操作系统](OperatingSystem/readme.md) | Операционные системы | ○ 待通过 |
 | [用户界面设计](UIDesign/readme.md) | Проектирование пользовательских интерфейсов | — 未标记 |
-| [人工智能系统](AISystem/readme.md) | Системы искусственного интеллекта | — 未标记 |
+| [人工智能系统](AISystem/readme.md) | Системы искусственного интеллекта | ○ 待通过 |
 
 </details>
 

@@ -4,7 +4,7 @@
 
 [四年课程首页](../README.md) · [答辩指南](../study/defense.md) · [全部课程](courses.md)
 
-✓ 已通过 / ○ 待通过 / — 未标记。各课程展示全部已收录或已明确列出的实验；学期作业单列。
+✓ 已通过 / ○ 待通过 / ✗ 未通过 / — 未标记。各课程展示全部已收录或已明确列出的实验；学期作业单列。
 
 ## 信息学
 
@@ -291,8 +291,8 @@
 | [Lab 1：实际提交包](../ComputerGraphicsAlgo/Lab1/lab1_overleaf_project/README.md) | — 未标记 | [全部实验文件](../ComputerGraphicsAlgo/Lab1) |
 | [Lab 2：实际提交包](../ComputerGraphicsAlgo/Lab2/lab2_overleaf_project/README.md) | — 未标记 | [全部实验文件](../ComputerGraphicsAlgo/Lab2) |
 | [Lab 3：光谱与色彩球体](../ComputerGraphicsAlgo/Lab3) | — 未标记 | [实验说明](../ComputerGraphicsAlgo/Lab3/README.md) · [报告](../ComputerGraphicsAlgo/Lab3/lab3_report.pdf) |
-| [Lab 4：RGB 光谱重建](../ComputerGraphicsAlgo/Lab4/README.md) | — 未标记 | [报告源文件](../ComputerGraphicsAlgo/Lab4/overleaf/README.md) |
-| [Lab 5：实验任务书](../ComputerGraphicsAlgo/Lab5) | — 未标记 | — |
+| [Lab 4：RGB 光谱重建](../ComputerGraphicsAlgo/Lab4/README.md) | — 未标记 | [报告源文件](../ComputerGraphicsAlgo/Lab4/overleaf/README.md) · [报告 PDF](../ComputerGraphicsAlgo/Lab4/%D0%9E%D1%82%D1%87%D1%91%D1%82_%D0%9B%D0%A04.pdf) · [报告 Word](../ComputerGraphicsAlgo/Lab4/%D0%9E%D1%82%D1%87%D1%91%D1%82_%D0%9B%D0%A04.docx) · [提交包](../ComputerGraphicsAlgo/Lab4/Lab4.zip) |
+| [Lab 5：反向路径追踪](../ComputerGraphicsAlgo/Lab5) | — 未标记 | [实现说明](../ComputerGraphicsAlgo/Lab5/Lab_5/README.md) · [报告 PDF](../ComputerGraphicsAlgo/Lab5/Lab_5/report/Lab5.pdf) · [提交包](../ComputerGraphicsAlgo/Lab5/Lab5.zip) |
 
 ## 软件系统架构
 
@@ -302,61 +302,77 @@
 
 | 实验 | 状态 | 资料与说明 |
 |---|---|---|
-| [Lab 1：UML 系统建模](../SoftwareSystemArch/Lab/Lab1/readme.md) | — 未标记 | [全部实验文件](../SoftwareSystemArch/Lab/Lab1) · [报告](../SoftwareSystemArch/Lab/Lab1/report_AWGE.docx) |
-| [Lab 2：GoF 与 GRASP 设计模式](../SoftwareSystemArch/Lab/Lab2/readme.md) | — 未标记 | [全部实验文件](../SoftwareSystemArch/Lab/Lab2) · [报告](../SoftwareSystemArch/Lab/Lab2/report_Lab2_GoF_GRASP.docx) |
+| [Lab 1：UML 系统建模](../SoftwareSystemArch/Lab/Lab1/readme.md) | — 未标记 | [全部实验文件](../SoftwareSystemArch/Lab/Lab1) · [报告 Word](../SoftwareSystemArch/Lab/Lab1/report_AWGE.docx) · [报告 PDF](../SoftwareSystemArch/Lab/Lab1/report_AWGE.pdf) |
+| [Lab 2：GoF 与 GRASP 设计模式](../SoftwareSystemArch/Lab/Lab2/readme.md) | — 未标记 | [全部实验文件](../SoftwareSystemArch/Lab/Lab2) · [报告 Word](../SoftwareSystemArch/Lab/Lab2/report_Lab2_GoF_GRASP.docx) · [报告 PDF](../SoftwareSystemArch/Lab/Lab2/report_Lab2_GoF_GRASP.pdf) |
 
 ## 知识图谱
 
-[课程入口](../KnowledgeGraphs/readme.md) · — 未标记
+[课程入口](../KnowledgeGraphs/readme.md) · ○ 待通过
+
+### 全部实验
+
+| 实验 | 状态 | 资料与说明 |
+|---|---|---|
+| [本体建模](../KnowledgeGraphs/ontology/ontology/README.md) | ✓ 已通过 | **+** · [建模教程](../KnowledgeGraphs/ontology/ontology/FULL_VERSION_TUTORIAL.md) · [输出目录](../KnowledgeGraphs/ontology/ontology/output/README.md) |
+| [能力问题](../KnowledgeGraphs/CompetencyQ/QUESTIONS_RU.md) | ✓ 已通过 | **+** · [答案与查询](../KnowledgeGraphs/CompetencyQ/ANSWERS_RU.md) · [中文导读](../KnowledgeGraphs/CompetencyQ/%E6%A6%82%E6%8B%AC%E5%9B%9E%E7%AD%94%E4%B8%8E%E7%90%86%E8%A7%A3.md) |
+| [RDFLib](../KnowledgeGraphs/ontology/ontology/rdflib_demo.py) | ✓ 已通过 | **+** · [构建脚本](../KnowledgeGraphs/ontology/ontology/build_ontology.py) |
+| [SPARQL](../KnowledgeGraphs/sparql) | ✓ 已通过 | **+** · [运行查询](../KnowledgeGraphs/sparql/run_queries.py) |
+| [Embeddings](../KnowledgeGraphs/embeddings/README.md) | ✓ 已通过 | **+** · [Notebook](../KnowledgeGraphs/embeddings/notebooks/embeddings_lol.ipynb) · [报告](../KnowledgeGraphs/embeddings/reports/report.md) |
+| Git 提交 | ○ 待通过 | 尚无验收标记。 |
 
 ### 学期作业
 
 | 作业 | 状态 | 资料与说明 |
 |---|---|---|
 | [Step 1：选题与演讲提纲](../KnowledgeGraphs/Step-1/des.md) | — 未标记 | — |
-| [Step 2：本体建模与 Protégé](../KnowledgeGraphs/Step-2/FULL_VERSION_TUTORIAL_ZH.md) | — 未标记 | [本体提交文件](../KnowledgeGraphs/Step-2/LoL_Ontology_Submission) |
+| [Step 2：本体建模与 Protégé](../KnowledgeGraphs/Step-2/FULL_VERSION_TUTORIAL_ZH.md) | — 未标记 | [本体提交文件](../KnowledgeGraphs/Step-2/LoL_Ontology_Submission) · [能力问题](../KnowledgeGraphs/Step-2/COMPETENCY_QUESTIONS_RU.md) · [俄语解答](../KnowledgeGraphs/Step-2/ANSWERS_RU.md) |
 | [Step 3：LoL 数据采集](../KnowledgeGraphs/Step-3/readme.md) | — 未标记 | — |
 
 ## 信息系统
 
-[课程入口](../InformationSystem/readme.md) · — 未标记
+[课程入口](../InformationSystem/readme.md) · ○ 待通过
 
 ### 全部实验
 
 | 实验 | 状态 | 资料与说明 |
 |---|---|---|
-| [Lab 1：项目说明](../InformationSystem/Lab1/README.md) | ○ 待通过 | [全部实验文件](../InformationSystem/Lab1) · [lab1](../InformationSystem/Lab1/details.md) |
-| Lab 2 | ○ 待通过 | 原课程清单已列出，资料尚未收录。 |
-| Lab 3 | ○ 待通过 | 原课程清单已列出，资料尚未收录。 |
+| [Lab 1：项目说明](../InformationSystem/Lab1/README.md) | ✓ 已通过 | **14.5 / 16** · [全部实验文件](../InformationSystem/Lab1) |
+| [Lab 2：批量导入与并发](../InformationSystem/Lab2/README.md) | ✓ 已通过 | **15 / 16** · [俄语报告](../InformationSystem/Lab2/docs/REPORT_RU.md) · [JMeter](../InformationSystem/Lab2/jmeter/README.md) · [验证结果](../InformationSystem/Lab2/docs/verification/jmeter/final-20261205/full/summary.md) |
+| [Lab 3：事务与存储](../InformationSystem/Lab3) | ○ 待通过 | [JSON 样例](../InformationSystem/Lab3/examples) · 变体 76，答辩分尚空。 |
 
 ### 学期作业
 
 | 作业 | 状态 | 资料与说明 |
 |---|---|---|
-| [课程项目：要求与阶段报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/readme.md) | — 未标记 | [阶段一报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_1.docx) · [阶段二 ER 模型报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_2_v4_8_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82_%D0%9C%D0%B0%D0%BD%D1%83%D1%84%D0%B0%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9_%D0%BE%D1%82%D1%87%D1%91%D1%82.docx) · [阶段三报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_3_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82_%D0%9C%D0%B0%D0%BD%D1%83%D1%84%D0%B0%D0%BA%D1%82%D1%83%D1%80%D0%B0.pdf) · [SQL 实现](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/SQL) · [ER 关系说明](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%87%D0%BA%D0%B0_%D0%BF%D0%BE_%D1%81%D0%B2%D1%8F%D0%B7%D1%8F%D0%BC_ER_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82.md) |
+| [阶段一：项目报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_1.docx) | ✓ 已通过 | **100 / 100** |
+| [阶段二：ER 模型](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_2_v4_8_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82_%D0%9C%D0%B0%D0%BD%D1%83%D1%84%D0%B0%D0%BA%D1%82%D1%83%D1%80%D0%B0_%D0%BA%D1%80%D0%B0%D1%82%D0%BA%D0%B8%D0%B9_%D0%BE%D1%82%D1%87%D1%91%D1%82.docx) | ✗ 未通过 | **10 / 100** · [ER 关系说明](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D1%87%D0%BA%D0%B0_%D0%BF%D0%BE_%D1%81%D0%B2%D1%8F%D0%B7%D1%8F%D0%BC_ER_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82.md) |
+| [阶段三：项目报告](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/%D0%AD%D1%82%D0%B0%D0%BF_3_%D0%A4%D0%BB%D0%B8%D1%82_%D0%A1%D1%82%D1%80%D0%B8%D1%82_%D0%9C%D0%B0%D0%BD%D1%83%D1%84%D0%B0%D0%BA%D1%82%D1%83%D1%80%D0%B0.pdf) | ○ 待通过 | [SQL 实现](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/SQL) |
+| [阶段四：项目要求](../InformationSystem/%D0%9A%D1%83%D1%80%D1%81%D0%BE%D0%B2%D0%B0%D1%8F%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0/readme.md) | ○ 待通过 | 链接为课程项目总要求。 |
 
 ## 建模
 
-[课程入口](../Modeling/readme.md) · — 未标记
+[课程入口](../Modeling/readme.md) · ✗ 未通过
 
 ### 全部实验
 
 | 实验 | 状态 | 资料与说明 |
 |---|---|---|
-| [УИР 1：变体 115 学习笔记](../Modeling/lab1/%E5%AE%9E%E9%AA%8C%E4%B8%80%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_%E4%B8%AD%E4%BF%84%E5%8F%8C%E8%AF%AD_%E5%8F%98%E4%BD%93115.md) | — 未标记 | [全部实验文件](../Modeling/lab1) |
-| [УИР 2：变体 15 实际计算](../Modeling/lab2/lab2_variant15.py) | — 未标记 | [全部实验文件](../Modeling/lab2) |
-| [УИР 3：排队系统与网络](../Modeling/lab3/%D0%A3%D0%98%D0%A03_%D0%A1%D0%9C%D0%9E%20%D0%B8%20%D0%A1%D0%B5%D0%9C%D0%9E.pdf) | — 未标记 | [理论材料](../Modeling/lab3/%D0%A2%D0%B5%D0%BE%D1%80%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%D0%BA%20%D0%A3%D0%98%D0%A03.pdf) |
+| [УИР 1：变体 115 学习笔记](../Modeling/lab1/%E5%AE%9E%E9%AA%8C%E4%B8%80%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_%E4%B8%AD%E4%BF%84%E5%8F%8C%E8%AF%AD_%E5%8F%98%E4%BD%93115.md) | ✓ 已通过 | **4** · [全部实验文件](../Modeling/lab1) · [报告](../Modeling/lab1/%D0%A3%D0%98%D0%A01_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_115_%D0%A7%D0%B6%D1%83%D0%BD_%D0%A6%D0%B7%D1%8F%D1%86%D0%B7%D1%8E%D0%BD%D1%8C.docx) |
+| [УИР 2：变体 15 实际计算](../Modeling/lab2/lab2_variant15.py) | ✓ 已通过 | **5** · [全部实验文件](../Modeling/lab2) · [报告](../Modeling/lab2/3310_%D0%A7%D0%B6%D1%83%D0%BD_%D0%A6%D0%B7%D1%8F%D1%86%D0%B7%D1%8E%D0%BD%D1%8C_%D0%A3%D0%98%D0%A02.docx) |
+| [УИР 3：排队系统与网络](../Modeling/lab3/%D0%A3%D0%98%D0%A03_%D0%A1%D0%9C%D0%9E%20%D0%B8%20%D0%A1%D0%B5%D0%9C%D0%9E.pdf) | ○ 待通过 | [理论材料](../Modeling/lab3/%D0%A2%D0%B5%D0%BE%D1%80%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%20%D0%BA%20%D0%A3%D0%98%D0%A03.pdf) · [报告](../Modeling/lab3/3310_%D0%A7%D0%B6%D1%83%D0%BD_%D0%A6%D0%B7%D1%8F%D1%86%D0%B7%D1%8E%D0%BD%D1%8C_%D0%A3%D0%98%D0%A03.pdf) · [Part 1 · СМО](../Modeling/lab3/Part1/README.md) · [Part 2 · СеМО](../Modeling/lab3/Part2/README.md) · [Word](../Modeling/lab3/3310_%D0%A7%D0%B6%D1%83%D0%BD_%D0%A6%D0%B7%D1%8F%D1%86%D0%B7%D1%8E%D0%BD%D1%8C_%D0%A3%D0%98%D0%A03.docx) |
 
 ## 操作系统
 
-[课程入口](../OperatingSystem/readme.md) · — 未标记
+[课程入口](../OperatingSystem/readme.md) · ○ 待通过
 
 ### 全部实验
 
 | 实验 | 状态 | 资料与说明 |
 |---|---|---|
-| [Lab 1 intro-ex：原始要求](../OperatingSystem/Lab/lab1-intro-ex/course-code/lab/intro-exp/README.md) | — 未标记 | — |
-| [Lab 2：FUSE / MusicFS](../OperatingSystem/Lab/lab2-fuse-musicfs/README.md) | — 未标记 | [实验报告](../OperatingSystem/Lab/lab2-fuse-musicfs/OS%20report2.pdf) |
+| [Lab 1 intro-ex：原始要求](../OperatingSystem/Lab/lab1-intro-ex/course-code/lab/intro-exp/README.md) | ✓ 已通过 | **B** · [实验报告](../OperatingSystem/Lab/lab1-intro-ex/OS%20report1.pdf) |
+| [Lab 2：FUSE / MusicFS](../OperatingSystem/Lab/lab2-fuse-musicfs/README.md) | ✓ 已通过 | **B** · [实验报告](../OperatingSystem/Lab/lab2-fuse-musicfs/OS%20report2.pdf) |
+| [Lab 3：VTPC / LRU](../OperatingSystem/Lab/lab3-vtpc-lru/README.md) | ✓ 已通过 | **C** · [报告 PDF](../OperatingSystem/Lab/lab3-vtpc-lru/docs/report_OS3.pdf) · [12 月 9 日性能汇总](../OperatingSystem/Lab/lab3-vtpc-lru/results/wsl-20261209-140747-489/performance/summary.csv) |
+| Lab 4 | — 未标记 | 成绩表预留栏，尚无选题记录。 |
 | [xv6 Intro](../OperatingSystem/Lab/xv6-notes/Intro-%E6%8A%A5%E5%91%8A.md) | — 未标记 | [学习与答辩](../OperatingSystem/Lab/xv6-notes/Intro-%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%AD%94%E8%BE%A9.md) |
 | [xv6 Shebang](../OperatingSystem/Lab/xv6-notes/Shebang-%E6%8A%A5%E5%91%8A.md) | — 未标记 | [学习与答辩](../OperatingSystem/Lab/xv6-notes/Shebang-%E5%AD%A6%E4%B9%A0%E4%B8%8E%E7%AD%94%E8%BE%A9.md) |
 
@@ -371,10 +387,11 @@
 | [Homework 1：项目说明](../UIDesign/HW/stage1/01_PPT%E6%80%BB%E7%BB%93%E4%B8%8E%E9%A1%B9%E7%9B%AE%E8%AF%B4%E6%98%8E.md) | — 未标记 | — |
 | [Homework 2：用户场景](../UIDesign/HW/stage2/AI_Knowledge_Agent_User_Scenarios_RU(1).pdf) | — 未标记 | — |
 | [Homework 3：信息架构](../UIDesign/HW/stage3/AI_Knowledge_Agent_Information_Architecture_RU.pdf) | — 未标记 | — |
+| [Homework 4：Figma 交互原型](../UIDesign/HW/stage4/link_stage4.docx) | — 未标记 | [Figma 源文件](../UIDesign/HW/stage4/AI%20Knowledge%20AgentV1.fig) · [导入与修订说明](../UIDesign/HW/stage4/Knowledge_Agent_Stage4_A_Final/README_%E5%85%88%E7%9C%8B%E8%BF%99%E9%87%8C.md) |
 
 ## 人工智能系统
 
-[课程入口](../AISystem/readme.md) · — 未标记
+[课程入口](../AISystem/readme.md) · ○ 待通过
 
 ### 全部实验
 
@@ -382,7 +399,7 @@
 |---|---|---|
 | [Lab 1：线性回归实现与笔记](../AISystem/Labs/lab1/Lab1_AI_Linear_Regression.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab1) |
 | [Lab 2：逻辑回归（旧说明编号 6）](../AISystem/Labs/lab2/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab2) |
-| [Lab 3：模型正则化实验与报告](../AISystem/Labs/lab3/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab3) · 实现与报告已收录；通过状态未记录。 |
-| [Lab 4：k 近邻方法](../AISystem/Labs/lab4/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab4) · [报告](../AISystem/Labs/lab4/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_4.docx) |
-| [Lab 5：决策树](../AISystem/Labs/lab5/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab5) · [报告](../AISystem/Labs/lab5/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_5.docx) |
-| [Lab 6：MNIST 手写数字识别](../AISystem/Labs/lab6/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab6) · [报告](../AISystem/Labs/lab6/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_6.docx) |
+| [Lab 3：模型正则化实验与报告](../AISystem/Labs/lab3/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab3) |
+| [Lab 4：k 近邻方法](../AISystem/Labs/lab4/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab4) · [报告](../AISystem/Labs/lab4/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_4.docx) · [Notebook](../AISystem/Labs/lab4/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_4.ipynb) |
+| [Lab 5：决策树](../AISystem/Labs/lab5/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab5) · [报告](../AISystem/Labs/lab5/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_5.docx) · [Notebook](../AISystem/Labs/lab5/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_5.ipynb) |
+| [Lab 6：MNIST 手写数字识别](../AISystem/Labs/lab6/README.md) | — 未标记 | [全部实验文件](../AISystem/Labs/lab6) · [报告](../AISystem/Labs/lab6/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_6.docx) · [答辩 Notebook](../AISystem/Labs/lab6/defense.ipynb) |
