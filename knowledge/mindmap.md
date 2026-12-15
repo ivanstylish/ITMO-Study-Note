@@ -28,7 +28,7 @@
   - [Lecture 1 PDF](../MathematicalStatistics/Lecture/%D0%9B%D0%B5%D0%BA%D1%86%D0%B8%D1%8F%201.pdf)
 - [最优化方法](../OptiMethod/readme.md) · ✓ 已通过
   - [Lab 5：答辩](../OptiMethod/lab5/ans.md)
-- [建模](../Modeling/readme.md) · ✗ 未通过
+- [建模](../Modeling/readme.md) · ✓ 已通过
   - [УИР 1：中俄理论与结果](../Modeling/lab1/%E5%AE%9E%E9%AA%8C%E4%B8%80%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_%E4%B8%AD%E4%BF%84%E5%8F%8C%E8%AF%AD_%E5%8F%98%E4%BD%93115.md)
 
 ## 编程与计算机系统

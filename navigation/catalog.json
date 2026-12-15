@@ -2860,14 +2860,14 @@
           }
         ]
       },
-      "status": "failed",
+      "status": "passed",
       "semesterStatus": {
-        "5": "failed"
+        "5": "passed"
       },
       "assessment": {
         "date": "2026-12-15",
-        "summary": "原始总分 42.9 · БАРС 折算 36.9",
-        "detail": "实验折算 12 · T1 9.7 · T2 9.2 · T3 15 · 期末 0 · 当前等级 2"
+        "summary": "原始总分 65.4 · БАРС 折算 43.2",
+        "detail": "实验折算 12 · T1 9.7 · T2 9.2 · T3 15 · 期末 22.5 · 当前等级 3"
       }
     },
     {

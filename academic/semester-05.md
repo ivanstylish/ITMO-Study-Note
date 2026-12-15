@@ -13,7 +13,7 @@
 | [软件系统架构](../SoftwareSystemArch/readme.md) | 考试 · Экзамен | — 未标记 | [2 项](../SoftwareSystemArch/readme.md#labs) | — | — |
 | [知识图谱](../KnowledgeGraphs/readme.md) | 考查 · Зачёт | ○ 待通过 | [6 项](../KnowledgeGraphs/readme.md#labs) | [3 项](../KnowledgeGraphs/readme.md#assignments) | — |
 | [信息系统](../InformationSystem/readme.md) | 考试 · Экзамен + 课程项目 · Курсовая работа | ○ 待通过 | [3 项](../InformationSystem/readme.md#labs) | [4 项](../InformationSystem/readme.md#assignments) | [内容](../InformationSystem/readme.md#exam) · [答案](../InformationSystem/readme.md#answers) |
-| [建模](../Modeling/readme.md) | 考试 · Экзамен | ✗ 未通过 | [3 项](../Modeling/readme.md#labs) | — | [内容](../Modeling/readme.md#exam) · [答案](../Modeling/readme.md#answers) |
+| [建模](../Modeling/readme.md) | 考试 · Экзамен | ✓ 已通过 | [3 项](../Modeling/readme.md#labs) | — | [内容](../Modeling/readme.md#exam) · [答案](../Modeling/readme.md#answers) |
 | [操作系统](../OperatingSystem/readme.md) | 考试 · Экзамен | ○ 待通过 | [6 项](../OperatingSystem/readme.md#labs) | — | — |
 | [用户界面设计](../UIDesign/readme.md) | 考试 · Экзамен | — 未标记 | — | [4 项](../UIDesign/readme.md#assignments) | — |
 | [人工智能系统](../AISystem/readme.md) | 考试 · Экзамен | ○ 待通过 | [6 项](../AISystem/readme.md#labs) | — | — |

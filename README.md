@@ -98,7 +98,7 @@
 | [软件系统架构](SoftwareSystemArch/readme.md) | Архитектура программных систем | — 未标记 |
 | [知识图谱](KnowledgeGraphs/readme.md) | Графы знаний | ○ 待通过 |
 | [信息系统](InformationSystem/readme.md) | Информационные системы | ○ 待通过 |
-| [建模](Modeling/readme.md) | Моделирование | ✗ 未通过 |
+| [建模](Modeling/readme.md) | Моделирование | ✓ 已通过 |
 | [操作系统](OperatingSystem/readme.md) | Операционные системы | ○ 待通过 |
 | [用户界面设计](UIDesign/readme.md) | Проектирование пользовательских интерфейсов | — 未标记 |
 | [人工智能系统](AISystem/readme.md) | Системы искусственного интеллекта | ○ 待通过 |

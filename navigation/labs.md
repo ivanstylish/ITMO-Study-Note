@@ -351,7 +351,7 @@
 
 ## 建模
 
-[课程入口](../Modeling/readme.md) · ✗ 未通过
+[课程入口](../Modeling/readme.md) · ✓ 已通过
 
 ### 全部实验
 
