@@ -13,19 +13,23 @@
 #include <sys/stat.h>
 #include <unistd.h>
 
-enum { BLOCK_SIZE = 4096, DEFAULT_BLOCKS = 64, MAX_BLOCKS = 4096 };
+enum { 
+  BLOCK_SIZE = 4096,
+  DEFAULT_BLOCKS = 64, 
+  MAX_BLOCKS = 4096
+};
 
 _Static_assert(sizeof(off_t) == sizeof(int64_t), "VTPC requires 64-bit off_t");
 
 typedef struct File {
   dev_t device;
   ino_t inode;
-  off_t size;       /* Visible to all VTPC handles immediately. */
-  off_t disk_size;  /* Known byte range on disk, excluding alignment padding. */
+  off_t size;       /* Visible to all VTPC handles immediately */
+  off_t disk_size;  /* Known byte range on disk, excluding alignment padding */
   size_t memory_align;
   size_t offset_align;
   size_t references;
-  int read_fd;      /* Optional auxiliary descriptor for a write-only open. */
+  int read_fd;      /* Optional auxiliary descriptor for a write-only open */
 } File;
 
 typedef struct Handle {
@@ -46,7 +50,6 @@ typedef struct Block {
 static Handle* handles;
 static Block* cache;
 static size_t capacity;
-/* The used prefix runs from most recently used to least recently used. */
 static size_t used;
 static struct vtpc_stats stats;
 
@@ -105,6 +108,7 @@ static void release_cache(void) {
   capacity = used = 0;
 }
 
+// LRU 
 static Block* make_mru(size_t index) {
   if (index != 0) {
     Block block = cache[index];
@@ -129,8 +133,6 @@ static void discard_blocks(const File* file) {
 }
 
 static int check_alignment(int fd, File* file) {
-  /* Older kernels may omit STATX_DIOALIGN. Try 4096 in that case and
-     propagate I/O errors. There is no buffered fallback. */
   file->memory_align = BLOCK_SIZE;
   file->offset_align = BLOCK_SIZE;
 #if defined(STATX_DIOALIGN) && defined(AT_EMPTY_PATH)
@@ -178,8 +180,6 @@ static int file_fd(File* file, bool writing) {
     return fail(EBADF);
   }
   if (file->read_fd < 0) {
-    /* O_WRONLY permits writes without necessarily permitting the RMW read.
-       Reopen this inode, not the path which may now name another file. */
     for (Handle* handle = handles; handle; handle = handle->next) {
       if (handle->file == file) {
         char path[sizeof("/proc/self/fd/") + 3 * sizeof(int)];
@@ -209,7 +209,6 @@ static int transfer_block(int fd, const File* file, off_t start,
       return -1;
     }
     done += (size_t)count;
-    /* After a partial transfer, the next request must still be aligned. */
     if (!count || (done < expected &&
                    (done % file->memory_align || done % file->offset_align))) {
       return fail(EIO);
@@ -246,8 +245,6 @@ static int flush_block(Block* block) {
                               true);
   int error = result < 0 ? errno : 0;
   off_t end = block->start + BLOCK_SIZE;
-  /* A short or failed Direct I/O write may have changed part of the range.
-     Trim alignment padding even on failure, while keeping the block dirty. */
   if (end > file->size && resize_file(fd, file->size) < 0 && !error) {
     error = errno;
   }
@@ -280,7 +277,7 @@ static Block* get_block(File* file, off_t start, bool overwrite) {
     }
   }
   ++stats.misses;
-  if (used == capacity) {
+  if (used == capacity) { // -[used - 1]
     if (flush_block(&cache[used - 1]) < 0) {
       return NULL;
     }
@@ -314,8 +311,6 @@ int vtpc_open(const char* path, int mode, int access) {
       ((mode & O_TRUNC) && (mode & O_ACCMODE) == O_RDONLY)) {
     return fail(EINVAL);
   }
-  /* Linux pwrite on an O_APPEND descriptor ignores its explicit offset.
-     Apply append at the VTPC layer. Delay truncation until checks succeed. */
   int flags = (mode & ~(O_APPEND | O_TRUNC)) | O_DIRECT | O_NONBLOCK;
   int fd;
   do {

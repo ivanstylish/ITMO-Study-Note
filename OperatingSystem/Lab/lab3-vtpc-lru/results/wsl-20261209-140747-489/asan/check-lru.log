@@ -1,0 +1,2 @@
+1,2,3,1,4: block 2 evicted; hits=1 misses=4 evictions=1 hit_rate=20%
+PASS lru
